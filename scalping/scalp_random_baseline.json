@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T19:30:55+00:00",
+  "generated_utc": "2026-12-02T20:31:13+00:00",
   "data_window": "2026-11-23 to 2026-12-02",
   "symbols": [
     "AAPL",
@@ -37,26 +37,26 @@
   },
   "random": {
     "A_same_symbol_day": {
-      "avg_gross_mean": 0.106,
+      "avg_gross_mean": 0.097,
       "avg_gross_5th_95th": [
-        -1.688,
-        1.988
+        -1.648,
+        2.063
       ],
-      "avg_net_mean": -0.591,
-      "win_rate_pct_mean": 40.4,
-      "target_rate_pct_mean": 25.0,
-      "p_value_real_gross_beats_random": 0.653
+      "avg_net_mean": -0.6,
+      "win_rate_pct_mean": 40.2,
+      "target_rate_pct_mean": 24.9,
+      "p_value_real_gross_beats_random": 0.627
     },
     "B_within_15_min": {
-      "avg_gross_mean": 2.032,
+      "avg_gross_mean": 2.034,
       "avg_gross_5th_95th": [
-        0.128,
-        3.895
+        0.183,
+        3.859
       ],
-      "avg_net_mean": 1.334,
-      "win_rate_pct_mean": 52.7,
-      "target_rate_pct_mean": 39.2,
-      "p_value_real_gross_beats_random": 0.99
+      "avg_net_mean": 1.336,
+      "win_rate_pct_mean": 52.8,
+      "target_rate_pct_mean": 39.1,
+      "p_value_real_gross_beats_random": 0.985
     }
   },
   "delay_sweep_long": {
@@ -111,14 +111,14 @@
       "paired_std_error": 1.519
     },
     "+10 min": {
-      "trades": 27,
-      "avg_gross": 0.023,
-      "avg_net": -0.682,
-      "win_rate_pct": 37.0,
-      "target_rate_pct": 25.9,
-      "stop_rate_pct": 48.1,
-      "paired_gross_diff_vs_signal_minute": 0.568,
-      "paired_std_error": 1.42
+      "trades": 28,
+      "avg_gross": -0.067,
+      "avg_net": -0.762,
+      "win_rate_pct": 35.7,
+      "target_rate_pct": 25.0,
+      "stop_rate_pct": 46.4,
+      "paired_gross_diff_vs_signal_minute": 0.668,
+      "paired_std_error": 1.372
     }
   },
   "mirror_short_at_signal": {
