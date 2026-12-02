@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-02T16:30:53.357877+00:00",
+  "generated_at": "2026-12-02T17:30:50.556428+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 392,
-  "win_count": 147,
+  "total_trades": 393,
+  "win_count": 148,
   "loss_count": 245,
-  "win_rate_pct": 37.5,
-  "avg_net_pnl_per_trade": -1.69,
-  "avg_win": 6.9,
+  "win_rate_pct": 37.7,
+  "avg_net_pnl_per_trade": -1.66,
+  "avg_win": 6.92,
   "avg_loss": -6.84,
-  "total_gross_pnl": -95.16,
-  "total_cost": 566.62,
-  "total_net_pnl": -661.78,
-  "total_net_pnl_flat_cost_model": -906.98,
+  "total_gross_pnl": -84.85,
+  "total_cost": 567.11,
+  "total_net_pnl": -651.96,
+  "total_net_pnl_flat_cost_model": -897.65,
   "max_drawdown": -679.12,
   "exit_reason_counts": {
-    "target": 96,
+    "target": 97,
     "stop": 207,
     "time_stop": 71
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 226,
-      "gross_pnl": -14.41,
-      "cost": 114.31,
-      "net_pnl": -128.72,
-      "avg_net_per_trade": -0.57
+      "trades": 227,
+      "gross_pnl": -4.1,
+      "cost": 114.8,
+      "net_pnl": -118.9,
+      "avg_net_per_trade": -0.52
     },
     "wide_gt_0.03pct": {
       "trades": 165,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 321,
-      "gross_pnl": -22.78,
-      "cost": 227.93,
-      "net_pnl": -250.71,
-      "avg_net_per_trade": -0.78
+      "trades": 322,
+      "gross_pnl": -12.47,
+      "cost": 228.42,
+      "net_pnl": -240.89,
+      "avg_net_per_trade": -0.75
     },
     "blocked": {
       "trades": 71,
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 2.37
     },
     "NFLX": {
-      "trades": 19,
-      "gross_pnl": 54.94,
-      "cost": 8.64,
-      "net_pnl": 46.3,
-      "avg_net_per_trade": 2.44
+      "trades": 20,
+      "gross_pnl": 65.25,
+      "cost": 9.13,
+      "net_pnl": 56.12,
+      "avg_net_per_trade": 2.81
     },
     "QQQ": {
       "trades": 12,

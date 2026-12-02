@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-02T16:30:53.364868+00:00",
+  "generated_at": "2026-12-02T17:30:50.560558+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 384,
-  "win_count": 161,
+  "total_trades": 385,
+  "win_count": 162,
   "loss_count": 223,
-  "win_rate_pct": 41.9,
-  "avg_net_pnl_per_trade": -2.41,
+  "win_rate_pct": 42.1,
+  "avg_net_pnl_per_trade": -2.4,
   "avg_win": 3.01,
   "avg_loss": -6.33,
-  "total_gross_pnl": -395.63,
-  "total_cost": 531.02,
-  "total_net_pnl": -926.65,
-  "total_net_pnl_flat_cost_model": -1139.51,
+  "total_gross_pnl": -392.46,
+  "total_cost": 531.51,
+  "total_net_pnl": -923.97,
+  "total_net_pnl_flat_cost_model": -1137.32,
   "max_drawdown": -924.23,
   "exit_reason_counts": {
     "stop": 172,
-    "trail_stop": 160,
+    "trail_stop": 161,
     "time_stop": 40
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 223,
-      "gross_pnl": -178.95,
-      "cost": 112.46,
-      "net_pnl": -291.41,
-      "avg_net_per_trade": -1.31
+      "trades": 224,
+      "gross_pnl": -175.78,
+      "cost": 112.95,
+      "net_pnl": -288.73,
+      "avg_net_per_trade": -1.29
     },
     "wide_gt_0.03pct": {
       "trades": 160,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 318,
-      "gross_pnl": -263.13,
-      "cost": 226.0,
-      "net_pnl": -489.13,
-      "avg_net_per_trade": -1.54
+      "trades": 319,
+      "gross_pnl": -259.96,
+      "cost": 226.49,
+      "net_pnl": -486.45,
+      "avg_net_per_trade": -1.52
     },
     "blocked": {
       "trades": 66,
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 1.33
     },
     "NFLX": {
-      "trades": 19,
-      "gross_pnl": 27.12,
-      "cost": 8.64,
-      "net_pnl": 18.48,
-      "avg_net_per_trade": 0.97
+      "trades": 20,
+      "gross_pnl": 30.29,
+      "cost": 9.13,
+      "net_pnl": 21.16,
+      "avg_net_per_trade": 1.06
     },
     "QQQ": {
       "trades": 12,
