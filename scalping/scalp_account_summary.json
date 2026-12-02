@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-02T15:31:08+00:00",
+  "generated_utc": "2026-12-02T16:30:53+00:00",
   "rank_mode": "least_extended",
   "rules": "one position at a time; cost gate on; indicators per day; flat at close",
-  "signals_available": 319,
-  "trading_days": 48,
-  "trades_taken": 236,
-  "trades_per_day": 4.92,
-  "gross_pnl": -53.55,
-  "cost": 171.0,
-  "net_pnl": -224.55,
-  "net_per_trade": -0.95,
-  "win_rate_pct": 38.1,
-  "max_drawdown": -239.37,
+  "signals_available": 321,
+  "trading_days": 49,
+  "trades_taken": 237,
+  "trades_per_day": 4.84,
+  "gross_pnl": -59.55,
+  "cost": 171.61,
+  "net_pnl": -231.16,
+  "net_per_trade": -0.98,
+  "win_rate_pct": 38.0,
+  "max_drawdown": -245.98,
   "exit_reasons": {
     "eod": 11,
-    "stop": 124,
+    "stop": 125,
     "target": 56,
     "time_stop": 45
   },
@@ -66,11 +66,12 @@
     "2026-11-25": -9.83,
     "2026-11-27": -21.59,
     "2026-11-30": -14.63,
-    "2026-12-01": -6.26
+    "2026-12-01": -6.26,
+    "2026-12-02": -6.61
   },
   "skipped_by_reason": {
     "outranked same minute": 45,
-    "position open": 38
+    "position open": 39
   },
   "picked_vs_outranked": {
     "same_minute_ties": 23,
