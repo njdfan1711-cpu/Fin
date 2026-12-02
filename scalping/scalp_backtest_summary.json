@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-02T17:30:50.556428+00:00",
+  "generated_at": "2026-12-02T18:31:00.376870+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 393,
-  "win_count": 148,
+  "total_trades": 394,
+  "win_count": 149,
   "loss_count": 245,
-  "win_rate_pct": 37.7,
-  "avg_net_pnl_per_trade": -1.66,
-  "avg_win": 6.92,
+  "win_rate_pct": 37.8,
+  "avg_net_pnl_per_trade": -1.65,
+  "avg_win": 6.9,
   "avg_loss": -6.84,
-  "total_gross_pnl": -84.85,
-  "total_cost": 567.11,
-  "total_net_pnl": -651.96,
-  "total_net_pnl_flat_cost_model": -897.65,
+  "total_gross_pnl": -80.82,
+  "total_cost": 567.53,
+  "total_net_pnl": -648.35,
+  "total_net_pnl_flat_cost_model": -893.82,
   "max_drawdown": -679.12,
   "exit_reason_counts": {
     "target": 97,
     "stop": 207,
-    "time_stop": 71
+    "time_stop": 72
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 227,
-      "gross_pnl": -4.1,
-      "cost": 114.8,
-      "net_pnl": -118.9,
-      "avg_net_per_trade": -0.52
+      "trades": 228,
+      "gross_pnl": -0.07,
+      "cost": 115.22,
+      "net_pnl": -115.29,
+      "avg_net_per_trade": -0.51
     },
     "wide_gt_0.03pct": {
       "trades": 165,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 322,
-      "gross_pnl": -12.47,
-      "cost": 228.42,
-      "net_pnl": -240.89,
-      "avg_net_per_trade": -0.75
+      "trades": 323,
+      "gross_pnl": -8.44,
+      "cost": 228.83,
+      "net_pnl": -237.27,
+      "avg_net_per_trade": -0.73
     },
     "blocked": {
       "trades": 71,
@@ -189,13 +189,6 @@
       "net_pnl": -8.54,
       "avg_net_per_trade": -0.95
     },
-    "GOOGL": {
-      "trades": 10,
-      "gross_pnl": -2.86,
-      "cost": 4.0,
-      "net_pnl": -6.86,
-      "avg_net_per_trade": -0.69
-    },
     "AAL": {
       "trades": 9,
       "gross_pnl": 15.64,
@@ -216,6 +209,13 @@
       "cost": 4.87,
       "net_pnl": -4.12,
       "avg_net_per_trade": -0.59
+    },
+    "GOOGL": {
+      "trades": 11,
+      "gross_pnl": 1.17,
+      "cost": 4.42,
+      "net_pnl": -3.25,
+      "avg_net_per_trade": -0.3
     },
     "SPY": {
       "trades": 5,

@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-02T17:30:50.560558+00:00",
+  "generated_at": "2026-12-02T18:31:00.382910+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 385,
-  "win_count": 162,
+  "total_trades": 386,
+  "win_count": 163,
   "loss_count": 223,
-  "win_rate_pct": 42.1,
-  "avg_net_pnl_per_trade": -2.4,
+  "win_rate_pct": 42.2,
+  "avg_net_pnl_per_trade": -2.38,
   "avg_win": 3.01,
   "avg_loss": -6.33,
-  "total_gross_pnl": -392.46,
-  "total_cost": 531.51,
-  "total_net_pnl": -923.97,
-  "total_net_pnl_flat_cost_model": -1137.32,
+  "total_gross_pnl": -388.43,
+  "total_cost": 531.93,
+  "total_net_pnl": -920.36,
+  "total_net_pnl_flat_cost_model": -1133.49,
   "max_drawdown": -924.23,
   "exit_reason_counts": {
     "stop": 172,
     "trail_stop": 161,
-    "time_stop": 40
+    "time_stop": 41
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 224,
-      "gross_pnl": -175.78,
-      "cost": 112.95,
-      "net_pnl": -288.73,
-      "avg_net_per_trade": -1.29
+      "trades": 225,
+      "gross_pnl": -171.75,
+      "cost": 113.37,
+      "net_pnl": -285.12,
+      "avg_net_per_trade": -1.27
     },
     "wide_gt_0.03pct": {
       "trades": 160,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 319,
-      "gross_pnl": -259.96,
-      "cost": 226.49,
-      "net_pnl": -486.45,
-      "avg_net_per_trade": -1.52
+      "trades": 320,
+      "gross_pnl": -255.93,
+      "cost": 226.91,
+      "net_pnl": -482.84,
+      "avg_net_per_trade": -1.51
     },
     "blocked": {
       "trades": 66,
@@ -155,11 +155,11 @@
       "avg_net_per_trade": -1.61
     },
     "GOOGL": {
-      "trades": 10,
-      "gross_pnl": -26.11,
-      "cost": 4.0,
-      "net_pnl": -30.11,
-      "avg_net_per_trade": -3.01
+      "trades": 11,
+      "gross_pnl": -22.08,
+      "cost": 4.42,
+      "net_pnl": -26.5,
+      "avg_net_per_trade": -2.41
     },
     "PATH": {
       "trades": 9,
