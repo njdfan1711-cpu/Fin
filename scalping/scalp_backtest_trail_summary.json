@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-03T20:31:08.818900+00:00",
+  "generated_at": "2026-12-04T14:31:12.933104+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 392,
-  "win_count": 166,
+  "total_trades": 393,
+  "win_count": 167,
   "loss_count": 226,
-  "win_rate_pct": 42.3,
-  "avg_net_pnl_per_trade": -2.37,
-  "avg_win": 2.99,
+  "win_rate_pct": 42.5,
+  "avg_net_pnl_per_trade": -2.36,
+  "avg_win": 2.98,
   "avg_loss": -6.31,
-  "total_gross_pnl": -392.84,
-  "total_cost": 535.96,
-  "total_net_pnl": -928.8,
-  "total_net_pnl_flat_cost_model": -1139.8,
+  "total_gross_pnl": -392.0,
+  "total_cost": 536.61,
+  "total_net_pnl": -928.61,
+  "total_net_pnl_flat_cost_model": -1139.12,
   "max_drawdown": -924.23,
   "exit_reason_counts": {
     "stop": 174,
-    "trail_stop": 163,
+    "trail_stop": 164,
     "time_stop": 42
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 230,
-      "gross_pnl": -180.55,
-      "cost": 116.2,
-      "net_pnl": -296.75,
-      "avg_net_per_trade": -1.29
+      "trades": 231,
+      "gross_pnl": -179.71,
+      "cost": 116.86,
+      "net_pnl": -296.57,
+      "avg_net_per_trade": -1.28
     },
     "wide_gt_0.03pct": {
       "trades": 161,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 326,
-      "gross_pnl": -260.34,
-      "cost": 230.93,
-      "net_pnl": -491.27,
-      "avg_net_per_trade": -1.51
+      "trades": 327,
+      "gross_pnl": -259.5,
+      "cost": 231.59,
+      "net_pnl": -491.09,
+      "avg_net_per_trade": -1.5
     },
     "blocked": {
       "trades": 66,
@@ -141,11 +141,11 @@
       "avg_net_per_trade": -1.33
     },
     "AVGO": {
-      "trades": 12,
-      "gross_pnl": -23.1,
-      "cost": 8.13,
-      "net_pnl": -31.23,
-      "avg_net_per_trade": -2.6
+      "trades": 13,
+      "gross_pnl": -22.26,
+      "cost": 8.78,
+      "net_pnl": -31.04,
+      "avg_net_per_trade": -2.39
     },
     "AMD": {
       "trades": 19,
