@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-08T20:31:14+00:00",
-  "data_window": "2026-11-30 to 2026-12-08",
+  "generated_utc": "2026-12-09T14:31:15+00:00",
+  "data_window": "2026-12-01 to 2026-12-09",
   "symbols": [
     "AAPL",
     "AMD",
@@ -28,105 +28,105 @@
   "draws": 1000,
   "seed": 20261020,
   "real_signals": {
-    "trades": 25,
-    "avg_gross": -0.891,
-    "avg_net": -1.653,
-    "win_rate_pct": 36.0,
-    "target_rate_pct": 20.0,
-    "stop_rate_pct": 56.0
+    "trades": 20,
+    "avg_gross": 0.92,
+    "avg_net": 0.208,
+    "win_rate_pct": 40.0,
+    "target_rate_pct": 30.0,
+    "stop_rate_pct": 40.0
   },
   "random": {
     "A_same_symbol_day": {
-      "avg_gross_mean": -0.14,
+      "avg_gross_mean": -0.031,
       "avg_gross_5th_95th": [
-        -2.177,
-        1.984
+        -2.314,
+        2.315
       ],
-      "avg_net_mean": -0.902,
+      "avg_net_mean": -0.744,
       "win_rate_pct_mean": 39.4,
-      "target_rate_pct_mean": 20.2,
-      "p_value_real_gross_beats_random": 0.729
+      "target_rate_pct_mean": 22.1,
+      "p_value_real_gross_beats_random": 0.257
     },
     "B_within_15_min": {
-      "avg_gross_mean": 2.461,
+      "avg_gross_mean": 1.877,
       "avg_gross_5th_95th": [
-        0.26,
-        4.644
+        -0.587,
+        4.215
       ],
-      "avg_net_mean": 1.699,
-      "win_rate_pct_mean": 55.1,
-      "target_rate_pct_mean": 41.5,
-      "p_value_real_gross_beats_random": 0.997
+      "avg_net_mean": 1.165,
+      "win_rate_pct_mean": 50.8,
+      "target_rate_pct_mean": 38.6,
+      "p_value_real_gross_beats_random": 0.765
     }
   },
   "delay_sweep_long": {
     "+0 min": {
-      "trades": 25,
-      "avg_gross": -0.891,
-      "avg_net": -1.653,
-      "win_rate_pct": 36.0,
-      "target_rate_pct": 20.0,
-      "stop_rate_pct": 56.0,
+      "trades": 20,
+      "avg_gross": 0.92,
+      "avg_net": 0.208,
+      "win_rate_pct": 40.0,
+      "target_rate_pct": 30.0,
+      "stop_rate_pct": 40.0,
       "paired_gross_diff_vs_signal_minute": 0.0,
       "paired_std_error": null
     },
     "+1 min": {
-      "trades": 25,
-      "avg_gross": 0.202,
-      "avg_net": -0.56,
-      "win_rate_pct": 40.0,
-      "target_rate_pct": 24.0,
-      "stop_rate_pct": 52.0,
-      "paired_gross_diff_vs_signal_minute": 1.093,
-      "paired_std_error": 1.375
+      "trades": 20,
+      "avg_gross": -0.163,
+      "avg_net": -0.876,
+      "win_rate_pct": 35.0,
+      "target_rate_pct": 20.0,
+      "stop_rate_pct": 50.0,
+      "paired_gross_diff_vs_signal_minute": -1.083,
+      "paired_std_error": 1.448
     },
     "+2 min": {
-      "trades": 23,
-      "avg_gross": -1.073,
-      "avg_net": -1.869,
-      "win_rate_pct": 30.4,
-      "target_rate_pct": 17.4,
-      "stop_rate_pct": 52.2,
-      "paired_gross_diff_vs_signal_minute": -0.32,
-      "paired_std_error": 1.166
+      "trades": 18,
+      "avg_gross": -1.932,
+      "avg_net": -2.624,
+      "win_rate_pct": 22.2,
+      "target_rate_pct": 16.7,
+      "stop_rate_pct": 61.1,
+      "paired_gross_diff_vs_signal_minute": -2.891,
+      "paired_std_error": 2.008
     },
     "+3 min": {
-      "trades": 23,
-      "avg_gross": -0.317,
-      "avg_net": -1.113,
-      "win_rate_pct": 39.1,
-      "target_rate_pct": 21.7,
-      "stop_rate_pct": 47.8,
-      "paired_gross_diff_vs_signal_minute": 0.435,
-      "paired_std_error": 1.469
+      "trades": 17,
+      "avg_gross": -1.335,
+      "avg_net": -2.024,
+      "win_rate_pct": 29.4,
+      "target_rate_pct": 23.5,
+      "stop_rate_pct": 58.8,
+      "paired_gross_diff_vs_signal_minute": -1.881,
+      "paired_std_error": 2.327
     },
     "+5 min": {
-      "trades": 22,
-      "avg_gross": 0.259,
-      "avg_net": -0.543,
-      "win_rate_pct": 36.4,
-      "target_rate_pct": 22.7,
-      "stop_rate_pct": 45.5,
-      "paired_gross_diff_vs_signal_minute": 1.482,
-      "paired_std_error": 1.909
+      "trades": 16,
+      "avg_gross": -1.405,
+      "avg_net": -2.12,
+      "win_rate_pct": 31.2,
+      "target_rate_pct": 18.8,
+      "stop_rate_pct": 62.5,
+      "paired_gross_diff_vs_signal_minute": -1.348,
+      "paired_std_error": 2.242
     },
     "+10 min": {
-      "trades": 19,
-      "avg_gross": -1.508,
-      "avg_net": -2.316,
-      "win_rate_pct": 26.3,
-      "target_rate_pct": 10.5,
-      "stop_rate_pct": 52.6,
-      "paired_gross_diff_vs_signal_minute": -0.083,
-      "paired_std_error": 1.472
+      "trades": 16,
+      "avg_gross": -1.959,
+      "avg_net": -2.672,
+      "win_rate_pct": 18.8,
+      "target_rate_pct": 12.5,
+      "stop_rate_pct": 56.2,
+      "paired_gross_diff_vs_signal_minute": -1.902,
+      "paired_std_error": 2.288
     }
   },
   "mirror_short_at_signal": {
-    "trades": 25,
-    "avg_gross": 0.684,
-    "avg_net": -0.078,
-    "win_rate_pct": 44.0,
-    "target_rate_pct": 24.0,
-    "stop_rate_pct": 48.0
+    "trades": 20,
+    "avg_gross": -0.023,
+    "avg_net": -0.736,
+    "win_rate_pct": 45.0,
+    "target_rate_pct": 20.0,
+    "stop_rate_pct": 55.0
   }
 }
