@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-09T16:31:09.210694+00:00",
+  "generated_at": "2026-12-09T17:31:05.359303+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 421,
-  "win_count": 159,
+  "total_trades": 422,
+  "win_count": 160,
   "loss_count": 262,
-  "win_rate_pct": 37.8,
-  "avg_net_pnl_per_trade": -1.58,
-  "avg_win": 6.95,
+  "win_rate_pct": 37.9,
+  "avg_net_pnl_per_trade": -1.56,
+  "avg_win": 6.96,
   "avg_loss": -6.76,
-  "total_gross_pnl": -78.76,
-  "total_cost": 586.99,
-  "total_net_pnl": -665.75,
-  "total_net_pnl_flat_cost_model": -904.2,
+  "total_gross_pnl": -69.63,
+  "total_cost": 587.06,
+  "total_net_pnl": -656.69,
+  "total_net_pnl_flat_cost_model": -895.15,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 104,
+    "target": 105,
     "stop": 218,
     "time_stop": 77
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 246,
-      "gross_pnl": 3.12,
-      "cost": 124.71,
-      "net_pnl": -121.59,
-      "avg_net_per_trade": -0.49
+      "trades": 247,
+      "gross_pnl": 12.25,
+      "cost": 124.78,
+      "net_pnl": -112.53,
+      "avg_net_per_trade": -0.46
     },
     "wide_gt_0.03pct": {
       "trades": 174,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 350,
-      "gross_pnl": -6.38,
-      "cost": 248.3,
-      "net_pnl": -254.68,
-      "avg_net_per_trade": -0.73
+      "trades": 351,
+      "gross_pnl": 2.75,
+      "cost": 248.37,
+      "net_pnl": -245.62,
+      "avg_net_per_trade": -0.7
     },
     "blocked": {
       "trades": 71,
@@ -267,11 +267,11 @@
       "avg_net_per_trade": 2.37
     },
     "QQQ": {
-      "trades": 13,
-      "gross_pnl": 62.11,
-      "cost": 0.94,
-      "net_pnl": 61.17,
-      "avg_net_per_trade": 4.71
+      "trades": 14,
+      "gross_pnl": 71.24,
+      "cost": 1.01,
+      "net_pnl": 70.23,
+      "avg_net_per_trade": 5.02
     }
   }
 }
