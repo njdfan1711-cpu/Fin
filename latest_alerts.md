@@ -1,220 +1,247 @@
-# Latest Alerts (962 qualifying tickers)
-_Run: 2026-12-08_1642 ET_
+# Latest Alerts (946 qualifying tickers)
+_Run: 2026-12-09_0911 ET_
 _Scoring: flag-free names first, then signal count, then strength (minus 0.50 per extension flag); relative tiers_
 _Points: each finding's contribution to its category score -- the strongest counts in full, the next x0.6, then x0.36, and so on. A ticker's strength is the sum of its categories. Context news, cautions and sharp-drop labels are not scored; only extension flags change the ranking (see Score breakdown)._
 
-## 1. Pangaea Logistics Solutions Ltd. (PANL) -- [STRONG] 2 signals, strength 3.61
+## 1. Pangaea Logistics Solutions Ltd. (PANL) -- [STRONG] 2 signals, strength 3.61 · 📅 Day 3 (+3.0% since 1st alert)
 - **Fundamentals**: Revenue growth 27.8% YoY; EPS growth 283.8% YoY; Quality checklist passed (D/E 0.87, Current ratio 1.69, ROE 16.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.4pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.83 = EPS growth 283.8% YoY {+1.00} ;; Revenue growth 27.8% YoY {+0.56} ;; Quality checklist passed (D/E 0.87, Current ratio 1.69, ROE 16.4%) {+0.27} || Technical +1.78 = Outperforming S&P 500 by 20.4pts (20d) {+1.00} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $9.28-$9.44, take-profit $9.52 (+1.7%), stop $8.89, full target $10.29 (~534 sh, ~$249 at risk)
 
-## 2. Protalix BioTherapeutics, Inc. (DE) (PLX) -- [STRONG] 2 signals, strength 3.32 · 📅 Day 3 (+0.0% since 1st alert)
+## 2. Atour Lifestyle Holdings Limited - American Depositary Shares (ATAT) -- [STRONG] 2 signals, strength 3.32 · ↩ Back (was Day 4)
+- **Fundamentals**: Revenue growth 37.8% YoY; EPS growth 33.9% YoY; Quality checklist passed (D/E 0.07, Current ratio 1.97, ROE 53.3%, Net margin 15.5%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.5pts (20d)
+- **Score breakdown**: Fundamentals +1.96 = Revenue growth 37.8% YoY {+1.00} ;; EPS growth 33.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.07, Current ratio 1.97, ROE 53.3%, Net margin 15.5%) {+0.36} || Technical +1.36 = Outperforming S&P 500 by 18.5pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $40.15-$40.73, take-profit $41.01 (+1.4%), stop $38.72, full target $43.88 (~123 sh, ~$212 at risk)
+
+## 3. Protalix BioTherapeutics, Inc. (DE) (PLX) -- [STRONG] 2 signals, strength 3.32 · 📅 Day 4 (+0.0% since 1st alert)
 - **Fundamentals**: Revenue growth 30.1% YoY; EPS growth 298.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.51, ROE 31.6%, Net margin 23.5%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 31.0pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 30.1% YoY {+1.00} ;; EPS growth 298.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 2.51, ROE 31.6%, Net margin 23.5%) {+0.36} || Technical +1.36 = Outperforming S&P 500 by 31.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $3.23-$3.31, take-profit $3.36 (+2.7%), stop $3.01, full target $3.79 (~1529 sh, ~$401 at risk)
 
-## 3. GigaCloud Technology Inc - Class A (GCT) -- [STRONG] 2 signals, strength 3.29 · 📅 Day 4 (+3.7% since 1st alert)
-- **Fundamentals**: Revenue growth 27.4% YoY; EPS growth 39.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.02, ROE 32.3%, Net margin 10.9%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.6pts (20d)
-- **Score breakdown**: Fundamentals +1.93 = EPS growth 39.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.02, ROE 32.3%, Net margin 10.9%) {+0.60} ;; Revenue growth 27.4% YoY {+0.33} || Technical +1.36 = Outperforming S&P 500 by 22.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $69.48-$71.54, take-profit $72.58 (+2.9%), stop $64.31, full target $82.90 (~70 sh, ~$434 at risk)
-
 ## 4. SharkNinja, Inc. (SN) -- [STRONG] 2 signals, strength 3.27
 - **Fundamentals**: Revenue growth 19.2% YoY; EPS growth 46.7% YoY; Quality checklist passed (D/E 0.28, Current ratio 2.04, ROE 29.5%, Net margin 11.6%); Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.8pts (20d)
 - **Score breakdown**: Fundamentals +1.92 = EPS growth 46.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, Current ratio 2.04, ROE 29.5%, Net margin 11.6%) {+0.60} ;; Revenue growth 19.2% YoY {+0.23} ;; Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month {+0.09} || Technical +1.35 = Outperforming S&P 500 by 14.8pts (20d) {+0.99} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $252.28-$257.62, take-profit $260.28 (+2.1%), stop $238.95, full target $286.95 (~19 sh, ~$304 at risk)
+- **Trade plan**: entry $252.27-$257.63, take-profit $260.31 (+2.1%), stop $238.86, full target $287.14 (~19 sh, ~$306 at risk)
 
-## 5. Appian Corporation (APPN) -- [STRONG] 2 signals, strength 3.22
+## 5. Appian Corporation (APPN) -- [STRONG] 2 signals, strength 3.22 · 📅 Day 3 (+1.5% since 1st alert)
 - **Fundamentals**: Revenue growth 22.0% YoY; EPS growth 61.8% YoY; Analyst sentiment improving: 7 buy/strongBuy vs. 1 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.1pts (20d)
 - **Score breakdown**: Fundamentals +1.86 = EPS growth 61.8% YoY {+1.00} ;; Analyst sentiment improving: 7 buy/strongBuy vs. 1 last month {+0.60} ;; Revenue growth 22.0% YoY {+0.26} || Technical +1.36 = Outperforming S&P 500 by 15.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $56.14-$57.76, take-profit $58.56 (+2.8%), stop $52.12, full target $66.62 (~87 sh, ~$420 at risk)
 
-## 6. Nucor Corporation (NUE) -- [STRONG] 2 signals, strength 3.11
+## 6. Ardmore Shipping Corporation (ASC) -- [STRONG] 2 signals, strength 3.21 · 📅 Day 3 (+4.5% since 1st alert)
+- **Fundamentals**: Revenue growth 21.1% YoY; EPS growth 216.8% YoY; Quality checklist passed (D/E 0.20, Current ratio 4.33, ROE 16.9%, Net margin 30.1%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.1pts (20d)
+- **Score breakdown**: Fundamentals +1.85 = EPS growth 216.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.20, Current ratio 4.33, ROE 16.9%, Net margin 30.1%) {+0.60} ;; Revenue growth 21.1% YoY {+0.25} || Technical +1.36 = Outperforming S&P 500 by 18.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $19.29-$19.63, take-profit $19.79 (+1.7%), stop $18.46, full target $21.46 (~256 sh, ~$255 at risk)
+
+## 7. Nucor Corporation (NUE) -- [STRONG] 2 signals, strength 3.11 · 📅 Day 3 (-2.3% since 1st alert)
 - **Fundamentals**: Revenue growth 21.8% YoY; EPS growth 120.7% YoY; Quality checklist passed (D/E 0.34, Current ratio 2.94, ROE 16.5%)
 - **Technical**: 20/50-day MA bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.6pts (20d)
 - **Score breakdown**: Fundamentals +1.71 = EPS growth 120.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.34, Current ratio 2.94, ROE 16.5%) {+0.45} ;; Revenue growth 21.8% YoY {+0.26} || Technical +1.40 = 20/50-day MA bullish crossover {+0.80} ;; Outperforming S&P 500 by 9.6pts (20d) {+0.38} ;; Price above rising 50/200-day MAs {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $261.52-$266.00, take-profit $268.25 (+1.7%), stop $250.30, full target $290.68 (~18 sh, ~$242 at risk)
+- **Trade plan**: entry $261.52-$266.00, take-profit $268.25 (+1.7%), stop $250.29, full target $290.69 (~18 sh, ~$242 at risk)
 
-## 7. BKV Corporation (BKV) -- [STRONG] 2 signals, strength 3.11
+## 8. BKV Corporation (BKV) -- [STRONG] 2 signals, strength 3.11 · 📅 Day 3 (-7.8% since 1st alert)
 - **Fundamentals**: Revenue growth 115.0% YoY; EPS growth 306.9% YoY; Quality checklist passed (D/E 0.24, Current ratio 1.78, Net margin 12.9%)
 - **Technical**: RSI oversold (17.5); Volume spike (5.7x average)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 115.0% YoY {+1.00} ;; EPS growth 306.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.24, Current ratio 1.78, Net margin 12.9%) {+0.27} || Technical +1.24 = Volume spike (5.7x average) {+1.00} ;; RSI oversold (17.5) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $11.46-$12.04, take-profit $12.33 (+5.0%), stop $10.00, full target $15.25 (~425 sh, ~$744 at risk)
 
-## 8. Safe Bulkers, Inc (SB) -- [STRONG] 2 signals, strength 3.03
+## 9. Gen Digital Inc. (GEN) -- [STRONG] 2 signals, strength 3.08
+- **Fundamentals**: Revenue growth 16.9% YoY; EPS growth 117.0% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
+- **Score breakdown**: Fundamentals +1.34 = EPS growth 117.0% YoY {+1.00} ;; Revenue growth 16.9% YoY {+0.34} || Technical +1.74 = Outperforming S&P 500 by 14.3pts (20d) {+0.95} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $32.50-$33.12, take-profit $33.43 (+1.9%), stop $30.95, full target $36.52 (~152 sh, ~$282 at risk)
+
+## 10. Spotify Technology S.A. (SPOT) -- [STRONG] 2 signals, strength 3.07 · ↩ Back (was Day 4)
+- **Fundamentals**: Revenue growth 11.3% YoY; EPS growth 113.8% YoY; Quality checklist passed (D/E 0.23, Current ratio 1.72, ROE 35.4%, Net margin 15.7%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.9pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 16.7% below all-time high ($775.90) -- possible overhead resistance
+- **Score breakdown**: Fundamentals +1.74 = EPS growth 113.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.23, Current ratio 1.72, ROE 35.4%, Net margin 15.7%) {+0.60} ;; Revenue growth 11.3% YoY {+0.14} || Technical +1.33 = Outperforming S&P 500 by 9.9pts (20d) {+0.66} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 16.7% below all-time high ($775.90) -- possible overhead resistance {+0.06}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $641.61-$651.23, take-profit $656.04 (+1.5%), stop $617.56, full target $704.15 (~7 sh, ~$202 at risk)
+
+## 11. Safe Bulkers, Inc (SB) -- [STRONG] 2 signals, strength 3.03
 - **Fundamentals**: Revenue growth 18.5% YoY; EPS growth 146.4% YoY; Quality checklist passed (D/E 0.65, Current ratio 2.90, Net margin 33.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.0pts (20d)
 - **Score breakdown**: Fundamentals +1.67 = EPS growth 146.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.65, Current ratio 2.90, Net margin 33.2%) {+0.45} ;; Revenue growth 18.5% YoY {+0.22} || Technical +1.36 = Outperforming S&P 500 by 22.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $8.37-$8.51, take-profit $8.57 (+1.6%), stop $8.04, full target $9.24 (~592 sh, ~$235 at risk)
 
-## 9. LifeStance Health Group, Inc. (LFST) -- [STRONG] 2 signals, strength 3.01
+## 12. LifeStance Health Group, Inc. (LFST) -- [STRONG] 2 signals, strength 3.01
 - **Fundamentals**: Revenue growth 62.1% YoY; EPS growth 1942.9% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.5pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 49.2% below all-time high ($28.95) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 62.1% YoY {+1.00} ;; EPS growth 1942.9% YoY {+0.60} || Technical +1.41 = MACD bullish crossover {+0.70} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; Outperforming S&P 500 by 4.5pts (20d) {+0.07} ;; 52-week high, but still 49.2% below all-time high ($28.95) -- possible overhead resistance {+0.04}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.4x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.5x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $14.49-$14.93, take-profit $15.15 (+3.0%), stop $13.40, full target $17.33 (~339 sh, ~$444 at risk)
 
-## 10. Arcutis Biotherapeutics, Inc. (ARQT) -- [STRONG] 2 signals, strength 3.00
+## 13. Arcutis Biotherapeutics, Inc. (ARQT) -- [STRONG] 2 signals, strength 3.00
 - **Fundamentals**: Revenue growth 60.0% YoY; EPS growth 15.2% YoY
 - **Technical**: 20/50-day MA bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.1pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = Revenue growth 60.0% YoY {+1.00} ;; EPS growth 15.2% YoY {+0.30} || Technical +1.70 = Outperforming S&P 500 by 19.1pts (20d) {+1.00} ;; 20/50-day MA bullish crossover {+0.48} ;; Price above rising 50/200-day MAs {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $29.90-$30.54, take-profit $30.86 (+2.1%), stop $28.31, full target $34.05 (~165 sh, ~$316 at risk)
 
-## 11. ATI Inc. (ATI) -- [STRONG] 2 signals, strength 2.99 · 📅 Day 3 (+2.0% since 1st alert)
+## 14. ATI Inc. (ATI) -- [STRONG] 2 signals, strength 2.99 · 📅 Day 4 (+2.0% since 1st alert)
 - **Fundamentals**: EPS growth 29.3% YoY; Quality checklist passed (D/E 0.97, Current ratio 2.66, ROE 29.8%, Net margin 11.1%); Analyst sentiment improving: 15 buy/strongBuy vs. 13 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.0pts (20d)
 - **Score breakdown**: Fundamentals +1.69 = Quality checklist passed (D/E 0.97, Current ratio 2.66, ROE 29.8%, Net margin 11.1%) {+1.00} ;; EPS growth 29.3% YoY {+0.59} ;; Analyst sentiment improving: 15 buy/strongBuy vs. 13 last month {+0.11} || Technical +1.29 = Outperforming S&P 500 by 14.0pts (20d) {+0.93} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $201.40-$206.10, take-profit $208.44 (+2.3%), stop $189.68, full target $231.89 (~24 sh, ~$338 at risk)
+- **Trade plan**: entry $201.39-$206.11, take-profit $208.46 (+2.3%), stop $189.61, full target $232.03 (~24 sh, ~$339 at risk)
 
-## 12. Protagonist Therapeutics, Inc. (PTGX) -- [STRONG] 2 signals, strength 2.93 · 📅 Day 3 (-2.3% since 1st alert)
+## 15. Protagonist Therapeutics, Inc. (PTGX) -- [STRONG] 2 signals, strength 2.93 · 📅 Day 4 (-2.3% since 1st alert)
 - **Fundamentals**: Revenue growth 163.7% YoY; EPS growth 647.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 12.71, ROE 42.8%, Net margin 62.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.1pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 163.7% YoY {+1.00} ;; EPS growth 647.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 12.71, ROE 42.8%, Net margin 62.0%) {+0.36} || Technical +0.97 = Outperforming S&P 500 by 9.1pts (20d) {+0.61} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $141.71-$144.69, take-profit $146.18 (+2.1%), stop $134.25, full target $161.10 (~34 sh, ~$304 at risk)
 
-## 13. Pattern Group Inc. - Series A (PTRN) -- [STRONG] 2 signals, strength 2.92 · 📅 Day 3 (+1.6% since 1st alert)
+## 16. Pattern Group Inc. - Series A (PTRN) -- [STRONG] 2 signals, strength 2.92 · 📅 Day 4 (+1.6% since 1st alert)
 - **Fundamentals**: Revenue growth 83.3% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.34, ROE 18.8%); Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 21.1pts (20d)
 - **Score breakdown**: Fundamentals +1.56 = Revenue growth 83.3% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.34, ROE 18.8%) {+0.45} ;; Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month {+0.11} || Technical +1.36 = Outperforming S&P 500 by 21.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $22.39-$23.21, take-profit $23.62 (+3.6%), stop $20.35, full target $27.71 (~219 sh, ~$537 at risk)
 
-## 14. EverQuote, Inc. (EVER) -- [STRONG] 2 signals, strength 2.90
+## 17. EverQuote, Inc. (EVER) -- [STRONG] 2 signals, strength 2.90
 - **Fundamentals**: Revenue growth 67.2% YoY; EPS growth 114.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.94, ROE 44.8%, Net margin 14.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.6pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 67.2% YoY {+1.00} ;; EPS growth 114.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 2.94, ROE 44.8%, Net margin 14.2%) {+0.36} || Technical +0.94 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.6pts (20d) {+0.34}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $29.44-$30.16, take-profit $30.52 (+2.4%), stop $27.65, full target $34.10 (~167 sh, ~$359 at risk)
 
-## 15. AAON, Inc. (AAON) -- [STRONG] 2 signals, strength 2.87 · 📅 Day 3 (+2.3% since 1st alert)
+## 18. AAON, Inc. (AAON) -- [STRONG] 2 signals, strength 2.87 · 📅 Day 4 (+2.3% since 1st alert)
 - **Fundamentals**: Revenue growth 71.5% YoY; EPS growth 96.1% YoY; Quality checklist passed (D/E 0.46, Current ratio 2.63, ROE 20.1%)
 - **Technical**: Outperforming S&P 500 by 41.5pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 71.5% YoY {+1.00} ;; EPS growth 96.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.46, Current ratio 2.63, ROE 20.1%) {+0.27} || Technical +1.00 = Outperforming S&P 500 by 41.5pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $85.22-$87.76, take-profit $89.03 (+2.9%), stop $78.86, full target $101.74 (~57 sh, ~$435 at risk)
 
-## 16. Grindr Inc. (GRND) -- [STRONG] 2 signals, strength 2.87
+## 19. Grindr Inc. (GRND) -- [STRONG] 2 signals, strength 2.87 · 📅 Day 3 (+0.3% since 1st alert)
 - **Fundamentals**: Revenue growth 30.1% YoY; EPS growth 353.7% YoY; Quality checklist passed (Current ratio 1.96, ROE 123.3%, Net margin 10.9%)
 - **Technical**: Outperforming S&P 500 by 18.3pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 30.1% YoY {+1.00} ;; EPS growth 353.7% YoY {+0.60} ;; Quality checklist passed (Current ratio 1.96, ROE 123.3%, Net margin 10.9%) {+0.27} || Technical +1.00 = Outperforming S&P 500 by 18.3pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $15.14-$15.51, take-profit $15.70 (+2.4%), stop $14.22, full target $17.55 (~326 sh, ~$362 at risk)
+- **Trade plan**: entry $15.14-$15.52, take-profit $15.70 (+2.4%), stop $14.22, full target $17.55 (~326 sh, ~$362 at risk)
 
-## 17. ACADIA Pharmaceuticals Inc. (ACAD) -- [STRONG] 2 signals, strength 2.87
+## 20. ACADIA Pharmaceuticals Inc. (ACAD) -- [STRONG] 2 signals, strength 2.87
 - **Fundamentals**: Revenue growth 49.8% YoY; EPS growth 35.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.83, ROE 28.0%, Net margin 30.1%)
 - **Technical**: Outperforming S&P 500 by 13.6pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 49.8% YoY {+1.00} ;; EPS growth 35.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 3.83, ROE 28.0%, Net margin 30.1%) {+0.36} || Technical +0.91 = Outperforming S&P 500 by 13.6pts (20d) {+0.91}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $17.95-$18.29, take-profit $18.46 (+1.9%), stop $17.11, full target $20.14 (~275 sh, ~$278 at risk)
+- **Trade plan**: entry $17.95-$18.29, take-profit $18.46 (+1.9%), stop $17.11, full target $20.15 (~275 sh, ~$278 at risk)
 
-## 18. Antero Midstream Corporation (AM) -- [STRONG] 2 signals, strength 2.84
+## 21. Antero Midstream Corporation (AM) -- [STRONG] 2 signals, strength 2.84
 - **Fundamentals**: EPS growth 45.0% YoY; Quality checklist passed (Current ratio 3.41, ROE 33.5%, Net margin 53.5%)
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 13.6pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 45.0% YoY {+1.00} ;; Quality checklist passed (Current ratio 3.41, ROE 33.5%, Net margin 53.5%) {+0.45} || Technical +1.39 = Outperforming S&P 500 by 13.6pts (20d) {+0.91} ;; 20/50-day MA bullish crossover {+0.48}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $21.36-$21.58, take-profit $21.69 (+1.0%), stop $20.82, full target $22.77 (~232 sh, ~$151 at risk)
 
-## 19. Samsara Inc. (IOT) -- [STRONG] 2 signals, strength 2.82
-- **Fundamentals**: Earnings beat by 26.1% (5d ago); Revenue growth 29.7% YoY; EPS growth 579.0% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.5pts (20d)
-- **Score breakdown**: Fundamentals +1.96 = Earnings beat by 26.1% (5d ago) {+1.00} ;; EPS growth 579.0% YoY {+0.60} ;; Revenue growth 29.7% YoY {+0.36} || Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.5pts (20d) {+0.26}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $42.76-$43.98, take-profit $44.59 (+2.8%), stop $39.70, full target $50.70 (~115 sh, ~$422 at risk)
-
-## 20. Palantir Technologies Inc. (PLTR) -- [STRONG] 2 signals, strength 2.81 · 📅 Day 3 (+1.3% since 1st alert)
+## 22. Palantir Technologies Inc. (PLTR) -- [STRONG] 2 signals, strength 2.81 · 📅 Day 4 (+1.3% since 1st alert)
 - **Fundamentals**: Revenue growth 87.1% YoY; EPS growth 233.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 7.11, ROE 39.8%, Net margin 50.3%)
 - **Technical**: Outperforming S&P 500 by 12.8pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 87.1% YoY {+1.00} ;; EPS growth 233.7% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 7.11, ROE 39.8%, Net margin 50.3%) {+0.36} || Technical +0.85 = Outperforming S&P 500 by 12.8pts (20d) {+0.85}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $182.13-$186.71, take-profit $189.00 (+2.5%), stop $170.67, full target $211.92 (~27 sh, ~$371 at risk)
 
-## 21. Viking Holdings Ltd (VIK) -- [STRONG] 2 signals, strength 2.77
+## 23. OUTFRONT Media Inc. (OUT) -- [STRONG] 2 signals, strength 2.79
+- **Fundamentals**: EPS growth 104.8% YoY
+- **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.4pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 104.8% YoY {+1.00} || Technical +1.79 = Outperforming S&P 500 by 13.4pts (20d) {+0.90} ;; MACD bullish crossover {+0.42} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $33.72-$34.16, take-profit $34.37 (+1.3%), stop $32.65, full target $36.52 (~147 sh, ~$190 at risk)
+
+## 24. Viking Holdings Ltd (VIK) -- [STRONG] 2 signals, strength 2.77
 - **Fundamentals**: Revenue growth 16.8% YoY; EPS growth 37.4% YoY; Analyst sentiment improving: 24 buy/strongBuy vs. 23 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.7pts (20d)
 - **Score breakdown**: Fundamentals +1.41 = EPS growth 37.4% YoY {+1.00} ;; Revenue growth 16.8% YoY {+0.33} ;; Analyst sentiment improving: 24 buy/strongBuy vs. 23 last month {+0.07} || Technical +1.36 = Outperforming S&P 500 by 19.7pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $100.19-$102.01, take-profit $102.93 (+1.8%), stop $95.62, full target $112.06 (~49 sh, ~$269 at risk)
 
-## 22. Liberty Media Corporation - Series C (FWONK) -- [STRONG] 2 signals, strength 2.76
+## 25. Liberty Media Corporation - Series C (FWONK) -- [STRONG] 2 signals, strength 2.76
 - **Fundamentals**: Revenue growth 10.9% YoY; EPS growth 38.6% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.22 = EPS growth 38.6% YoY {+1.00} ;; Revenue growth 10.9% YoY {+0.22} || Technical +1.55 = MACD bullish crossover {+0.70} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; Outperforming S&P 500 by 7.3pts (20d) {+0.06}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $111.21-$112.45, take-profit $113.08 (+1.1%), stop $108.08, full target $119.33 (~44 sh, ~$165 at risk)
 
-## 23. Franco-Nevada Corporation (FNV) -- [STRONG] 2 signals, strength 2.76 · ↩ Back (was Day 3)
+## 26. Franco-Nevada Corporation (FNV) -- [STRONG] 2 signals, strength 2.76
 - **Fundamentals**: Revenue growth 53.8% YoY; EPS growth 72.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 8.30, ROE 19.4%, Net margin 66.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.0pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 53.8% YoY {+1.00} ;; EPS growth 72.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 8.30, ROE 19.4%, Net margin 66.7%) {+0.36} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.0pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $263.90-$268.72, take-profit $271.12 (+1.8%), stop $251.88, full target $295.17 (~18 sh, ~$260 at risk)
 
-## 24. Everpure, Inc. (P) -- [STRONG] 2 signals, strength 2.74
+## 27. Everpure, Inc. (P) -- [STRONG] 2 signals, strength 2.74
 - **Fundamentals**: Revenue growth 36.6% YoY; EPS growth 127.3% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.60, ROE 19.5%)
 - **Technical**: Outperforming S&P 500 by 13.1pts (20d)
-- **News (context, not scored)**: [MarketWatch Top Stories] This alternative S&P 500 approach has beaten the market as the tech sector has struggled
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 36.6% YoY {+1.00} ;; EPS growth 127.3% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 1.60, ROE 19.5%) {+0.27} || Technical +0.87 = Outperforming S&P 500 by 13.1pts (20d) {+0.87}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $109.99-$114.87, take-profit $117.31 (+4.3%), stop $97.79, full target $141.72 (~44 sh, ~$644 at risk)
+- **Trade plan**: entry $109.99-$114.87, take-profit $117.31 (+4.3%), stop $97.78, full target $141.73 (~44 sh, ~$645 at risk)
 
-## 25. CareDx, Inc. (CDNA) -- [STRONG] 2 signals, strength 2.74 · 📅 Day 3 (+1.7% since 1st alert)
+## 28. CareDx, Inc. (CDNA) -- [STRONG] 2 signals, strength 2.74 · 📅 Day 4 (+1.7% since 1st alert)
 - **Fundamentals**: Revenue growth 38.9% YoY; EPS growth 197.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.86, ROE 34.1%, Net margin 25.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 38.9% YoY {+1.00} ;; EPS growth 197.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 2.86, ROE 34.1%, Net margin 25.9%) {+0.36} || Technical +0.78 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.5pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $83.85-$86.15, take-profit $87.30 (+2.7%), stop $78.09, full target $98.83 (~58 sh, ~$401 at risk)
 
-## 26. BioMarin Pharmaceutical Inc. (BMRN) -- [STRONG] 2 signals, strength 2.72
+## 29. BioMarin Pharmaceutical Inc. (BMRN) -- [STRONG] 2 signals, strength 2.72
 - **Fundamentals**: Revenue growth 18.1% YoY; EPS growth 33.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.9pts (20d)
 - **Score breakdown**: Fundamentals +1.36 = EPS growth 33.1% YoY {+1.00} ;; Revenue growth 18.1% YoY {+0.36} || Technical +1.36 = Outperforming S&P 500 by 16.9pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $64.06-$65.36, take-profit $66.01 (+2.0%), stop $60.81, full target $72.51 (~77 sh, ~$300 at risk)
 
-## 27. Visa Inc. (V) -- [STRONG] 2 signals, strength 2.71
+## 30. Visa Inc. (V) -- [STRONG] 2 signals, strength 2.71
 - **Fundamentals**: Revenue growth 14.8% YoY; EPS growth 18.5% YoY; Quality checklist passed (D/E 0.61, ROE 64.5%, Net margin 51.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.6pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.30 = Quality checklist passed (D/E 0.61, ROE 64.5%, Net margin 51.2%) {+0.75} ;; EPS growth 18.5% YoY {+0.37} ;; Revenue growth 14.8% YoY {+0.18} || Technical +1.42 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; Outperforming S&P 500 by 7.6pts (20d) {+0.11}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $435.38-$439.56, take-profit $441.66 (+1.0%), stop $424.91, full target $462.58 (~11 sh, ~$138 at risk)
 
-## 28. H World Group Limited - American Depositary Shares (HTHT) -- [STRONG] 2 signals, strength 2.70
+## 31. Tidewater Inc. (TDW) -- [STRONG] 2 signals, strength 2.71
+- **Fundamentals**: EPS growth 78.8% YoY; Quality checklist passed (D/E 0.50, Current ratio 2.90, ROE 19.2%, Net margin 19.4%); Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month
+- **Technical**: Outperforming S&P 500 by 16.8pts (20d)
+- **Score breakdown**: Fundamentals +1.71 = EPS growth 78.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.50, Current ratio 2.90, ROE 19.2%, Net margin 19.4%) {+0.60} ;; Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month {+0.11} || Technical +1.00 = Outperforming S&P 500 by 16.8pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $79.48-$81.12, take-profit $81.94 (+2.0%), stop $75.38, full target $90.14 (~62 sh, ~$305 at risk)
+
+## 32. H World Group Limited - American Depositary Shares (HTHT) -- [STRONG] 2 signals, strength 2.70
 - **Fundamentals**: Revenue growth 10.4% YoY; EPS growth 35.9% YoY; Quality checklist passed (D/E 0.70, ROE 41.6%, Net margin 19.6%); Analyst sentiment improving: 22 buy/strongBuy vs. 21 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.5pts (20d)
 - **Score breakdown**: Fundamentals +1.64 = EPS growth 35.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.70, ROE 41.6%, Net margin 19.6%) {+0.45} ;; Revenue growth 10.4% YoY {+0.13} ;; Analyst sentiment improving: 22 buy/strongBuy vs. 21 last month {+0.06} || Technical +1.06 = Outperforming S&P 500 by 10.5pts (20d) {+0.70} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $53.28-$53.90, take-profit $54.21 (+1.1%), stop $51.74, full target $57.28 (~93 sh, ~$172 at risk)
+- **Trade plan**: entry $53.28-$53.90, take-profit $54.21 (+1.2%), stop $51.74, full target $57.29 (~93 sh, ~$172 at risk)
 
-## 29. Supernus, Inc. (SUPN) -- [STRONG] 2 signals, strength 2.68
+## 33. Supernus, Inc. (SUPN) -- [STRONG] 2 signals, strength 2.68
 - **Fundamentals**: Revenue growth 45.9% YoY; EPS growth 18.6% YoY; Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.7pts (20d)
 - **Score breakdown**: Fundamentals +1.48 = Revenue growth 45.9% YoY {+1.00} ;; EPS growth 18.6% YoY {+0.37} ;; Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month {+0.11} || Technical +1.20 = Outperforming S&P 500 by 12.7pts (20d) {+0.84} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $29.80-$30.36, take-profit $30.64 (+1.9%), stop $28.39, full target $33.46 (~166 sh, ~$281 at risk)
 
-## 30. Flywire Corporation - Voting (FLYW) -- [STRONG] 2 signals, strength 2.68 · ↩ Back (was Day 4)
+## 34. Flywire Corporation - Voting (FLYW) -- [STRONG] 2 signals, strength 2.68 · ↩ Back (was Day 4)
 - **Fundamentals**: Revenue growth 31.0% YoY; EPS growth 147.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.8pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 31.0% YoY {+1.00} ;; EPS growth 147.6% YoY {+0.60} || Technical +1.08 = Outperforming S&P 500 by 10.8pts (20d) {+0.72} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $23.45-$23.91, take-profit $24.13 (+1.9%), stop $22.32, full target $26.40 (~211 sh, ~$287 at risk)
 
-## 31. Kinetik Holdings Inc. (KNTK) -- [STRONG] 2 signals, strength 2.68
+## 35. Kinetik Holdings Inc. (KNTK) -- [STRONG] 2 signals, strength 2.68
 - **Fundamentals**: Revenue growth 15.8% YoY; EPS growth 378.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 21.5pts (20d)
 - **Score breakdown**: Fundamentals +1.32 = EPS growth 378.5% YoY {+1.00} ;; Revenue growth 15.8% YoY {+0.32} || Technical +1.36 = Outperforming S&P 500 by 21.5pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -222,85 +249,99 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Trade plan**: entry $58.74-$59.78, take-profit $60.29 (+1.7%), stop $56.16, full target $65.46 (~84 sh, ~$261 at risk)
 
-## 32. Slide Insurance Holdings, Inc. (SLDE) -- [STRONG] 2 signals, strength 2.67
+## 36. Slide Insurance Holdings, Inc. (SLDE) -- [STRONG] 2 signals, strength 2.67
 - **Fundamentals**: Revenue growth 41.8% YoY; EPS growth 63.6% YoY; Quality checklist passed (D/E 0.03, ROE 49.4%, Net margin 39.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.0pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 41.8% YoY {+1.00} ;; EPS growth 63.6% YoY {+0.60} ;; Quality checklist passed (D/E 0.03, ROE 49.4%, Net margin 39.3%) {+0.27} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.0pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $24.68-$25.16, take-profit $25.41 (+2.0%), stop $23.46, full target $27.85 (~200 sh, ~$293 at risk)
 
-## 33. Sezzle Inc. (SEZL) -- [STRONG] 2 signals, strength 2.67
+## 37. Sezzle Inc. (SEZL) -- [STRONG] 2 signals, strength 2.67
 - **Fundamentals**: Revenue growth 38.9% YoY; EPS growth 61.0% YoY; Quality checklist passed (D/E 0.82, Current ratio 3.92, ROE 83.3%, Net margin 31.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.7pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 38.9% YoY {+1.00} ;; EPS growth 61.0% YoY {+0.60} ;; Quality checklist passed (D/E 0.82, Current ratio 3.92, ROE 83.3%, Net margin 31.4%) {+0.36} || Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.7pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $146.51-$152.11, take-profit $154.92 (+3.8%), stop $132.49, full target $182.96 (~33 sh, ~$555 at risk)
 
-## 34. Global-E Online Ltd. (GLBE) -- [STRONG] 2 signals, strength 2.66
+## 38. Global-E Online Ltd. (GLBE) -- [STRONG] 2 signals, strength 2.66
 - **Fundamentals**: Revenue growth 35.3% YoY; EPS growth 3228.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.93, ROE 23.1%, Net margin 18.4%)
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 35.3% YoY {+1.00} ;; EPS growth 3228.5% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 1.93, ROE 23.1%, Net margin 18.4%) {+0.36} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $36.84-$37.80, take-profit $38.28 (+2.6%), stop $34.45, full target $43.07 (~133 sh, ~$382 at risk)
 
-## 35. Eli Lilly and Company (LLY) -- [STRONG] 2 signals, strength 2.66
+## 39. Eli Lilly and Company (LLY) -- [STRONG] 2 signals, strength 2.66
 - **Fundamentals**: Revenue growth 45.5% YoY; EPS growth 50.6% YoY; Quality checklist passed (Current ratio 1.58, ROE 83.7%, Net margin 31.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 45.5% YoY {+1.00} ;; EPS growth 50.6% YoY {+0.60} ;; Quality checklist passed (Current ratio 1.58, ROE 83.7%, Net margin 31.9%) {+0.27} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.7pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
-- **Trade plan**: entry $1414.40-$1433.80, take-profit $1443.51 (+1.4%), stop $1365.88, full target $1540.53 (~3 sh, ~$175 at risk)
+- **Trade plan**: entry $1414.40-$1433.80, take-profit $1443.51 (+1.4%), stop $1365.88, full target $1540.54 (~3 sh, ~$175 at risk)
 
-## 36. Woodward, Inc. (WWD) -- [STRONG] 2 signals, strength 2.65
+## 40. Life Time Group Holdings, Inc. (LTH) -- [STRONG] 2 signals, strength 2.65
+- **Fundamentals**: Revenue growth 13.0% YoY; EPS growth 43.6% YoY
+- **Technical**: Volume spike (4.6x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.6pts (20d)
+- **Score breakdown**: Fundamentals +1.26 = EPS growth 43.6% YoY {+1.00} ;; Revenue growth 13.0% YoY {+0.26} || Technical +1.39 = Volume spike (4.6x average) {+0.92} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 4.6pts (20d) {+0.11}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $46.84-$47.70, take-profit $48.13 (+1.8%), stop $44.69, full target $52.43 (~105 sh, ~$271 at risk)
+
+## 41. Woodward, Inc. (WWD) -- [STRONG] 2 signals, strength 2.65
 - **Fundamentals**: Revenue growth 22.1% YoY; EPS growth 32.1% YoY; Quality checklist passed (D/E 0.58, Current ratio 2.04, ROE 23.1%, Net margin 13.3%)
 - **Technical**: Outperforming S&P 500 by 11.7pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = EPS growth 32.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.58, Current ratio 2.04, ROE 23.1%, Net margin 13.3%) {+0.60} ;; Revenue growth 22.1% YoY {+0.27} || Technical +0.78 = Outperforming S&P 500 by 11.7pts (20d) {+0.78}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $355.16-$362.76, take-profit $366.55 (+2.1%), stop $336.19, full target $404.50 (~13 sh, ~$296 at risk)
+- **Trade plan**: entry $355.16-$362.76, take-profit $366.55 (+2.1%), stop $336.19, full target $404.51 (~13 sh, ~$296 at risk)
 
-## 37. Life Time Group Holdings, Inc. (LTH) -- [STRONG] 2 signals, strength 2.64
-- **Fundamentals**: Revenue growth 13.0% YoY; EPS growth 43.6% YoY
-- **Technical**: Volume spike (4.6x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.6pts (20d)
-- **Score breakdown**: Fundamentals +1.26 = EPS growth 43.6% YoY {+1.00} ;; Revenue growth 13.0% YoY {+0.26} || Technical +1.38 = Volume spike (4.6x average) {+0.91} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 4.6pts (20d) {+0.11}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $46.84-$47.70, take-profit $48.13 (+1.8%), stop $44.69, full target $52.43 (~105 sh, ~$271 at risk)
-
-## 38. FIGS, Inc. (FIGS) -- [STRONG] 2 signals, strength 2.64 · ↩ Back (was Day 4)
+## 42. FIGS, Inc. (FIGS) -- [STRONG] 2 signals, strength 2.64
 - **Fundamentals**: Revenue growth 28.9% YoY; EPS growth 276.6% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.94, ROE 16.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.8pts (20d)
 - **Score breakdown**: Fundamentals +1.85 = EPS growth 276.6% YoY {+1.00} ;; Revenue growth 28.9% YoY {+0.58} ;; Quality checklist passed (D/E 0.00, Current ratio 4.94, ROE 16.4%) {+0.27} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $21.53-$22.07, take-profit $22.34 (+2.5%), stop $20.17, full target $25.07 (~229 sh, ~$374 at risk)
 
-## 39. Brookfield Asset Management Inc Class A Limited Voting Shares (BAM) -- [STRONG] 2 signals, strength 2.63
+## 43. Virtu Financial, Inc. (VIRT) -- [STRONG] 2 signals, strength 2.63 · ↩ Back (was Day 4)
+- **Fundamentals**: Revenue growth 65.8% YoY; EPS growth 46.3% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.1pts (20d)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 65.8% YoY {+1.00} ;; EPS growth 46.3% YoY {+0.60} || Technical +1.03 = Outperforming S&P 500 by 10.1pts (20d) {+0.67} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $59.26-$60.64, take-profit $61.32 (+2.3%), stop $55.84, full target $68.18 (~83 sh, ~$341 at risk)
+
+## 44. Brookfield Asset Management Inc Class A Limited Voting Shares (BAM) -- [STRONG] 2 signals, strength 2.63
 - **Fundamentals**: Revenue growth 87.2% YoY; EPS growth 81.6% YoY; Quality checklist passed (D/E 0.45, ROE 57.9%, Net margin 72.8%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 87.2% YoY {+1.00} ;; EPS growth 81.6% YoY {+0.60} ;; Quality checklist passed (D/E 0.45, ROE 57.9%, Net margin 72.8%) {+0.27} || Technical +0.76 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.1pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $53.45-$54.27, take-profit $54.68 (+1.5%), stop $51.40, full target $58.77 (~92 sh, ~$226 at risk)
 
-## 40. BrightSpring Health Services, Inc. (BTSG) -- [STRONG] 2 signals, strength 2.63
+## 45. BrightSpring Health Services, Inc. (BTSG) -- [STRONG] 2 signals, strength 2.63
 - **Fundamentals**: Revenue growth 22.9% YoY; EPS growth 207.1% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +1.46 = EPS growth 207.1% YoY {+1.00} ;; Revenue growth 22.9% YoY {+0.46} || Technical +1.17 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 4.7pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $69.15-$70.43, take-profit $71.08 (+1.8%), stop $65.92, full target $77.52 (~71 sh, ~$274 at risk)
 
-## 41. Match Group, Inc. (MTCH) -- [STRONG] 2 signals, strength 2.62
+## 46. Match Group, Inc. (MTCH) -- [STRONG] 2 signals, strength 2.62
 - **Fundamentals**: EPS growth 37.6% YoY; Quality checklist passed (D/E 0.99, ROE 17.7%, Net margin 20.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.2pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 37.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.99, ROE 17.7%, Net margin 20.7%) {+0.45} || Technical +1.17 = Outperforming S&P 500 by 12.2pts (20d) {+0.81} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $42.29-$42.93, take-profit $43.25 (+1.5%), stop $40.69, full target $46.46 (~117 sh, ~$225 at risk)
+- **Trade plan**: entry $42.29-$42.93, take-profit $43.25 (+1.5%), stop $40.68, full target $46.46 (~117 sh, ~$225 at risk)
 
-## 42. Victory Capital Holdings, Inc. (VCTR) -- [STRONG] 2 signals, strength 2.62 · 📅 Day 3 (-1.6% since 1st alert)
+## 47. TAL Education Group American Depositary Shares (TAL) -- [STRONG] 2 signals, strength 2.62
+- **Fundamentals**: Revenue growth 25.4% YoY; EPS growth 349.7% YoY; Quality checklist passed (D/E 0.01, Current ratio 2.17, ROE 19.0%, Net margin 22.1%)
+- **Technical**: MACD bullish crossover; Outperforming S&P 500 by 0.4pts (20d)
+- **Score breakdown**: Fundamentals +1.90 = EPS growth 349.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.01, Current ratio 2.17, ROE 19.0%, Net margin 22.1%) {+0.60} ;; Revenue growth 25.4% YoY {+0.30} || Technical +0.72 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 0.4pts (20d) {+0.02}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $9.66-$9.84, take-profit $9.92 (+1.7%), stop $9.24, full target $10.77 (~512 sh, ~$262 at risk)
+
+## 48. Victory Capital Holdings, Inc. (VCTR) -- [STRONG] 2 signals, strength 2.62
 - **Fundamentals**: Revenue growth 36.9% YoY; EPS growth 61.2% YoY; Quality checklist passed (D/E 0.40, ROE 19.0%, Net margin 28.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.7pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 36.9% YoY {+1.00} ;; EPS growth 61.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.40, ROE 19.0%, Net margin 28.6%) {+0.27} || Technical +0.75 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.7pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $125.39-$127.93, take-profit $129.21 (+2.0%), stop $119.01, full target $141.96 (~39 sh, ~$298 at risk)
 
-## 43. Rhythm Pharmaceuticals, Inc. (RYTM) -- [STRONG] 2 signals, strength 2.61
+## 49. Rhythm Pharmaceuticals, Inc. (RYTM) -- [STRONG] 2 signals, strength 2.61
 - **Fundamentals**: Revenue growth 61.0% YoY; Analyst sentiment improving: 22 buy/strongBuy vs. 21 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.6pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.12 = Revenue growth 61.0% YoY {+1.00} ;; Analyst sentiment improving: 22 buy/strongBuy vs. 21 last month {+0.12} || Technical +1.49 = Outperforming S&P 500 by 10.6pts (20d) {+0.71} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
@@ -308,396 +349,339 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -69.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Trade plan**: entry $120.53-$122.91, take-profit $124.09 (+1.9%), stop $114.61, full target $135.94 (~41 sh, ~$292 at risk)
 
-## 44. Arbutus Biopharma Corporation (ABUS) -- [STRONG] 2 signals, strength 2.60
-- **Fundamentals**: Revenue growth 1142.6% YoY; Quality checklist passed (D/E 0.04, Current ratio 15.73, ROE 129.1%, Net margin 121.2%)
-- **Technical**: Outperforming S&P 500 by 17.5pts (20d)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 1142.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.04, Current ratio 15.73, ROE 129.1%, Net margin 121.2%) {+0.60} || Technical +1.00 = Outperforming S&P 500 by 17.5pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Trade plan**: entry $4.19-$4.27, take-profit $4.31 (+1.9%), stop $3.99, full target $4.71 (~1182 sh, ~$285 at risk)
-
-## 45. Lattice Semiconductor Corporation (LSCC) -- [STRONG] 2 signals, strength 2.60
+## 50. Lattice Semiconductor Corporation (LSCC) -- [STRONG] 2 signals, strength 2.60
 - **Fundamentals**: Revenue growth 63.4% YoY; EPS growth 60.7% YoY
 - **Technical**: Outperforming S&P 500 by 25.7pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 63.4% YoY {+1.00} ;; EPS growth 60.7% YoY {+0.60} || Technical +1.00 = Outperforming S&P 500 by 25.7pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $135.87-$141.86, take-profit $144.86 (+4.3%), stop $120.90, full target $174.81 (~36 sh, ~$647 at risk)
 
-## 46. IES Holdings, Inc. (IESC) -- [STRONG] 2 signals, strength 2.60
+## 51. Arbutus Biopharma Corporation (ABUS) -- [STRONG] 2 signals, strength 2.60
+- **Fundamentals**: Revenue growth 1142.6% YoY; Quality checklist passed (D/E 0.04, Current ratio 15.73, ROE 129.1%, Net margin 121.2%)
+- **Technical**: Outperforming S&P 500 by 17.5pts (20d)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 1142.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.04, Current ratio 15.73, ROE 129.1%, Net margin 121.2%) {+0.60} || Technical +1.00 = Outperforming S&P 500 by 17.5pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Trade plan**: entry $4.19-$4.27, take-profit $4.31 (+1.9%), stop $3.99, full target $4.71 (~1182 sh, ~$285 at risk)
+
+## 52. IES Holdings, Inc. (IESC) -- [STRONG] 2 signals, strength 2.60 · 📅 Day 3 (-1.3% since 1st alert)
 - **Fundamentals**: Revenue growth 66.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.61, ROE 45.9%, Net margin 12.0%); Analyst sentiment improving: 6 buy/strongBuy vs. 0 last month
 - **Technical**: Outperforming S&P 500 by 9.5pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 66.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 1.61, ROE 45.9%, Net margin 12.0%) {+0.60} ;; Analyst sentiment improving: 6 buy/strongBuy vs. 0 last month {+0.36} || Technical +0.64 = Outperforming S&P 500 by 9.5pts (20d) {+0.64}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $180.82-$187.12, take-profit $190.27 (+3.4%), stop $165.06, full target $221.79 (~27 sh, ~$511 at risk)
 
-## 47. Okta, Inc. (OKTA) -- [STRONG] 2 signals, strength 2.59
+## 53. Okta, Inc. (OKTA) -- [STRONG] 2 signals, strength 2.59
 - **Fundamentals**: Revenue growth 11.4% YoY; EPS growth 94.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 29.6pts (20d)
 - **Score breakdown**: Fundamentals +1.23 = EPS growth 94.4% YoY {+1.00} ;; Revenue growth 11.4% YoY {+0.23} || Technical +1.36 = Outperforming S&P 500 by 29.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $218.61-$228.33, take-profit $233.20 (+4.4%), stop $194.29, full target $281.83 (~22 sh, ~$642 at risk)
 
-## 48. Neurocrine Biosciences, Inc. (NBIX) -- [STRONG] 2 signals, strength 2.59 · 📅 Day 3 (-5.2% since 1st alert)
+## 54. Neurocrine Biosciences, Inc. (NBIX) -- [STRONG] 2 signals, strength 2.59
 - **Fundamentals**: Revenue growth 38.0% YoY; EPS growth 60.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.39, ROE 19.7%, Net margin 19.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.7pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 38.0% YoY {+1.00} ;; EPS growth 60.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 3.39, ROE 19.7%, Net margin 19.0%) {+0.36} || Technical +0.63 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.7pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $162.15-$165.15, take-profit $166.65 (+1.8%), stop $154.65, full target $181.64 (~30 sh, ~$270 at risk)
 
-## 49. MediaAlpha, Inc. (MAX) -- [STRONG] 2 signals, strength 2.58
+## 55. MediaAlpha, Inc. (MAX) -- [STRONG] 2 signals, strength 2.58
 - **Fundamentals**: Revenue growth 15.2% YoY; EPS growth 55.7% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.0pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = EPS growth 55.7% YoY {+1.00} ;; Revenue growth 15.2% YoY {+0.30} || Technical +1.28 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 9.0pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Trade plan**: entry $14.72-$15.08, take-profit $15.26 (+2.4%), stop $13.83, full target $17.04 (~335 sh, ~$359 at risk)
 
-## 50. Ardmore Shipping Corporation (ASC) -- [EXTENDED] 2 signals, strength 2.71 (raw 3.21, 1 extension flag)
-- **Fundamentals**: Revenue growth 21.1% YoY; EPS growth 216.8% YoY; Quality checklist passed (D/E 0.20, Current ratio 4.33, ROE 16.9%, Net margin 30.1%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.1pts (20d)
-- **Score breakdown**: Fundamentals +1.85 = EPS growth 216.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.20, Current ratio 4.33, ROE 16.9%, Net margin 30.1%) {+0.60} ;; Revenue growth 21.1% YoY {+0.25} || Technical +1.36 = Outperforming S&P 500 by 18.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+## 56. Howmet Aerospace Inc. (HWM) -- [STRONG] 2 signals, strength 2.57
+- **Fundamentals**: Revenue growth 22.0% YoY; EPS growth 43.0% YoY; Quality checklist passed (D/E 0.57, Current ratio 2.13, ROE 36.7%, Net margin 21.1%); Analyst sentiment improving: 26 buy/strongBuy vs. 23 last month
+- **Technical**: Outperforming S&P 500 by 9.7pts (20d)
+- **Score breakdown**: Fundamentals +1.93 = EPS growth 43.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.57, Current ratio 2.13, ROE 36.7%, Net margin 21.1%) {+0.60} ;; Revenue growth 22.0% YoY {+0.26} ;; Analyst sentiment improving: 26 buy/strongBuy vs. 23 last month {+0.06} || Technical +0.64 = Outperforming S&P 500 by 9.7pts (20d) {+0.64}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +3.7% today (1.0 ATR). The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($18.77).
-- **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $19.29-$19.63, take-profit $19.79 (+1.7%), stop $18.46, full target $21.45 (~256 sh, ~$255 at risk)
+- **Trade plan**: entry $227.09-$230.93, take-profit $232.85 (+1.7%), stop $217.49, full target $252.04 (~21 sh, ~$242 at risk)
 
-## 51. Cboe Global Markets, Inc. (CBOE) -- [EXTENDED] 2 signals, strength 2.61 (raw 3.61, 2 extension flags) · 📅 Day 4 (+5.4% since 1st alert)
-- **Fundamentals**: Revenue growth 14.3% YoY; EPS growth 50.8% YoY; Quality checklist passed (D/E 0.28, Current ratio 1.87, ROE 26.8%, Net margin 28.1%)
-- **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
-- **Score breakdown**: Fundamentals +1.77 = EPS growth 50.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, Current ratio 1.87, ROE 26.8%, Net margin 28.1%) {+0.60} ;; Revenue growth 14.3% YoY {+0.17} || Technical +1.84 = Outperforming S&P 500 by 14.2pts (20d) {+0.95} ;; MACD bullish crossover {+0.42} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (1.1x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +1.4% today (0.5 ATR), +6.8% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($383.52).
-- **Extension flags**: chase risk (big move today); already +5.4% since first alert
-- **Trade plan**: entry $385.95-$391.53, take-profit $394.32 (+1.4%), stop $371.99, full target $422.25 (~12 sh, ~$201 at risk)
-
-## 52. Welltower Inc. (WELL) -- [EXTENDED] 2 signals, strength 2.60 (raw 3.10, 1 extension flag) · 📅 Day 4 (+1.6% since 1st alert)
-- **Fundamentals**: Revenue growth 39.2% YoY; EPS growth 57.2% YoY; Quality checklist passed (D/E 0.47, Current ratio 2.01, Net margin 12.1%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.0pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
-- **Score breakdown**: Fundamentals +1.87 = Revenue growth 39.2% YoY {+1.00} ;; EPS growth 57.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.47, Current ratio 2.01, Net margin 12.1%) {+0.27} || Technical +1.23 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.0pts (20d) {+0.17}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.8x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: +5.1% over ~5 days (2.3 ATR). The entry zone is built off the latest price, so it has moved up with the run -- consider waiting for a pullback.
-- **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $253.07-$255.73, take-profit $257.05 (+1.0%), stop $246.44, full target $270.32 (~19 sh, ~$151 at risk)
-
-## 53. Gen Digital Inc. (GEN) -- [EXTENDED] 2 signals, strength 2.58 (raw 3.08, 1 extension flag)
-- **Fundamentals**: Revenue growth 16.9% YoY; EPS growth 117.0% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
-- **Score breakdown**: Fundamentals +1.34 = EPS growth 117.0% YoY {+1.00} ;; Revenue growth 16.9% YoY {+0.34} || Technical +1.74 = Outperforming S&P 500 by 14.3pts (20d) {+0.95} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +4.0% today (1.0 ATR). The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($31.55).
-- **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $32.50-$33.12, take-profit $33.43 (+1.9%), stop $30.95, full target $36.52 (~152 sh, ~$282 at risk)
-
-## 54. DocuSign, Inc. (DOCU) -- [EXTENDED] 2 signals, strength 2.50 (raw 3.00, 1 extension flag)
+## 57. DocuSign, Inc. (DOCU) -- [EXTENDED] 2 signals, strength 2.50 (raw 3.00, 1 extension flag)
 - **Fundamentals**: EPS growth 26.3% YoY; Quality checklist passed (D/E 0.00, ROE 20.0%, Net margin 10.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 17.9pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 71.4% below all-time high ($310.05) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.33 = EPS growth 26.3% YoY {+0.88} ;; Quality checklist passed (D/E 0.00, ROE 20.0%, Net margin 10.4%) {+0.45} || Technical +1.67 = Outperforming S&P 500 by 17.9pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 71.4% below all-time high ($310.05) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +0.9% today (0.2 ATR), +14.0% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($87.96).
+- ⚠️ **CAUTION**: New 52-week high but on light volume (1.4x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: +14.0% over ~5 days (2.3 ATR). The entry zone is built off the latest price, so it has moved up with the run -- consider waiting for a pullback.
 - **Extension flags**: chase risk (big move today)
 - **Trade plan**: entry $87.59-$89.93, take-profit $91.11 (+2.6%), stop $81.71, full target $102.86 (~56 sh, ~$395 at risk)
 
-## 55. Paylocity Holding Corporation (PCTY) -- [EXTENDED] 2 signals, strength 2.37 (raw 2.87, 1 extension flag) · 📅 Day 3 (+0.3% since 1st alert)
+## 58. Paylocity Holding Corporation (PCTY) -- [EXTENDED] 2 signals, strength 2.37 (raw 2.87, 1 extension flag)
 - **Fundamentals**: Revenue growth 10.6% YoY; EPS growth 29.1% YoY; Quality checklist passed (D/E 0.07, ROE 24.0%, Net margin 15.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.8pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 38.4% below all-time high ($305.75) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.55 = EPS growth 29.1% YoY {+0.97} ;; Quality checklist passed (D/E 0.07, ROE 24.0%, Net margin 15.4%) {+0.45} ;; Revenue growth 10.6% YoY {+0.13} || Technical +1.32 = Outperforming S&P 500 by 9.8pts (20d) {+0.65} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 38.4% below all-time high ($305.75) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.5x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +1.0% today (0.3 ATR), +7.3% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($186.62).
+- ⚠️ **CAUTION**: +7.3% over ~5 days (2.3 ATR). The entry zone is built off the latest price, so it has moved up with the run -- consider waiting for a pullback.
 - **Extension flags**: chase risk (big move today)
 - **Trade plan**: entry $187.11-$189.87, take-profit $191.26 (+1.5%), stop $180.19, full target $205.09 (~26 sh, ~$216 at risk)
 
-## 56. OUTFRONT Media Inc. (OUT) -- [EXTENDED] 2 signals, strength 2.29 (raw 2.79, 1 extension flag)
-- **Fundamentals**: EPS growth 104.8% YoY
-- **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.4pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 104.8% YoY {+1.00} || Technical +1.79 = Outperforming S&P 500 by 13.4pts (20d) {+0.90} ;; MACD bullish crossover {+0.42} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +3.1% today (1.2 ATR). The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($32.92).
+## 59. Magnite, Inc. (MGNI) -- [EXTENDED] 2 signals, strength 2.30 (raw 2.80, 1 extension flag) · ↩ Back (was Day 4)
+- **Fundamentals**: EPS growth 218.8% YoY; Quality checklist passed (D/E 0.60, ROE 19.4%, Net margin 23.6%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 50.0% below all-time high ($61.80) -- possible overhead resistance
+- **Score breakdown**: Fundamentals +1.45 = EPS growth 218.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.60, ROE 19.4%, Net margin 23.6%) {+0.45} || Technical +1.35 = Outperforming S&P 500 by 10.2pts (20d) {+0.68} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 50.0% below all-time high ($61.80) -- possible overhead resistance {+0.06}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: +10.3% over ~5 days (2.1 ATR). The entry zone is built off the latest price, so it has moved up with the run -- consider waiting for a pullback.
 - **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $33.72-$34.16, take-profit $34.37 (+1.3%), stop $32.65, full target $36.52 (~147 sh, ~$190 at risk)
+- **Trade plan**: entry $30.57-$31.25, take-profit $31.58 (+2.2%), stop $28.89, full target $34.96 (~161 sh, ~$326 at risk)
 
-## 57. United Natural Foods, Inc. (UNFI) -- [EXTENDED] 2 signals, strength 2.25 (raw 2.75, 1 extension flag)
-- **Fundamentals**: EPS growth 50.4% YoY
-- **Technical**: Volume spike (2.6x average); MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.3pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 50.4% YoY {+1.00} || Technical +1.75 = Outperforming S&P 500 by 20.3pts (20d) {+1.00} ;; MACD bullish crossover {+0.42} ;; Price above rising 50/200-day MAs {+0.22} ;; Volume spike (2.6x average) {+0.11}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-08) -- gap risk on a swing hold
-- ⚠️ **CAUTION**: up +13.8% today (3.0 ATR), +18.1% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($48.65).
-- **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $54.83-$55.95, take-profit $56.51 (+2.0%), stop $52.02, full target $62.12 (~90 sh, ~$303 at risk)
-
-## 58. Tidewater Inc. (TDW) -- [EXTENDED] 2 signals, strength 2.21 (raw 2.71, 1 extension flag)
-- **Fundamentals**: EPS growth 78.8% YoY; Quality checklist passed (D/E 0.50, Current ratio 2.90, ROE 19.2%, Net margin 19.4%); Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month
-- **Technical**: Outperforming S&P 500 by 16.8pts (20d)
-- **Score breakdown**: Fundamentals +1.71 = EPS growth 78.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.50, Current ratio 2.90, ROE 19.2%, Net margin 19.4%) {+0.60} ;; Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month {+0.11} || Technical +1.00 = Outperforming S&P 500 by 16.8pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +5.4% today (1.3 ATR). The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($76.16).
-- **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $79.48-$81.12, take-profit $81.94 (+2.0%), stop $75.38, full target $90.14 (~62 sh, ~$305 at risk)
-
-## 59. Paycom Software, Inc. (PAYC) -- [EXTENDED] 2 signals, strength 2.17 (raw 2.67, 1 extension flag)
+## 60. Paycom Software, Inc. (PAYC) -- [EXTENDED] 2 signals, strength 2.17 (raw 2.67, 1 extension flag)
 - **Fundamentals**: EPS growth 29.8% YoY
 - **Technical**: 20/50-day MA bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.7pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = EPS growth 29.8% YoY {+0.99} || Technical +1.68 = Outperforming S&P 500 by 14.7pts (20d) {+0.98} ;; 20/50-day MA bullish crossover {+0.48} ;; Price above rising 50/200-day MAs {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
-- ⚠️ **CAUTION**: up +1.3% today (0.4 ATR), +10.3% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($258.60).
+- ⚠️ **CAUTION**: +10.3% over ~5 days (2.8 ATR). The entry zone is built off the latest price, so it has moved up with the run -- consider waiting for a pullback.
 - **Extension flags**: chase risk (big move today)
 - **Trade plan**: entry $259.79-$264.17, take-profit $266.35 (+1.7%), stop $248.86, full target $288.22 (~19 sh, ~$249 at risk)
 
-## 60. TAL Education Group American Depositary Shares (TAL) -- [EXTENDED] 2 signals, strength 2.12 (raw 2.62, 1 extension flag)
-- **Fundamentals**: Revenue growth 25.4% YoY; EPS growth 349.7% YoY; Quality checklist passed (D/E 0.01, Current ratio 2.17, ROE 19.0%, Net margin 22.1%)
-- **Technical**: MACD bullish crossover; Outperforming S&P 500 by 0.4pts (20d)
-- **Score breakdown**: Fundamentals +1.90 = EPS growth 349.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.01, Current ratio 2.17, ROE 19.0%, Net margin 22.1%) {+0.60} ;; Revenue growth 25.4% YoY {+0.30} || Technical +0.72 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 0.4pts (20d) {+0.02}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **CAUTION**: up +3.7% today (1.0 ATR). The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($9.40).
-- **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $9.66-$9.84, take-profit $9.92 (+1.7%), stop $9.24, full target $10.77 (~512 sh, ~$262 at risk)
-
-## 61. Howmet Aerospace Inc. (HWM) -- [MODERATE] 2 signals, strength 2.57
-- **Fundamentals**: Revenue growth 22.0% YoY; EPS growth 43.0% YoY; Quality checklist passed (D/E 0.57, Current ratio 2.13, ROE 36.7%, Net margin 21.1%); Analyst sentiment improving: 26 buy/strongBuy vs. 23 last month
-- **Technical**: Outperforming S&P 500 by 9.7pts (20d)
-- **Score breakdown**: Fundamentals +1.93 = EPS growth 43.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.57, Current ratio 2.13, ROE 36.7%, Net margin 21.1%) {+0.60} ;; Revenue growth 22.0% YoY {+0.26} ;; Analyst sentiment improving: 26 buy/strongBuy vs. 23 last month {+0.06} || Technical +0.64 = Outperforming S&P 500 by 9.7pts (20d) {+0.64}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 62. Yum! Brands, Inc. (YUM) -- [MODERATE] 2 signals, strength 2.56
+## 61. Yum! Brands, Inc. (YUM) -- [MODERATE] 2 signals, strength 2.56
 - **Fundamentals**: EPS growth 142.8% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.0pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 142.8% YoY {+1.00} || Technical +1.56 = MACD bullish crossover {+0.70} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; Outperforming S&P 500 by 9.0pts (20d) {+0.08}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 63. Brinker International, Inc. (EAT) -- [MODERATE] 2 signals, strength 2.56
+## 62. Brinker International, Inc. (EAT) -- [MODERATE] 2 signals, strength 2.56
 - **Fundamentals**: Revenue growth 39.7% YoY; EPS growth 60.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.9pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 39.7% YoY {+1.00} ;; EPS growth 60.1% YoY {+0.60} || Technical +0.96 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.9pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 64. CME Group Inc. (CME) -- [MODERATE] 2 signals, strength 2.54
+## 63. CME Group Inc. (CME) -- [MODERATE] 2 signals, strength 2.54
 - **Fundamentals**: Revenue growth 12.3% YoY; EPS growth 17.1% YoY; Quality checklist passed (D/E 0.12, ROE 16.3%, Net margin 34.8%)
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.7pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = Quality checklist passed (D/E 0.12, ROE 16.3%, Net margin 34.8%) {+0.75} ;; EPS growth 17.1% YoY {+0.34} ;; Revenue growth 12.3% YoY {+0.15} || Technical +1.30 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 9.7pts (20d) {+0.39} ;; Price above rising 50/200-day MAs {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 65. CoreCivic, Inc. (CXW) -- [MODERATE] 2 signals, strength 2.53 · 📅 Day 3
+## 64. CoreCivic, Inc. (CXW) -- [MODERATE] 2 signals, strength 2.53
 - **Fundamentals**: Revenue growth 26.9% YoY; EPS growth 1458.3% YoY; Quality checklist passed (D/E 0.87, Current ratio 1.66, ROE 88.7%, Net margin 54.6%)
 - **Technical**: Outperforming S&P 500 by 9.2pts (20d)
 - **Score breakdown**: Fundamentals +1.92 = EPS growth 1458.3% YoY {+1.00} ;; Quality checklist passed (D/E 0.87, Current ratio 1.66, ROE 88.7%, Net margin 54.6%) {+0.60} ;; Revenue growth 26.9% YoY {+0.32} || Technical +0.61 = Outperforming S&P 500 by 9.2pts (20d) {+0.61}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 66. Arista Networks, Inc. (ANET) -- [MODERATE] 2 signals, strength 2.52 · 📅 Day 3
+## 65. Arista Networks, Inc. (ANET) -- [MODERATE] 2 signals, strength 2.52 · 📅 Day 4
 - **Fundamentals**: Revenue growth 40.7% YoY; EPS growth 41.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.05, ROE 33.3%, Net margin 40.0%); Analyst sentiment improving: 35 buy/strongBuy vs. 34 last month
 - **Technical**: Outperforming S&P 500 by 7.8pts (20d)
 - **Score breakdown**: Fundamentals +2.00 = Revenue growth 40.7% YoY {+1.00} ;; EPS growth 41.7% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 3.05, ROE 33.3%, Net margin 40.0%) {+0.36} ;; Analyst sentiment improving: 35 buy/strongBuy vs. 34 last month {+0.04} || Technical +0.52 = Outperforming S&P 500 by 7.8pts (20d) {+0.52}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 67. Cadence Design Systems, Inc. (CDNS) -- [MODERATE] 2 signals, strength 2.51
+## 66. Cadence Design Systems, Inc. (CDNS) -- [MODERATE] 2 signals, strength 2.51
 - **Fundamentals**: Revenue growth 17.6% YoY; EPS growth 29.8% YoY; Quality checklist passed (D/E 0.45, Current ratio 2.86, ROE 21.4%, Net margin 22.5%)
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +1.81 = Quality checklist passed (D/E 0.45, Current ratio 2.86, ROE 21.4%, Net margin 22.5%) {+1.00} ;; EPS growth 29.8% YoY {+0.60} ;; Revenue growth 17.6% YoY {+0.21} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 68. Scorpio Tankers Inc. (STNG) -- [MODERATE] 2 signals, strength 2.50
+## 67. Scorpio Tankers Inc. (STNG) -- [MODERATE] 2 signals, strength 2.50
 - **Fundamentals**: Revenue growth 39.5% YoY; EPS growth 217.4% YoY; Quality checklist passed (D/E 0.19, Current ratio 9.33, ROE 27.1%, Net margin 77.1%)
 - **Technical**: Outperforming S&P 500 by 8.2pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 39.5% YoY {+1.00} ;; EPS growth 217.4% YoY {+0.60} ;; Quality checklist passed (D/E 0.19, Current ratio 9.33, ROE 27.1%, Net margin 77.1%) {+0.36} || Technical +0.54 = Outperforming S&P 500 by 8.2pts (20d) {+0.54}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 69. Privia Health Group, Inc. (PRVA) -- [MODERATE] 2 signals, strength 2.50
+## 68. Privia Health Group, Inc. (PRVA) -- [MODERATE] 2 signals, strength 2.50
 - **Fundamentals**: Revenue growth 19.2% YoY; EPS growth 85.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.3pts (20d)
 - **Score breakdown**: Fundamentals +1.38 = EPS growth 85.6% YoY {+1.00} ;; Revenue growth 19.2% YoY {+0.38} || Technical +1.12 = Outperforming S&P 500 by 11.3pts (20d) {+0.76} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 70. Shell PLC American Depositary Shares (each representing two (2) (SHEL) -- [MODERATE] 2 signals, strength 2.49
+## 69. Shell PLC American Depositary Shares (each representing two (2) (SHEL) -- [MODERATE] 2 signals, strength 2.49
 - **Fundamentals**: Revenue growth 19.4% YoY; EPS growth 137.1% YoY; Quality checklist passed (D/E 0.43, ROE 18.0%, Net margin 10.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.2pts (20d)
 - **Score breakdown**: Fundamentals +1.68 = EPS growth 137.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.43, ROE 18.0%, Net margin 10.2%) {+0.45} ;; Revenue growth 19.4% YoY {+0.23} || Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.2pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 71. Smith & Wesson Brands, Inc. (SWBI) -- [MODERATE] 2 signals, strength 2.49
-- **Fundamentals**: Earnings beat by 63.4% (5d ago); Revenue growth 17.0% YoY; EPS growth 86.7% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.1pts (20d)
-- **Score breakdown**: Fundamentals +1.80 = Earnings beat by 63.4% (5d ago) {+1.00} ;; EPS growth 86.7% YoY {+0.60} ;; Revenue growth 17.0% YoY {+0.20} || Technical +0.68 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.1pts (20d) {+0.08}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 72. PTC Inc. (PTC) -- [MODERATE] 2 signals, strength 2.48
+## 70. PTC Inc. (PTC) -- [MODERATE] 2 signals, strength 2.48
 - **Fundamentals**: EPS growth 45.4% YoY; Quality checklist passed (D/E 0.47, Current ratio 1.63, ROE 28.3%, Net margin 37.8%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.3pts (20d); 52-week high, but still 9.1% below all-time high ($216.53) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 45.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.47, Current ratio 1.63, ROE 28.3%, Net margin 37.8%) {+0.60} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; 52-week high, but still 9.1% below all-time high ($216.53) -- possible overhead resistance {+0.18} ;; Outperforming S&P 500 by 4.3pts (20d) {+0.10}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.4x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 73. ExlService Holdings, Inc. (EXLS) -- [MODERATE] 2 signals, strength 2.48
+## 71. ExlService Holdings, Inc. (EXLS) -- [MODERATE] 2 signals, strength 2.48
 - **Fundamentals**: Revenue growth 15.6% YoY; EPS growth 13.7% YoY; Quality checklist passed (D/E 0.33, Current ratio 2.56, ROE 29.9%, Net margin 11.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.7pts (20d)
 - **Score breakdown**: Fundamentals +1.47 = Quality checklist passed (D/E 0.33, Current ratio 2.56, ROE 29.9%, Net margin 11.1%) {+1.00} ;; Revenue growth 15.6% YoY {+0.31} ;; EPS growth 13.7% YoY {+0.16} || Technical +1.01 = Outperforming S&P 500 by 9.7pts (20d) {+0.65} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 74. SiriusPoint Ltd. (SPNT) -- [MODERATE] 2 signals, strength 2.48
+## 72. SiriusPoint Ltd. (SPNT) -- [MODERATE] 2 signals, strength 2.48
 - **Fundamentals**: Revenue growth 18.7% YoY; EPS growth 135.9% YoY; Quality checklist passed (D/E 0.28, ROE 21.7%, Net margin 14.8%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.2pts (20d)
 - **Score breakdown**: Fundamentals +1.67 = EPS growth 135.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, ROE 21.7%, Net margin 14.8%) {+0.45} ;; Revenue growth 18.7% YoY {+0.22} || Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.2pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 75. Wolverine World Wide, Inc. (WWW) -- [MODERATE] 2 signals, strength 2.48
+## 73. Wolverine World Wide, Inc. (WWW) -- [MODERATE] 2 signals, strength 2.48
 - **Fundamentals**: EPS growth 67.5% YoY; Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.4pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = EPS growth 67.5% YoY {+1.00} ;; Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month {+0.12} || Technical +1.36 = Outperforming S&P 500 by 16.4pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 76. Range Resources Corporation (RRC) -- [MODERATE] 2 signals, strength 2.48
+## 74. Range Resources Corporation (RRC) -- [MODERATE] 2 signals, strength 2.48
 - **Fundamentals**: Revenue growth 17.8% YoY; EPS growth 57.9% YoY; Quality checklist passed (D/E 0.28, ROE 19.3%, Net margin 26.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.3pts (20d)
 - **Score breakdown**: Fundamentals +1.66 = EPS growth 57.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, ROE 19.3%, Net margin 26.2%) {+0.45} ;; Revenue growth 17.8% YoY {+0.21} || Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.3pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 77. TG Therapeutics, Inc. (TGTX) -- [MODERATE] 2 signals, strength 2.47
+## 75. TG Therapeutics, Inc. (TGTX) -- [MODERATE] 2 signals, strength 2.47
 - **Fundamentals**: Revenue growth 68.8% YoY; Quality checklist passed (Current ratio 6.25, ROE 17.6%, Net margin 11.8%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.0pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 68.8% YoY {+1.00} ;; Quality checklist passed (Current ratio 6.25, ROE 17.6%, Net margin 11.8%) {+0.45} || Technical +1.02 = Outperforming S&P 500 by 10.0pts (20d) {+0.66} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 78. Broadstone Net Lease, Inc. (BNL) -- [MODERATE] 2 signals, strength 2.47
+## 76. Broadstone Net Lease, Inc. (BNL) -- [MODERATE] 2 signals, strength 2.47
 - **Fundamentals**: EPS growth 60.8% YoY; Quality checklist passed (D/E 0.87, Current ratio 1.64, Net margin 30.3%)
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 5.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 60.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.87, Current ratio 1.64, Net margin 30.3%) {+0.45} || Technical +1.02 = 20/50-day MA bullish crossover {+0.80} ;; Outperforming S&P 500 by 5.5pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 79. Toast, Inc. (TOST) -- [MODERATE] 2 signals, strength 2.46
+## 77. Toast, Inc. (TOST) -- [MODERATE] 2 signals, strength 2.46
 - **Fundamentals**: Revenue growth 22.1% YoY; EPS growth 107.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.44, ROE 26.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.7pts (20d)
 - **Score breakdown**: Fundamentals +1.72 = EPS growth 107.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.44, ROE 26.1%) {+0.45} ;; Revenue growth 22.1% YoY {+0.27} || Technical +0.75 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.7pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 80. Chime Financial, Inc. (CHYM) -- [MODERATE] 2 signals, strength 2.46 · ↩ Back (was Day 3)
+## 78. Chime Financial, Inc. (CHYM) -- [MODERATE] 2 signals, strength 2.46 · ↩ Back (was Day 3)
 - **Fundamentals**: Revenue growth 65.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.9pts (20d); 52-week high, but still 2.6% below all-time high ($37.11) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 65.5% YoY {+1.00} || Technical +1.46 = Outperforming S&P 500 by 14.9pts (20d) {+0.99} ;; Price above rising 50/200-day MAs {+0.36} ;; 52-week high, but still 2.6% below all-time high ($37.11) -- possible overhead resistance {+0.11}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 81. American Healthcare REIT, Inc. (AHR) -- [MODERATE] 2 signals, strength 2.46 · 📅 Day 3
+## 79. American Healthcare REIT, Inc. (AHR) -- [MODERATE] 2 signals, strength 2.46
 - **Fundamentals**: Revenue growth 21.5% YoY; EPS growth 246.2% YoY; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.0pts (20d)
 - **Score breakdown**: Fundamentals +1.50 = EPS growth 246.2% YoY {+1.00} ;; Revenue growth 21.5% YoY {+0.43} ;; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month {+0.07} || Technical +0.96 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 9.0pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 82. Automatic Data Processing, Inc. (ADP) -- [MODERATE] 2 signals, strength 2.45
+## 80. Samsara Inc. (IOT) -- [MODERATE] 2 signals, strength 2.45 · 📅 Day 3
+- **Fundamentals**: Revenue growth 29.7% YoY; EPS growth 579.0% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.5pts (20d)
+- **Score breakdown**: Fundamentals +1.59 = EPS growth 579.0% YoY {+1.00} ;; Revenue growth 29.7% YoY {+0.59} || Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.5pts (20d) {+0.26}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 81. Automatic Data Processing, Inc. (ADP) -- [MODERATE] 2 signals, strength 2.45
 - **Fundamentals**: EPS growth 11.2% YoY; Quality checklist passed (D/E 0.82, ROE 75.8%, Net margin 20.3%); Analyst sentiment improving: 9 buy/strongBuy vs. 7 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.3pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.12 = Quality checklist passed (D/E 0.82, ROE 75.8%, Net margin 20.3%) {+0.75} ;; Analyst sentiment improving: 9 buy/strongBuy vs. 7 last month {+0.24} ;; EPS growth 11.2% YoY {+0.13} || Technical +1.33 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Outperforming S&P 500 by 10.3pts (20d) {+0.41} ;; Price above rising 50/200-day MAs {+0.22}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.6x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 83. Diamondrock Hospitality Company (DRH) -- [MODERATE] 2 signals, strength 2.44
+## 82. Diamondrock Hospitality Company (DRH) -- [MODERATE] 2 signals, strength 2.44
 - **Fundamentals**: EPS growth 158.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 158.0% YoY {+1.00} || Technical +1.44 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Outperforming S&P 500 by 9.3pts (20d) {+0.22} ;; Price above rising 50/200-day MAs {+0.13}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (1.0x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 84. PACS Group, Inc. (PACS) -- [MODERATE] 2 signals, strength 2.44
+## 83. PACS Group, Inc. (PACS) -- [MODERATE] 2 signals, strength 2.44
 - **Fundamentals**: Revenue growth 45.1% YoY; EPS growth 115.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 45.1% YoY {+1.00} ;; EPS growth 115.9% YoY {+0.60} || Technical +0.84 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.0pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 85. Riskified Ltd. Class A (RSKD) -- [MODERATE] 2 signals, strength 2.44
+## 84. Riskified Ltd. Class A (RSKD) -- [MODERATE] 2 signals, strength 2.44
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 33.0pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 70.3% below all-time high ($36.92) -- possible overhead resistance
 - **Fundamentals**: Revenue growth 18.5% YoY
 - **Score breakdown**: Technical +1.82 = Outperforming S&P 500 by 33.0pts (20d) {+1.00} ;; MACD bullish crossover {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; 52-week high, but still 70.3% below all-time high ($36.92) -- possible overhead resistance {+0.04} || Fundamentals +0.62 = Revenue growth 18.5% YoY {+0.62}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (1.0x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 86. Kinder Morgan, Inc. (KMI) -- [MODERATE] 2 signals, strength 2.43
+## 85. Kinder Morgan, Inc. (KMI) -- [MODERATE] 2 signals, strength 2.43
 - **Fundamentals**: Revenue growth 11.7% YoY; EPS growth 31.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.6pts (20d)
 - **Score breakdown**: Fundamentals +1.23 = EPS growth 31.9% YoY {+1.00} ;; Revenue growth 11.7% YoY {+0.23} || Technical +1.20 = Outperforming S&P 500 by 12.6pts (20d) {+0.84} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 87. Allstate Corporation (The) (ALL) -- [MODERATE] 2 signals, strength 2.43
+## 86. Allstate Corporation (The) (ALL) -- [MODERATE] 2 signals, strength 2.43
 - **Fundamentals**: EPS growth 42.4% YoY; Quality checklist passed (D/E 0.24, ROE 36.3%, Net margin 16.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 42.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.24, ROE 36.3%, Net margin 16.6%) {+0.45} || Technical +0.98 = Outperforming S&P 500 by 9.3pts (20d) {+0.62} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 88. SailPoint, Inc. (SAIL) -- [MODERATE] 2 signals, strength 2.42
-- **Fundamentals**: Revenue growth 20.1% YoY
-- **Technical**: Volume spike (4.4x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 32.4pts (20d)
-- **Score breakdown**: Fundamentals +0.67 = Revenue growth 20.1% YoY {+0.67} || Technical +1.75 = Outperforming S&P 500 by 32.4pts (20d) {+1.00} ;; Volume spike (4.4x average) {+0.53} ;; Price above rising 50/200-day MAs {+0.22}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -16.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Earnings scheduled today (2026-12-08) -- gap risk on a swing hold
-
-## 89. Ralph Lauren Corporation (RL) -- [MODERATE] 2 signals, strength 2.41
+## 87. Ralph Lauren Corporation (RL) -- [MODERATE] 2 signals, strength 2.41
 - **Fundamentals**: Revenue growth 12.8% YoY; EPS growth 28.6% YoY; Quality checklist passed (D/E 0.52, Current ratio 2.13, ROE 38.4%, Net margin 12.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.1pts (20d)
 - **Score breakdown**: Fundamentals +1.72 = Quality checklist passed (D/E 0.52, Current ratio 2.13, ROE 38.4%, Net margin 12.6%) {+1.00} ;; EPS growth 28.6% YoY {+0.57} ;; Revenue growth 12.8% YoY {+0.15} || Technical +0.69 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.1pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 90. Omnicom Group Inc. (OMC) -- [MODERATE] 2 signals, strength 2.41
+## 88. Omnicom Group Inc. (OMC) -- [MODERATE] 2 signals, strength 2.41
 - **Fundamentals**: Revenue growth 46.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.0pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 2.9% below all-time high ($97.80) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 46.7% YoY {+1.00} || Technical +1.41 = Outperforming S&P 500 by 11.0pts (20d) {+0.73} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 2.9% below all-time high ($97.80) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (1.0x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 91. Porch Group, Inc. (PRCH) -- [MODERATE] 2 signals, strength 2.40
+## 89. Porch Group, Inc. (PRCH) -- [MODERATE] 2 signals, strength 2.40
 - **Fundamentals**: Revenue growth 23.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 11.1% below all-time high ($25.66) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.78 = Revenue growth 23.4% YoY {+0.78} || Technical +1.62 = Outperforming S&P 500 by 14.3pts (20d) {+0.95} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 11.1% below all-time high ($25.66) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (1.3x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 92. Rush Street Interactive, Inc. (RSI) -- [MODERATE] 2 signals, strength 2.40
+## 90. Rush Street Interactive, Inc. (RSI) -- [MODERATE] 2 signals, strength 2.40
 - **Fundamentals**: Revenue growth 38.7% YoY; EPS growth 113.4% YoY; Quality checklist passed (D/E 0.02, Current ratio 1.93, ROE 22.0%)
 - **Technical**: Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 38.7% YoY {+1.00} ;; EPS growth 113.4% YoY {+0.60} ;; Quality checklist passed (D/E 0.02, Current ratio 1.93, ROE 22.0%) {+0.27} || Technical +0.53 = Outperforming S&P 500 by 8.0pts (20d) {+0.53}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 93. WaterBridge Infrastructure LLC Class A Shares Representing Limited Liability Company Interests (WBI) -- [MODERATE] 2 signals, strength 2.40
+## 91. WaterBridge Infrastructure LLC Class A Shares Representing Limited Liability Company Interests (WBI) -- [MODERATE] 2 signals, strength 2.40
 - **Fundamentals**: Revenue growth 94.9% YoY; EPS growth 110.0% YoY
 - **Technical**: Outperforming S&P 500 by 11.9pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 94.9% YoY {+1.00} ;; EPS growth 110.0% YoY {+0.60} || Technical +0.80 = Outperforming S&P 500 by 11.9pts (20d) {+0.80}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 94. CECO Environmental Corp. (CECO) -- [MODERATE] 2 signals, strength 2.39
+## 92. CECO Environmental Corp. (CECO) -- [MODERATE] 2 signals, strength 2.39
 - **Fundamentals**: Revenue growth 37.6% YoY; EPS growth 40.1% YoY
 - **Technical**: Outperforming S&P 500 by 11.9pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.6% YoY {+1.00} ;; EPS growth 40.1% YoY {+0.60} || Technical +0.79 = Outperforming S&P 500 by 11.9pts (20d) {+0.79}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 95. Mastercard Incorporated (MA) -- [MODERATE] 2 signals, strength 2.39
+## 93. Mastercard Incorporated (MA) -- [MODERATE] 2 signals, strength 2.39
 - **Fundamentals**: Revenue growth 15.3% YoY; EPS growth 22.3% YoY; Analyst sentiment improving: 49 buy/strongBuy vs. 48 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.1pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.16 = EPS growth 22.3% YoY {+0.74} ;; Revenue growth 15.3% YoY {+0.31} ;; Analyst sentiment improving: 49 buy/strongBuy vs. 48 last month {+0.11} || Technical +1.23 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.1pts (20d) {+0.17}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 96. Ferguson Enterprises Inc. (FERG) -- [MODERATE] 2 signals, strength 2.38
+## 94. Ferguson Enterprises Inc. (FERG) -- [MODERATE] 2 signals, strength 2.38
 - **Fundamentals**: Revenue growth 22.2% YoY; EPS growth 27.9% YoY; Quality checklist passed (D/E 0.70, Current ratio 1.86, ROE 40.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +1.65 = EPS growth 27.9% YoY {+0.93} ;; Quality checklist passed (D/E 0.70, Current ratio 1.86, ROE 40.1%) {+0.45} ;; Revenue growth 22.2% YoY {+0.27} || Technical +0.74 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.5pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 97. Meta Platforms, Inc. (META) -- [MODERATE] 2 signals, strength 2.38
+## 95. Meta Platforms, Inc. (META) -- [MODERATE] 2 signals, strength 2.38
 - **Fundamentals**: Revenue growth 27.5% YoY; EPS growth 29.8% YoY; Quality checklist passed (D/E 0.28, Current ratio 2.60, ROE 30.3%, Net margin 31.1%)
 - **Technical**: Outperforming S&P 500 by 6.8pts (20d)
 - **Score breakdown**: Fundamentals +1.93 = Quality checklist passed (D/E 0.28, Current ratio 2.60, ROE 30.3%, Net margin 31.1%) {+1.00} ;; EPS growth 29.8% YoY {+0.60} ;; Revenue growth 27.5% YoY {+0.33} || Technical +0.45 = Outperforming S&P 500 by 6.8pts (20d) {+0.45}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 98. CoStar Group, Inc. (CSGP) -- [MODERATE] 2 signals, strength 2.37
+## 96. CoStar Group, Inc. (CSGP) -- [MODERATE] 2 signals, strength 2.37
 - **Fundamentals**: Revenue growth 20.2% YoY; EPS growth 747.6% YoY
 - **Technical**: Outperforming S&P 500 by 14.5pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = EPS growth 747.6% YoY {+1.00} ;; Revenue growth 20.2% YoY {+0.40} || Technical +0.97 = Outperforming S&P 500 by 14.5pts (20d) {+0.97}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 99. Tutor Perini Corporation (TPC) -- [MODERATE] 2 signals, strength 2.37 · ↩ Back (was Day 4)
+## 97. Tutor Perini Corporation (TPC) -- [MODERATE] 2 signals, strength 2.37 · ↩ Back (was Day 4)
 - **Fundamentals**: Revenue growth 22.6% YoY; EPS growth 472.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 472.1% YoY {+1.00} ;; Revenue growth 22.6% YoY {+0.45} || Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.0pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 100. Progyny, Inc. (PGNY) -- [MODERATE] 2 signals, strength 2.37 · ↩ Back (was Day 4)
+## 98. Progyny, Inc. (PGNY) -- [MODERATE] 2 signals, strength 2.37 · ↩ Back (was Day 4)
 - **Fundamentals**: EPS growth 74.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.73, ROE 20.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 74.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.73, ROE 20.0%) {+0.45} || Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.0pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 101. Tradeweb Markets Inc. (TW) -- [MODERATE] 2 signals, strength 2.36
+## 99. Tradeweb Markets Inc. (TW) -- [MODERATE] 2 signals, strength 2.36
 - **Fundamentals**: Revenue growth 14.4% YoY; EPS growth 45.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.12, Net margin 39.8%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +1.62 = EPS growth 45.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 4.12, Net margin 39.8%) {+0.45} ;; Revenue growth 14.4% YoY {+0.17} || Technical +0.74 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.5pts (20d) {+0.14}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 100. Tango Therapeutics, Inc. (TNGX) -- [MODERATE] 2 signals, strength 2.36
+- **Fundamentals**: Revenue growth 35.9% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.1pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.9% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 18.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -151.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 101. Chagee Holdings Limited - American Depositary Shares, each representing 1 Class A ordinary share (CHA) -- [MODERATE] 2 signals, strength 2.36
+- **Fundamentals**: Quality checklist passed (D/E 0.02, Current ratio 3.11, ROE 16.8%, Net margin 10.2%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.6pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.02, Current ratio 3.11, ROE 16.8%, Net margin 10.2%) {+1.00} || Technical +1.36 = Outperforming S&P 500 by 22.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
 ## 102. BridgeBio Pharma, Inc. (BBIO) -- [MODERATE] 2 signals, strength 2.36
@@ -707,25 +691,24 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -59.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 103. Tango Therapeutics, Inc. (TNGX) -- [MODERATE] 2 signals, strength 2.36
-- **Fundamentals**: Revenue growth 35.9% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.1pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.9% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 18.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -151.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 104. Guardian Pharmacy Services, Inc. (GRDN) -- [MODERATE] 2 signals, strength 2.36
-- **Fundamentals**: EPS growth 81.8% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.9pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 81.8% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 16.9pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 105. Tarsus Pharmaceuticals, Inc. (TARS) -- [MODERATE] 2 signals, strength 2.36
+## 103. Tarsus Pharmaceuticals, Inc. (TARS) -- [MODERATE] 2 signals, strength 2.36
 - **Fundamentals**: Revenue growth 86.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 86.3% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 15.4pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -102.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 104. Teradata Corporation (TDC) -- [MODERATE] 2 signals, strength 2.36
+- **Fundamentals**: EPS growth 287.5% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.3pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 287.5% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 15.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 105. Guardian Pharmacy Services, Inc. (GRDN) -- [MODERATE] 2 signals, strength 2.36
+- **Fundamentals**: EPS growth 81.8% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.9pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 81.8% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 16.9pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
 ## 106. Targa Resources, Inc. (TRGP) -- [MODERATE] 2 signals, strength 2.36
 - **Fundamentals**: EPS growth 43.0% YoY
@@ -741,3170 +724,3170 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 108. Chagee Holdings Limited - American Depositary Shares, each representing 1 Class A ordinary share (CHA) -- [MODERATE] 2 signals, strength 2.36
-- **Fundamentals**: Quality checklist passed (D/E 0.02, Current ratio 3.11, ROE 16.8%, Net margin 10.2%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.6pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.02, Current ratio 3.11, ROE 16.8%, Net margin 10.2%) {+1.00} || Technical +1.36 = Outperforming S&P 500 by 22.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 109. Teradata Corporation (TDC) -- [MODERATE] 2 signals, strength 2.36
-- **Fundamentals**: EPS growth 287.5% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.3pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 287.5% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 15.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 110. Q2 Holdings, Inc. (QTWO) -- [MODERATE] 2 signals, strength 2.36
+## 108. Q2 Holdings, Inc. (QTWO) -- [MODERATE] 2 signals, strength 2.36
 - **Fundamentals**: Revenue growth 13.1% YoY; EPS growth 266.4% YoY; Quality checklist passed (D/E 0.46, ROE 17.1%, Net margin 12.7%)
 - **Technical**: RSI oversold (28.1); Volume spike (2.6x average)
 - **Score breakdown**: Fundamentals +1.61 = EPS growth 266.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.46, ROE 17.1%, Net margin 12.7%) {+0.45} ;; Revenue growth 13.1% YoY {+0.16} || Technical +0.75 = Volume spike (2.6x average) {+0.51} ;; RSI oversold (28.1) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 111. NXP Semiconductors N.V. (NXPI) -- [MODERATE] 2 signals, strength 2.35
+## 109. NXP Semiconductors N.V. (NXPI) -- [MODERATE] 2 signals, strength 2.35
 - **Fundamentals**: Revenue growth 14.6% YoY; EPS growth 57.2% YoY; Quality checklist passed (Current ratio 2.05, ROE 29.0%, Net margin 23.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.2pts (20d)
 - **Score breakdown**: Fundamentals +1.62 = EPS growth 57.2% YoY {+1.00} ;; Quality checklist passed (Current ratio 2.05, ROE 29.0%, Net margin 23.4%) {+0.45} ;; Revenue growth 14.6% YoY {+0.17} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.2pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 112. Keysight Technologies Inc. (KEYS) -- [MODERATE] 2 signals, strength 2.35
+## 110. Keysight Technologies Inc. (KEYS) -- [MODERATE] 2 signals, strength 2.35
 - **Fundamentals**: Revenue growth 33.1% YoY; EPS growth 78.5% YoY; Quality checklist passed (D/E 0.36, Current ratio 2.06, ROE 23.2%, Net margin 21.1%)
 - **Technical**: Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 33.1% YoY {+1.00} ;; EPS growth 78.5% YoY {+0.60} ;; Quality checklist passed (D/E 0.36, Current ratio 2.06, ROE 23.2%, Net margin 21.1%) {+0.36} || Technical +0.39 = Outperforming S&P 500 by 5.9pts (20d) {+0.39}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 113. Glaukos Corporation (GKOS) -- [MODERATE] 2 signals, strength 2.35
+## 111. Glaukos Corporation (GKOS) -- [MODERATE] 2 signals, strength 2.35
 - **Fundamentals**: Revenue growth 46.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 46.9% YoY {+1.00} || Technical +1.35 = Outperforming S&P 500 by 14.9pts (20d) {+0.99} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -24.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 114. APi Group Corporation (APG) -- [MODERATE] 2 signals, strength 2.35
+## 112. APi Group Corporation (APG) -- [MODERATE] 2 signals, strength 2.35
 - **Fundamentals**: Revenue growth 16.4% YoY; EPS growth 33.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.9pts (20d)
 - **Score breakdown**: Fundamentals +1.33 = EPS growth 33.1% YoY {+1.00} ;; Revenue growth 16.4% YoY {+0.33} || Technical +1.02 = Outperforming S&P 500 by 9.9pts (20d) {+0.66} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 115. The Travelers Companies, Inc. (TRV) -- [MODERATE] 2 signals, strength 2.34
+## 113. The Travelers Companies, Inc. (TRV) -- [MODERATE] 2 signals, strength 2.34
 - **Fundamentals**: EPS growth 50.0% YoY; Quality checklist passed (D/E 0.28, ROE 26.2%, Net margin 17.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.1pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 50.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, ROE 26.2%, Net margin 17.0%) {+0.45} || Technical +0.89 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.1pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 116. Aramark (ARMK) -- [MODERATE] 2 signals, strength 2.33
+## 114. Aramark (ARMK) -- [MODERATE] 2 signals, strength 2.33
 - **Fundamentals**: EPS growth 32.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 32.6% YoY {+1.00} || Technical +1.33 = Outperforming S&P 500 by 14.6pts (20d) {+0.97} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 117. Western Digital Corporation (WDC) -- [MODERATE] 2 signals, strength 2.33
+## 115. Western Digital Corporation (WDC) -- [MODERATE] 2 signals, strength 2.33
 - **Fundamentals**: Revenue growth 43.0% YoY; EPS growth 268.8% YoY; Quality checklist passed (D/E 0.12, ROE 113.8%, Net margin 69.2%)
 - **Technical**: Outperforming S&P 500 by 6.8pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 43.0% YoY {+1.00} ;; EPS growth 268.8% YoY {+0.60} ;; Quality checklist passed (D/E 0.12, ROE 113.8%, Net margin 69.2%) {+0.27} || Technical +0.46 = Outperforming S&P 500 by 6.8pts (20d) {+0.46}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 118. Coherent Corp. (COHR) -- [MODERATE] 2 signals, strength 2.32
+## 116. Coherent Corp. (COHR) -- [MODERATE] 2 signals, strength 2.32
 - **Fundamentals**: Revenue growth 30.8% YoY; EPS growth 283.9% YoY; Quality checklist passed (D/E 0.30, Current ratio 2.43, Net margin 12.2%); Analyst sentiment improving: 27 buy/strongBuy vs. 26 last month
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +1.91 = Revenue growth 30.8% YoY {+1.00} ;; EPS growth 283.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.30, Current ratio 2.43, Net margin 12.2%) {+0.27} ;; Analyst sentiment improving: 27 buy/strongBuy vs. 26 last month {+0.04} || Technical +0.41 = Outperforming S&P 500 by 6.1pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 119. Figure Technology Solutions, Inc. (FIGR) -- [MODERATE] 2 signals, strength 2.32
+## 117. Figure Technology Solutions, Inc. (FIGR) -- [MODERATE] 2 signals, strength 2.32 · 📅 Day 3
 - **Fundamentals**: Revenue growth 22.1% YoY; Quality checklist passed (D/E 0.45, Current ratio 2.20, ROE 17.4%, Net margin 28.2%)
 - **Technical**: Outperforming S&P 500 by 13.2pts (20d)
 - **Score breakdown**: Fundamentals +1.44 = Quality checklist passed (D/E 0.45, Current ratio 2.20, ROE 17.4%, Net margin 28.2%) {+1.00} ;; Revenue growth 22.1% YoY {+0.44} || Technical +0.88 = Outperforming S&P 500 by 13.2pts (20d) {+0.88}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 120. Hafnia Limited (HAFN) -- [MODERATE] 2 signals, strength 2.32
+## 118. Hafnia Limited (HAFN) -- [MODERATE] 2 signals, strength 2.32
 - **Fundamentals**: Revenue growth 24.7% YoY; EPS growth 135.4% YoY; Quality checklist passed (D/E 0.48, ROE 27.9%, Net margin 26.6%)
 - **Technical**: Outperforming S&P 500 by 8.3pts (20d)
 - **Score breakdown**: Fundamentals +1.76 = EPS growth 135.4% YoY {+1.00} ;; Revenue growth 24.7% YoY {+0.49} ;; Quality checklist passed (D/E 0.48, ROE 27.9%, Net margin 26.6%) {+0.27} || Technical +0.56 = Outperforming S&P 500 by 8.3pts (20d) {+0.56}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 121. Sanmina Corporation (SANM) -- [MODERATE] 2 signals, strength 2.32
+## 119. Sanmina Corporation (SANM) -- [MODERATE] 2 signals, strength 2.32
 - **Fundamentals**: Revenue growth 78.7% YoY; EPS growth 53.8% YoY; Quality checklist passed (D/E 0.81, Current ratio 1.62, ROE 15.1%)
 - **Technical**: Outperforming S&P 500 by 6.7pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 78.7% YoY {+1.00} ;; EPS growth 53.8% YoY {+0.60} ;; Quality checklist passed (D/E 0.81, Current ratio 1.62, ROE 15.1%) {+0.27} || Technical +0.45 = Outperforming S&P 500 by 6.7pts (20d) {+0.45}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 122. CG Oncology, Inc. (CGON) -- [MODERATE] 2 signals, strength 2.32
+## 120. CG Oncology, Inc. (CGON) -- [MODERATE] 2 signals, strength 2.32
 - **Fundamentals**: Revenue growth 183.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 183.6% YoY {+1.00} || Technical +1.32 = Outperforming S&P 500 by 14.4pts (20d) {+0.96} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -3851.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 123. Comfort Systems USA, Inc. (FIX) -- [MODERATE] 2 signals, strength 2.32
+## 121. Comfort Systems USA, Inc. (FIX) -- [MODERATE] 2 signals, strength 2.32
 - **Fundamentals**: Revenue growth 50.7% YoY; EPS growth 96.1% YoY; Quality checklist passed (D/E 0.06, ROE 55.2%, Net margin 13.0%); Analyst sentiment improving: 16 buy/strongBuy vs. 14 last month
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +1.91 = Revenue growth 50.7% YoY {+1.00} ;; EPS growth 96.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.06, ROE 55.2%, Net margin 13.0%) {+0.27} ;; Analyst sentiment improving: 16 buy/strongBuy vs. 14 last month {+0.04} || Technical +0.40 = Outperforming S&P 500 by 6.1pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 124. Cincinnati Financial Corporation (CINF) -- [MODERATE] 2 signals, strength 2.31
+## 122. Cincinnati Financial Corporation (CINF) -- [MODERATE] 2 signals, strength 2.31
 - **Fundamentals**: EPS growth 27.0% YoY; Quality checklist passed (D/E 0.05, Current ratio 2.08, ROE 16.5%, Net margin 22.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.3pts (20d)
 - **Score breakdown**: Fundamentals +1.54 = Quality checklist passed (D/E 0.05, Current ratio 2.08, ROE 16.5%, Net margin 22.1%) {+1.00} ;; EPS growth 27.0% YoY {+0.54} || Technical +0.77 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.3pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 125. Five Below, Inc. (FIVE) -- [MODERATE] 2 signals, strength 2.31
+## 123. Five Below, Inc. (FIVE) -- [MODERATE] 2 signals, strength 2.31
 - **Fundamentals**: Revenue growth 26.0% YoY; EPS growth 116.0% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.01, ROE 29.2%, Net margin 12.0%)
 - **Technical**: RSI oversold (27.5)
 - **Score breakdown**: Fundamentals +1.91 = EPS growth 116.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.01, ROE 29.2%, Net margin 12.0%) {+0.60} ;; Revenue growth 26.0% YoY {+0.31} || Technical +0.40 = RSI oversold (27.5) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 126. Duolingo, Inc. (DUOL) -- [MODERATE] 2 signals, strength 2.31
+## 124. Duolingo, Inc. (DUOL) -- [MODERATE] 2 signals, strength 2.31
 - **Fundamentals**: Revenue growth 22.6% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.61, Net margin 12.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.2pts (20d)
 - **Score breakdown**: Fundamentals +1.20 = Revenue growth 22.6% YoY {+0.75} ;; Quality checklist passed (D/E 0.00, Current ratio 2.61, Net margin 12.3%) {+0.45} || Technical +1.10 = Outperforming S&P 500 by 11.2pts (20d) {+0.74} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 127. Plains All American Pipeline, L.P. - Common Units representing Limited Partner Interests (PAA) -- [MODERATE] 2 signals, strength 2.30
+## 125. Plains All American Pipeline, L.P. - Common Units representing Limited Partner Interests (PAA) -- [MODERATE] 2 signals, strength 2.30
 - **Fundamentals**: Revenue growth 19.9% YoY; EPS growth 137.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.6pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = EPS growth 137.1% YoY {+1.00} ;; Revenue growth 19.9% YoY {+0.40} || Technical +0.90 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.6pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 128. Gold.com, Inc. (GOLD) -- [MODERATE] 2 signals, strength 2.29
+## 126. Gold.com, Inc. (GOLD) -- [MODERATE] 2 signals, strength 2.29
 - **Fundamentals**: Revenue growth 110.1% YoY; EPS growth 974.2% YoY
 - **Technical**: Outperforming S&P 500 by 10.4pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 110.1% YoY {+1.00} ;; EPS growth 974.2% YoY {+0.60} || Technical +0.69 = Outperforming S&P 500 by 10.4pts (20d) {+0.69}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 129. Mitek Systems, Inc. (MITK) -- [MODERATE] 2 signals, strength 2.29
+## 127. Mitek Systems, Inc. (MITK) -- [MODERATE] 2 signals, strength 2.29
 - **Fundamentals**: Revenue growth 11.1% YoY; EPS growth 46.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.6pts (20d)
 - **Score breakdown**: Fundamentals +1.22 = EPS growth 46.5% YoY {+1.00} ;; Revenue growth 11.1% YoY {+0.22} || Technical +1.07 = Outperforming S&P 500 by 10.6pts (20d) {+0.71} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 2d (2026-12-10) -- gap risk on a swing hold
+- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 1d (2026-12-10) -- gap risk on a swing hold
 
-## 130. World Kinect Corporation (WKC) -- [MODERATE] 2 signals, strength 2.28
+## 128. World Kinect Corporation (WKC) -- [MODERATE] 2 signals, strength 2.28
 - **Fundamentals**: Revenue growth 21.1% YoY; EPS growth 52.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.6pts (20d)
 - **Score breakdown**: Fundamentals +1.42 = EPS growth 52.4% YoY {+1.00} ;; Revenue growth 21.1% YoY {+0.42} || Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.6pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 131. Delcath Systems, Inc. (DCTH) -- [MODERATE] 2 signals, strength 2.28 · 📅 Day 3
+## 129. Delcath Systems, Inc. (DCTH) -- [MODERATE] 2 signals, strength 2.28 · 📅 Day 4
 - **Fundamentals**: Revenue growth 38.1% YoY; EPS growth 1680.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.9pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 38.1% YoY {+1.00} ;; EPS growth 1680.5% YoY {+0.60} || Technical +0.68 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.9pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 132. Powell Industries, Inc. (POWL) -- [MODERATE] 2 signals, strength 2.28
+## 130. Powell Industries, Inc. (POWL) -- [MODERATE] 2 signals, strength 2.28
 - **Fundamentals**: Revenue growth 13.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.87, ROE 29.8%, Net margin 17.6%)
 - **Technical**: Outperforming S&P 500 by 16.2pts (20d)
 - **Score breakdown**: Fundamentals +1.28 = Quality checklist passed (D/E 0.00, Current ratio 1.87, ROE 29.8%, Net margin 17.6%) {+1.00} ;; Revenue growth 13.8% YoY {+0.28} || Technical +1.00 = Outperforming S&P 500 by 16.2pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 133. Travere Therapeutics, Inc. (TVTX) -- [MODERATE] 2 signals, strength 2.28
+## 131. Travere Therapeutics, Inc. (TVTX) -- [MODERATE] 2 signals, strength 2.28
 - **Fundamentals**: Revenue growth 49.4% YoY
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 11.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 49.4% YoY {+1.00} || Technical +1.28 = 20/50-day MA bullish crossover {+0.80} ;; Outperforming S&P 500 by 11.9pts (20d) {+0.48}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -18.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 134. Amazon.com, Inc. (AMZN) -- [MODERATE] 2 signals, strength 2.27
+## 132. Amazon.com, Inc. (AMZN) -- [MODERATE] 2 signals, strength 2.27
 - **Fundamentals**: Revenue growth 15.3% YoY; EPS growth 74.8% YoY; Quality checklist passed (D/E 0.22, ROE 26.7%, Net margin 16.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +1.63 = EPS growth 74.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.22, ROE 26.7%, Net margin 16.9%) {+0.45} ;; Revenue growth 15.3% YoY {+0.18} || Technical +0.64 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.0pts (20d) {+0.04}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 135. Zions Bancorporation N.A. (ZION) -- [MODERATE] 2 signals, strength 2.27
+## 133. Zions Bancorporation N.A. (ZION) -- [MODERATE] 2 signals, strength 2.27
 - **Fundamentals**: Revenue growth 53.6% YoY; EPS growth 43.1% YoY; Quality checklist passed (D/E 0.64, ROE 16.2%, Net margin 25.7%)
 - **Technical**: RSI oversold (24.5)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 53.6% YoY {+1.00} ;; EPS growth 43.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.64, ROE 16.2%, Net margin 25.7%) {+0.27} || Technical +0.40 = RSI oversold (24.5) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 136. Popular, Inc. (BPOP) -- [MODERATE] 2 signals, strength 2.27
+## 134. Popular, Inc. (BPOP) -- [MODERATE] 2 signals, strength 2.27
 - **Fundamentals**: Revenue growth 34.9% YoY; EPS growth 37.2% YoY; Quality checklist passed (D/E 0.21, ROE 15.9%, Net margin 25.2%)
 - **Technical**: RSI oversold (20.1)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 34.9% YoY {+1.00} ;; EPS growth 37.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.21, ROE 15.9%, Net margin 25.2%) {+0.27} || Technical +0.40 = RSI oversold (20.1) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 137. EOG Resources, Inc. (EOG) -- [MODERATE] 2 signals, strength 2.27
+## 135. EOG Resources, Inc. (EOG) -- [MODERATE] 2 signals, strength 2.27
 - **Fundamentals**: Revenue growth 30.0% YoY; EPS growth 53.9% YoY; Quality checklist passed (D/E 0.27, Current ratio 1.63, ROE 26.1%, Net margin 27.8%)
 - **Technical**: Outperforming S&P 500 by 4.6pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 30.0% YoY {+1.00} ;; EPS growth 53.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.27, Current ratio 1.63, ROE 26.1%, Net margin 27.8%) {+0.36} || Technical +0.31 = Outperforming S&P 500 by 4.6pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 138. Dr. Reddy's Laboratories Ltd (RDY) -- [MODERATE] 2 signals, strength 2.27
-- **Fundamentals**: Analyst sentiment improving: 26 buy/strongBuy vs. 19 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.9pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 5.7% below all-time high ($16.62) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +1.00 = Analyst sentiment improving: 26 buy/strongBuy vs. 19 last month {+1.00} || Technical +1.27 = Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.65} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.9pts (20d) {+0.19} ;; 52-week high, but still 5.7% below all-time high ($16.62) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 139. Jacobs Solutions Inc. (J) -- [MODERATE] 2 signals, strength 2.27
+## 136. Jacobs Solutions Inc. (J) -- [MODERATE] 2 signals, strength 2.27
 - **Fundamentals**: Revenue growth 31.1% YoY; EPS growth 33.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.6pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 31.1% YoY {+1.00} ;; EPS growth 33.3% YoY {+0.60} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.6pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 140. Blue Bird Corporation (BLBD) -- [MODERATE] 2 signals, strength 2.26
+## 137. Blue Bird Corporation (BLBD) -- [MODERATE] 2 signals, strength 2.26
 - **Fundamentals**: Revenue growth 22.0% YoY; EPS growth 118.2% YoY; Quality checklist passed (D/E 0.17, Current ratio 1.98, ROE 61.8%, Net margin 16.3%)
 - **Technical**: RSI oversold (26.6)
 - **Score breakdown**: Fundamentals +1.86 = EPS growth 118.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.17, Current ratio 1.98, ROE 61.8%, Net margin 16.3%) {+0.60} ;; Revenue growth 22.0% YoY {+0.26} || Technical +0.40 = RSI oversold (26.6) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 141. Maximus, Inc. (MMS) -- [MODERATE] 2 signals, strength 2.26
+## 138. Maximus, Inc. (MMS) -- [MODERATE] 2 signals, strength 2.26
 - **Fundamentals**: EPS growth 31.0% YoY; Quality checklist passed (D/E 0.87, Current ratio 2.25, ROE 22.5%)
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 31.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.87, Current ratio 2.25, ROE 22.5%) {+0.45} || Technical +0.81 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 2.8pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 142. Klaviyo, Inc. Series A (KVYO) -- [MODERATE] 2 signals, strength 2.26
+## 139. Klaviyo, Inc. Series A (KVYO) -- [MODERATE] 2 signals, strength 2.26
 - **Fundamentals**: Revenue growth 27.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.1pts (20d)
 - **Score breakdown**: Fundamentals +0.90 = Revenue growth 27.0% YoY {+0.90} || Technical +1.36 = Outperforming S&P 500 by 18.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 143. Radian Group Inc. (RDN) -- [MODERATE] 2 signals, strength 2.26
+## 140. Radian Group Inc. (RDN) -- [MODERATE] 2 signals, strength 2.26
 - **Fundamentals**: Revenue growth 57.3% YoY; Quality checklist passed (D/E 0.23, Current ratio 2.17, Net margin 28.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.2pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 57.3% YoY {+1.00} ;; Quality checklist passed (D/E 0.23, Current ratio 2.17, Net margin 28.3%) {+0.45} || Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.2pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 144. JFrog Ltd. (FROG) -- [MODERATE] 2 signals, strength 2.25
+## 141. JFrog Ltd. (FROG) -- [MODERATE] 2 signals, strength 2.25
 - **Fundamentals**: Revenue growth 27.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.5pts (20d)
 - **Score breakdown**: Fundamentals +0.93 = Revenue growth 27.8% YoY {+0.93} || Technical +1.33 = Outperforming S&P 500 by 14.5pts (20d) {+0.97} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 145. Magnolia Oil & Gas Corporation (MGY) -- [MODERATE] 2 signals, strength 2.24
+## 142. Magnolia Oil & Gas Corporation (MGY) -- [MODERATE] 2 signals, strength 2.24
 - **Fundamentals**: Revenue growth 26.4% YoY; EPS growth 23.8% YoY; Quality checklist passed (D/E 0.20, Current ratio 1.54, ROE 16.6%, Net margin 25.8%)
 - **Technical**: Outperforming S&P 500 by 6.5pts (20d)
 - **Score breakdown**: Fundamentals +1.81 = Quality checklist passed (D/E 0.20, Current ratio 1.54, ROE 16.6%, Net margin 25.8%) {+1.00} ;; Revenue growth 26.4% YoY {+0.53} ;; EPS growth 23.8% YoY {+0.29} || Technical +0.43 = Outperforming S&P 500 by 6.5pts (20d) {+0.43}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 146. Designer Brands Inc. (DBI) -- [MODERATE] 2 signals, strength 2.24
+## 143. Designer Brands Inc. (DBI) -- [MODERATE] 2 signals, strength 2.24
 - **Fundamentals**: EPS growth 44.1% YoY
 - **Technical**: RSI oversold (27.1); Volume spike (5.4x average)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 44.1% YoY {+1.00} || Technical +1.24 = Volume spike (5.4x average) {+1.00} ;; RSI oversold (27.1) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 147. Blackrock Enhanced Equity Dividend Trust (BDJ) -- [MODERATE] 2 signals, strength 2.24
+## 144. Blackrock Enhanced Equity Dividend Trust (BDJ) -- [MODERATE] 2 signals, strength 2.24
 - **Fundamentals**: EPS growth 68.4% YoY; Quality checklist passed (D/E 0.00, ROE 16.8%, Net margin 761.5%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 68.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, ROE 16.8%, Net margin 761.5%) {+0.45} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.7pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 148. Celsius Holdings, Inc. (CELH) -- [MODERATE] 2 signals, strength 2.23
+## 145. Celsius Holdings, Inc. (CELH) -- [MODERATE] 2 signals, strength 2.23
 - **Fundamentals**: Revenue growth 49.1% YoY; EPS growth 384.9% YoY
 - **Technical**: Outperforming S&P 500 by 9.5pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 49.1% YoY {+1.00} ;; EPS growth 384.9% YoY {+0.60} || Technical +0.63 = Outperforming S&P 500 by 9.5pts (20d) {+0.63}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 149. Warner Music Group Corp. (WMG) -- [MODERATE] 2 signals, strength 2.23
+## 146. Warner Music Group Corp. (WMG) -- [MODERATE] 2 signals, strength 2.23
 - **Fundamentals**: Revenue growth 10.9% YoY; EPS growth 101.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.8pts (20d)
 - **Score breakdown**: Fundamentals +1.22 = EPS growth 101.3% YoY {+1.00} ;; Revenue growth 10.9% YoY {+0.22} || Technical +1.01 = Outperforming S&P 500 by 9.8pts (20d) {+0.65} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 150. Rockwell Automation, Inc. (ROK) -- [MODERATE] 2 signals, strength 2.23
+## 147. Rockwell Automation, Inc. (ROK) -- [MODERATE] 2 signals, strength 2.23
 - **Fundamentals**: Revenue growth 87.6% YoY; EPS growth 187.1% YoY; Quality checklist passed (D/E 0.92, ROE 69.1%, Net margin 15.8%)
 - **Technical**: Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 87.6% YoY {+1.00} ;; EPS growth 187.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.92, ROE 69.1%, Net margin 15.8%) {+0.27} || Technical +0.36 = Outperforming S&P 500 by 5.4pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 151. Dollar Tree, Inc. (DLTR) -- [MODERATE] 2 signals, strength 2.23
+## 148. Dollar Tree, Inc. (DLTR) -- [MODERATE] 2 signals, strength 2.23
 - **Fundamentals**: Revenue growth 46.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 46.1% YoY {+1.00} || Technical +1.23 = Outperforming S&P 500 by 13.0pts (20d) {+0.87} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 152. Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. (SHO) -- [MODERATE] 2 signals, strength 2.22
+## 149. Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. (SHO) -- [MODERATE] 2 signals, strength 2.22
 - **Fundamentals**: EPS growth 444.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.3pts (20d); 52-week high, but still 1.7% below all-time high ($13.86) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 444.6% YoY {+1.00} || Technical +1.22 = Outperforming S&P 500 by 11.3pts (20d) {+0.76} ;; Price above rising 50/200-day MAs {+0.36} ;; 52-week high, but still 1.7% below all-time high ($13.86) -- possible overhead resistance {+0.11}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (1.3x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 
-## 153. Moody's Corporation (MCO) -- [MODERATE] 2 signals, strength 2.22
+## 150. Moody's Corporation (MCO) -- [MODERATE] 2 signals, strength 2.22
 - **Fundamentals**: EPS growth 31.9% YoY; Quality checklist passed (Current ratio 1.74, ROE 86.4%, Net margin 35.3%); Analyst sentiment improving: 24 buy/strongBuy vs. 22 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.5pts (20d)
 - **Score breakdown**: Fundamentals +1.52 = EPS growth 31.9% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.74, ROE 86.4%, Net margin 35.3%) {+0.45} ;; Analyst sentiment improving: 24 buy/strongBuy vs. 22 last month {+0.07} || Technical +0.70 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 154. Seagate Technology Holdings PLC (STX) -- [MODERATE] 2 signals, strength 2.22
+## 151. Seagate Technology Holdings PLC (STX) -- [MODERATE] 2 signals, strength 2.22
 - **Fundamentals**: Revenue growth 44.4% YoY; EPS growth 144.0% YoY; Quality checklist passed (Current ratio 1.67, ROE 245.1%, Net margin 31.9%)
 - **Technical**: Outperforming S&P 500 by 5.3pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 44.4% YoY {+1.00} ;; EPS growth 144.0% YoY {+0.60} ;; Quality checklist passed (Current ratio 1.67, ROE 245.1%, Net margin 31.9%) {+0.27} || Technical +0.35 = Outperforming S&P 500 by 5.3pts (20d) {+0.35}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 155. Suncor Energy  Inc. (SU) -- [MODERATE] 2 signals, strength 2.22
+## 152. Suncor Energy  Inc. (SU) -- [MODERATE] 2 signals, strength 2.22
 - **Fundamentals**: Revenue growth 27.3% YoY; EPS growth 120.7% YoY; Quality checklist passed (D/E 0.32, ROE 23.6%, Net margin 17.7%)
 - **Technical**: Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.82 = EPS growth 120.7% YoY {+1.00} ;; Revenue growth 27.3% YoY {+0.55} ;; Quality checklist passed (D/E 0.32, ROE 23.6%, Net margin 17.7%) {+0.27} || Technical +0.40 = Outperforming S&P 500 by 6.0pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 
-## 156. PPG Industries, Inc. (PPG) -- [MODERATE] 2 signals, strength 2.22
+## 153. PPG Industries, Inc. (PPG) -- [MODERATE] 2 signals, strength 2.22
 - **Fundamentals**: EPS growth 59.3% YoY; Quality checklist passed (D/E 0.92, Current ratio 1.62, ROE 19.1%); Analyst sentiment improving: 18 buy/strongBuy vs. 17 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.3pts (20d)
 - **Score breakdown**: Fundamentals +1.52 = EPS growth 59.3% YoY {+1.00} ;; Quality checklist passed (D/E 0.92, Current ratio 1.62, ROE 19.1%) {+0.45} ;; Analyst sentiment improving: 18 buy/strongBuy vs. 17 last month {+0.07} || Technical +0.69 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.3pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 157. Procter & Gamble Company (The) (PG) -- [MODERATE] 2 signals, strength 2.22
+## 154. Procter & Gamble Company (The) (PG) -- [MODERATE] 2 signals, strength 2.22
 - **Fundamentals**: Quality checklist passed (D/E 0.63, ROE 29.6%, Net margin 18.2%)
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.0pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.63, ROE 29.6%, Net margin 18.2%) {+0.75} || Technical +1.47 = MACD bullish crossover {+0.70} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Price above rising 50/200-day MAs {+0.22} ;; Outperforming S&P 500 by 9.0pts (20d) {+0.13}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 158. Airbnb, Inc. (ABNB) -- [MODERATE] 2 signals, strength 2.21
+## 155. Airbnb, Inc. (ABNB) -- [MODERATE] 2 signals, strength 2.21
 - **Fundamentals**: Revenue growth 16.7% YoY; EPS growth 27.2% YoY; Quality checklist passed (D/E 0.24, ROE 38.9%, Net margin 23.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.56 = EPS growth 27.2% YoY {+0.91} ;; Quality checklist passed (D/E 0.24, ROE 38.9%, Net margin 23.0%) {+0.45} ;; Revenue growth 16.7% YoY {+0.20} || Technical +0.66 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.4pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 159. TransUnion (TRU) -- [MODERATE] 2 signals, strength 2.21
+## 156. TransUnion (TRU) -- [MODERATE] 2 signals, strength 2.21
 - **Fundamentals**: Revenue growth 13.4% YoY; EPS growth 93.1% YoY; Quality checklist passed (Current ratio 1.75, ROE 16.9%, Net margin 15.8%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.61 = EPS growth 93.1% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.75, ROE 16.9%, Net margin 15.8%) {+0.45} ;; Revenue growth 13.4% YoY {+0.16} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 160. SmartStop Self Storage REIT, Inc. (SMA) -- [MODERATE] 2 signals, strength 2.21
+## 157. SmartStop Self Storage REIT, Inc. (SMA) -- [MODERATE] 2 signals, strength 2.21
 - **Fundamentals**: Revenue growth 16.1% YoY; EPS growth 72.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.1pts (20d)
 - **Score breakdown**: Fundamentals +1.32 = EPS growth 72.2% YoY {+1.00} ;; Revenue growth 16.1% YoY {+0.32} || Technical +0.89 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.1pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 2 sell/strongSell vs. 1 last month
 
-## 161. Imax Corporation (IMAX) -- [MODERATE] 2 signals, strength 2.21
+## 158. Imax Corporation (IMAX) -- [MODERATE] 2 signals, strength 2.21
 - **Fundamentals**: Revenue growth 28.1% YoY; EPS growth 224.4% YoY; Quality checklist passed (D/E 0.82, Current ratio 1.80, ROE 35.3%, Net margin 27.7%)
 - **Technical**: Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.94 = EPS growth 224.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.82, Current ratio 1.80, ROE 35.3%, Net margin 27.7%) {+0.60} ;; Revenue growth 28.1% YoY {+0.34} || Technical +0.27 = Outperforming S&P 500 by 4.1pts (20d) {+0.27}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 162. Coca-Cola Europacific Partners plc (CCEP) -- [MODERATE] 2 signals, strength 2.20
+## 159. Coca-Cola Europacific Partners plc (CCEP) -- [MODERATE] 2 signals, strength 2.20
 - **Fundamentals**: Revenue growth 11.7% YoY; EPS growth 20.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.4pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.91 = EPS growth 20.4% YoY {+0.68} ;; Revenue growth 11.7% YoY {+0.23} || Technical +1.29 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Outperforming S&P 500 by 9.4pts (20d) {+0.38} ;; Price above rising 50/200-day MAs {+0.22}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (1.1x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 163. Miami International Holdings, Inc. (MIAX) -- [MODERATE] 2 signals, strength 2.20
+## 160. Miami International Holdings, Inc. (MIAX) -- [MODERATE] 2 signals, strength 2.20
 - **Fundamentals**: Revenue growth 14.0% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.54, ROE 27.5%, Net margin 19.8%)
 - **Technical**: Outperforming S&P 500 by 13.8pts (20d)
 - **Score breakdown**: Fundamentals +1.28 = Quality checklist passed (D/E 0.00, Current ratio 2.54, ROE 27.5%, Net margin 19.8%) {+1.00} ;; Revenue growth 14.0% YoY {+0.28} || Technical +0.92 = Outperforming S&P 500 by 13.8pts (20d) {+0.92}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 164. Exelixis, Inc. (EXEL) -- [MODERATE] 2 signals, strength 2.20
+## 161. Exelixis, Inc. (EXEL) -- [MODERATE] 2 signals, strength 2.20
 - **Fundamentals**: EPS growth 40.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.56, ROE 45.5%, Net margin 35.5%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 40.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 3.56, ROE 45.5%, Net margin 35.5%) {+0.60} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 165. Datadog, Inc. (DDOG) -- [MODERATE] 2 signals, strength 2.19
+## 162. Datadog, Inc. (DDOG) -- [MODERATE] 2 signals, strength 2.19
 - **Fundamentals**: Revenue growth 33.2% YoY; EPS growth 139.6% YoY
 - **Technical**: Outperforming S&P 500 by 8.9pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 33.2% YoY {+1.00} ;; EPS growth 139.6% YoY {+0.60} || Technical +0.59 = Outperforming S&P 500 by 8.9pts (20d) {+0.59}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 166. HealthEquity, Inc. (HQY) -- [MODERATE] 2 signals, strength 2.18
+## 163. HealthEquity, Inc. (HQY) -- [MODERATE] 2 signals, strength 2.18
 - **Fundamentals**: EPS growth 38.8% YoY; Quality checklist passed (D/E 0.45, Current ratio 3.27, Net margin 18.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.4pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 38.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.45, Current ratio 3.27, Net margin 18.4%) {+0.45} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.4pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 167. Quanta Services, Inc. (PWR) -- [MODERATE] 2 signals, strength 2.18
+## 164. Quanta Services, Inc. (PWR) -- [MODERATE] 2 signals, strength 2.18
 - **Fundamentals**: Revenue growth 37.1% YoY; EPS growth 63.8% YoY
 - **Technical**: Outperforming S&P 500 by 8.8pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.1% YoY {+1.00} ;; EPS growth 63.8% YoY {+0.60} || Technical +0.58 = Outperforming S&P 500 by 8.8pts (20d) {+0.58}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 168. Stride, Inc. (LRN) -- [MODERATE] 2 signals, strength 2.18
+## 165. Stride, Inc. (LRN) -- [MODERATE] 2 signals, strength 2.18
 - **Fundamentals**: EPS growth 12.1% YoY; Quality checklist passed (D/E 0.33, Current ratio 5.94, ROE 20.6%, Net margin 13.2%)
 - **Technical**: Outperforming S&P 500 by 14.1pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = Quality checklist passed (D/E 0.33, Current ratio 5.94, ROE 20.6%, Net margin 13.2%) {+1.00} ;; EPS growth 12.1% YoY {+0.24} || Technical +0.94 = Outperforming S&P 500 by 14.1pts (20d) {+0.94}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 169. Coca-Cola Consolidated, Inc. (COKE) -- [MODERATE] 2 signals, strength 2.18
-- **Fundamentals**: Revenue growth 10.2% YoY; EPS growth 18.4% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.9pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
-- **Score breakdown**: Fundamentals +0.82 = EPS growth 18.4% YoY {+0.61} ;; Revenue growth 10.2% YoY {+0.20} || Technical +1.37 = Outperforming S&P 500 by 10.9pts (20d) {+0.73} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Price above rising 50/200-day MAs {+0.22}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 170. Bausch Health Companies Inc. (BHC) -- [MODERATE] 2 signals, strength 2.18
+## 166. Bausch Health Companies Inc. (BHC) -- [MODERATE] 2 signals, strength 2.18
 - **Fundamentals**: Revenue growth 10.8% YoY; EPS growth 140.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.0pts (20d)
 - **Score breakdown**: Fundamentals +1.22 = EPS growth 140.3% YoY {+1.00} ;; Revenue growth 10.8% YoY {+0.22} || Technical +0.96 = Outperforming S&P 500 by 9.0pts (20d) {+0.60} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -7.6% despite 140.3% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 171. Charles Schwab Corporation (The) (SCHW) -- [MODERATE] 2 signals, strength 2.17
+## 167. Charles Schwab Corporation (The) (SCHW) -- [MODERATE] 2 signals, strength 2.17
 - **Fundamentals**: Revenue growth 12.3% YoY; EPS growth 34.6% YoY
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +1.25 = EPS growth 34.6% YoY {+1.00} ;; Revenue growth 12.3% YoY {+0.25} || Technical +0.93 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 5.7pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 172. Apple Inc. (AAPL) -- [MODERATE] 2 signals, strength 2.17
+## 168. Apple Inc. (AAPL) -- [MODERATE] 2 signals, strength 2.17
 - **Fundamentals**: Revenue growth 15.1% YoY; EPS growth 20.3% YoY; Quality checklist passed (D/E 0.73, ROE 127.6%, Net margin 27.6%); Analyst sentiment improving: 33 buy/strongBuy vs. 30 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.8pts (20d)
 - **Score breakdown**: Fundamentals +1.38 = Quality checklist passed (D/E 0.73, ROE 127.6%, Net margin 27.6%) {+0.75} ;; EPS growth 20.3% YoY {+0.41} ;; Revenue growth 15.1% YoY {+0.18} ;; Analyst sentiment improving: 33 buy/strongBuy vs. 30 last month {+0.04} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 173. Antero Resources Corporation (AR) -- [MODERATE] 2 signals, strength 2.17
+## 169. Antero Resources Corporation (AR) -- [MODERATE] 2 signals, strength 2.17
 - **Fundamentals**: Revenue growth 28.7% YoY; EPS growth 155.5% YoY; Quality checklist passed (D/E 0.19, ROE 16.9%, Net margin 21.2%); Analyst sentiment improving: 24 buy/strongBuy vs. 23 last month
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.89 = EPS growth 155.5% YoY {+1.00} ;; Revenue growth 28.7% YoY {+0.57} ;; Quality checklist passed (D/E 0.19, ROE 16.9%, Net margin 21.2%) {+0.27} ;; Analyst sentiment improving: 24 buy/strongBuy vs. 23 last month {+0.04} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 174. Zeta Global Holdings Corp. (ZETA) -- [MODERATE] 2 signals, strength 2.17
+## 170. Zeta Global Holdings Corp. (ZETA) -- [MODERATE] 2 signals, strength 2.17
 - **Fundamentals**: Revenue growth 41.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 41.0% YoY {+1.00} || Technical +1.17 = Outperforming S&P 500 by 12.1pts (20d) {+0.81} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 175. GameStop Corporation (GME) -- [MODERATE] 2 signals, strength 2.16
+## 171. GameStop Corporation (GME) -- [MODERATE] 2 signals, strength 2.16
 - **Fundamentals**: EPS growth 106.1% YoY; Quality checklist passed (D/E 0.76, Current ratio 15.30, ROE 15.7%, Net margin 25.2%); Analyst sentiment improving: 5 buy/strongBuy vs. 0 last month
 - **Technical**: Outperforming S&P 500 by 3.1pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = EPS growth 106.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.76, Current ratio 15.30, ROE 15.7%, Net margin 25.2%) {+0.60} ;; Analyst sentiment improving: 5 buy/strongBuy vs. 0 last month {+0.36} || Technical +0.20 = Outperforming S&P 500 by 3.1pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 176. Wise Group plc - Class A (WSE) -- [MODERATE] 2 signals, strength 2.16
+## 172. Wise Group plc - Class A (WSE) -- [MODERATE] 2 signals, strength 2.16
 - **Fundamentals**: Revenue growth 130.1% YoY; Quality checklist passed (D/E 0.13, ROE 42.6%, Net margin 18.9%); Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month
 - **Technical**: Outperforming S&P 500 by 9.6pts (20d)
 - **Score breakdown**: Fundamentals +1.52 = Revenue growth 130.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.13, ROE 42.6%, Net margin 18.9%) {+0.45} ;; Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month {+0.07} || Technical +0.64 = Outperforming S&P 500 by 9.6pts (20d) {+0.64}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 177. Zoom Communications, Inc. (ZM) -- [MODERATE] 2 signals, strength 2.16
+## 173. Zoom Communications, Inc. (ZM) -- [MODERATE] 2 signals, strength 2.16
 - **Fundamentals**: EPS growth 91.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.33, ROE 27.9%, Net margin 58.5%)
 - **Technical**: Outperforming S&P 500 by 8.4pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 91.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 4.33, ROE 27.9%, Net margin 58.5%) {+0.60} || Technical +0.56 = Outperforming S&P 500 by 8.4pts (20d) {+0.56}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 178. Canadian National Railway Company (CNI) -- [MODERATE] 2 signals, strength 2.16
+## 174. Canadian National Railway Company (CNI) -- [MODERATE] 2 signals, strength 2.16
 - **Fundamentals**: Quality checklist passed (D/E 0.98, ROE 22.3%, Net margin 26.4%)
-- **Technical**: Volume spike (5.2x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.0pts (20d)
-- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.98, ROE 22.3%, Net margin 26.4%) {+0.75} || Technical +1.41 = Volume spike (5.2x average) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 2.0pts (20d) {+0.05}
+- **Technical**: Volume spike (5.3x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.0pts (20d)
+- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.98, ROE 22.3%, Net margin 26.4%) {+0.75} || Technical +1.41 = Volume spike (5.3x average) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 2.0pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 179. West Pharmaceutical Services, Inc. (WST) -- [MODERATE] 2 signals, strength 2.15
+## 175. West Pharmaceutical Services, Inc. (WST) -- [MODERATE] 2 signals, strength 2.15
 - **Fundamentals**: Revenue growth 12.6% YoY; EPS growth 32.1% YoY; Quality checklist passed (D/E 0.07, Current ratio 3.02, ROE 21.1%, Net margin 18.8%)
 - **Technical**: RSI oversold (22.8)
 - **Score breakdown**: Fundamentals +1.75 = EPS growth 32.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.07, Current ratio 3.02, ROE 21.1%, Net margin 18.8%) {+0.60} ;; Revenue growth 12.6% YoY {+0.15} || Technical +0.40 = RSI oversold (22.8) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 180. National Fuel Gas Company (NFG) -- [MODERATE] 2 signals, strength 2.15
+## 176. National Fuel Gas Company (NFG) -- [MODERATE] 2 signals, strength 2.15
 - **Fundamentals**: Revenue growth 98.1% YoY; EPS growth 169.0% YoY; Quality checklist passed (D/E 0.92, ROE 18.7%, Net margin 15.6%)
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 98.1% YoY {+1.00} ;; EPS growth 169.0% YoY {+0.60} ;; Quality checklist passed (D/E 0.92, ROE 18.7%, Net margin 15.6%) {+0.27} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 181. Alphabet Inc. - Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock (GOOGM) -- [MODERATE] 2 signals, strength 2.14
+## 177. Alphabet Inc. - Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock (GOOGM) -- [MODERATE] 2 signals, strength 2.14
 - **Fundamentals**: Revenue growth 22.2% YoY; EPS growth 91.9% YoY; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%)
 - **Technical**: Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = EPS growth 91.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%) {+0.60} ;; Revenue growth 22.2% YoY {+0.27} || Technical +0.27 = Outperforming S&P 500 by 4.1pts (20d) {+0.27}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 182. ReNew Energy Global plc - Class A Shares (RNW) -- [MODERATE] 2 signals, strength 2.14
+## 178. ReNew Energy Global plc - Class A Shares (RNW) -- [MODERATE] 2 signals, strength 2.14
 - **Fundamentals**: Revenue growth 20.5% YoY; EPS growth 50.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.2pts (20d)
 - **Score breakdown**: Fundamentals +1.41 = EPS growth 50.4% YoY {+1.00} ;; Revenue growth 20.5% YoY {+0.41} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.2pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 183. Steven Madden, Ltd. (SHOO) -- [MODERATE] 2 signals, strength 2.14
+## 179. Steven Madden, Ltd. (SHOO) -- [MODERATE] 2 signals, strength 2.14
 - **Fundamentals**: Revenue growth 20.4% YoY; EPS growth 208.5% YoY; Quality checklist passed (D/E 0.27, Current ratio 1.90, ROE 18.9%); Analyst sentiment improving: 12 buy/strongBuy vs. 12 last month
 - **Technical**: RSI oversold (28.3)
 - **Score breakdown**: Fundamentals +1.74 = EPS growth 208.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.27, Current ratio 1.90, ROE 18.9%) {+0.45} ;; Revenue growth 20.4% YoY {+0.25} ;; Analyst sentiment improving: 12 buy/strongBuy vs. 12 last month {+0.04} || Technical +0.40 = RSI oversold (28.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 184. C.H. Robinson Worldwide, Inc. (CHRW) -- [MODERATE] 2 signals, strength 2.13
+## 180. C.H. Robinson Worldwide, Inc. (CHRW) -- [MODERATE] 2 signals, strength 2.13
 - **Fundamentals**: Revenue growth 10.4% YoY; EPS growth 12.8% YoY; Quality checklist passed (D/E 0.59, Current ratio 1.53, ROE 39.6%)
 - **Technical**: Outperforming S&P 500 by 16.7pts (20d)
 - **Score breakdown**: Fundamentals +1.13 = Quality checklist passed (D/E 0.59, Current ratio 1.53, ROE 39.6%) {+0.75} ;; EPS growth 12.8% YoY {+0.26} ;; Revenue growth 10.4% YoY {+0.12} || Technical +1.00 = Outperforming S&P 500 by 16.7pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 185. Brown & Brown, Inc. (BRO) -- [MODERATE] 2 signals, strength 2.13
+## 181. Brown & Brown, Inc. (BRO) -- [MODERATE] 2 signals, strength 2.13
 - **Fundamentals**: Revenue growth 26.1% YoY; Analyst sentiment improving: 12 buy/strongBuy vs. 10 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.8pts (20d)
 - **Score breakdown**: Fundamentals +1.05 = Revenue growth 26.1% YoY {+0.87} ;; Analyst sentiment improving: 12 buy/strongBuy vs. 10 last month {+0.18} || Technical +1.08 = Outperforming S&P 500 by 10.8pts (20d) {+0.72} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 186. Crocs, Inc. (CROX) -- [MODERATE] 2 signals, strength 2.13
+## 182. Crocs, Inc. (CROX) -- [MODERATE] 2 signals, strength 2.13
 - **Fundamentals**: EPS growth 337.1% YoY; Quality checklist passed (D/E 0.95, ROE 48.8%, Net margin 16.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.0pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 337.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.95, ROE 48.8%, Net margin 16.2%) {+0.45} || Technical +0.68 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.0pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 187. Cracker Barrel Old Country Store, Inc. (CBRL) -- [MODERATE] 2 signals, strength 2.13
+## 183. Cracker Barrel Old Country Store, Inc. (CBRL) -- [MODERATE] 2 signals, strength 2.13
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.5pts (20d)
 - **Fundamentals**: EPS growth 307.1% YoY
 - **Score breakdown**: Technical +1.13 = Outperforming S&P 500 by 11.5pts (20d) {+0.77} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +1.00 = EPS growth 307.1% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 188. Rubrik, Inc. (RBRK) -- [MODERATE] 2 signals, strength 2.12
+## 184. Rubrik, Inc. (RBRK) -- [MODERATE] 2 signals, strength 2.12
 - **Fundamentals**: Revenue growth 38.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 38.2% YoY {+1.00} || Technical +1.12 = Outperforming S&P 500 by 11.5pts (20d) {+0.76} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -14.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 189. Viper Energy, Inc. (VNOM) -- [MODERATE] 2 signals, strength 2.12
+## 185. Viper Energy, Inc. (VNOM) -- [MODERATE] 2 signals, strength 2.12
 - **Fundamentals**: Revenue growth 92.1% YoY; Quality checklist passed (D/E 0.49, Current ratio 3.72, Net margin 12.1%)
 - **Technical**: Outperforming S&P 500 by 10.1pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 92.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.49, Current ratio 3.72, Net margin 12.1%) {+0.45} || Technical +0.67 = Outperforming S&P 500 by 10.1pts (20d) {+0.67}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 190. Kirby Corporation (KEX) -- [MODERATE] 2 signals, strength 2.11
-- **Fundamentals**: EPS growth 28.9% YoY; Quality checklist passed (D/E 0.27, Current ratio 1.53, Net margin 10.4%)
-- **Technical**: Outperforming S&P 500 by 10.5pts (20d)
-- **Score breakdown**: Fundamentals +1.42 = EPS growth 28.9% YoY {+0.96} ;; Quality checklist passed (D/E 0.27, Current ratio 1.53, Net margin 10.4%) {+0.45} || Technical +0.70 = Outperforming S&P 500 by 10.5pts (20d) {+0.70}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 191. Shopify Inc. - Class A Subordinate Voting Shares (SHOP) -- [MODERATE] 2 signals, strength 2.11
+## 186. Shopify Inc. - Class A Subordinate Voting Shares (SHOP) -- [MODERATE] 2 signals, strength 2.11
 - **Fundamentals**: Revenue growth 32.5% YoY; EPS growth 20.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 5.96, ROE 16.5%, Net margin 15.0%); Analyst sentiment improving: 46 buy/strongBuy vs. 44 last month
 - **Technical**: Outperforming S&P 500 by 3.0pts (20d)
 - **Score breakdown**: Fundamentals +1.91 = Revenue growth 32.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 5.96, ROE 16.5%, Net margin 15.0%) {+0.60} ;; EPS growth 20.8% YoY {+0.25} ;; Analyst sentiment improving: 46 buy/strongBuy vs. 44 last month {+0.06} || Technical +0.20 = Outperforming S&P 500 by 3.0pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 192. Okeanis Eco Tankers Corp. (ECO) -- [MODERATE] 2 signals, strength 2.11
+## 187. Okeanis Eco Tankers Corp. (ECO) -- [MODERATE] 2 signals, strength 2.11
 - **Fundamentals**: Quality checklist passed (Current ratio 1.63, ROE 16.4%, Net margin 29.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.3pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (Current ratio 1.63, ROE 16.4%, Net margin 29.6%) {+0.75} || Technical +1.36 = Outperforming S&P 500 by 19.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 193. Freshworks Inc. (FRSH) -- [MODERATE] 2 signals, strength 2.11
+## 188. Freshworks Inc. (FRSH) -- [MODERATE] 2 signals, strength 2.11
 - **Fundamentals**: Revenue growth 15.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.20, ROE 21.6%, Net margin 22.3%)
 - **Technical**: Outperforming S&P 500 by 12.0pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = Quality checklist passed (D/E 0.00, Current ratio 2.20, ROE 21.6%, Net margin 22.3%) {+1.00} ;; Revenue growth 15.2% YoY {+0.30} || Technical +0.80 = Outperforming S&P 500 by 12.0pts (20d) {+0.80}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 194. Lyft, Inc. (LYFT) -- [MODERATE] 2 signals, strength 2.10
+## 189. Lyft, Inc. (LYFT) -- [MODERATE] 2 signals, strength 2.11
 - **Fundamentals**: Revenue growth 10.1% YoY; EPS growth 1832.0% YoY; Quality checklist passed (D/E 0.34, ROE 91.3%, Net margin 40.7%)
 - **Technical**: Volume spike (2.7x average)
 - **Score breakdown**: Fundamentals +1.57 = EPS growth 1832.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.34, ROE 91.3%, Net margin 40.7%) {+0.45} ;; Revenue growth 10.1% YoY {+0.12} || Technical +0.53 = Volume spike (2.7x average) {+0.53}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 
-## 195. Yalla Group Limited American Depositary Shares, each representing one Class A Ordinary Share (YALA) -- [MODERATE] 2 signals, strength 2.10
-- **Fundamentals**: Revenue growth 86.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 9.02, ROE 15.3%, Net margin 38.6%)
-- **Technical**: Outperforming S&P 500 by 7.6pts (20d)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 86.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 9.02, ROE 15.3%, Net margin 38.6%) {+0.60} || Technical +0.50 = Outperforming S&P 500 by 7.6pts (20d) {+0.50}
+## 190. Itron, Inc. (ITRI) -- [MODERATE] 2 signals, strength 2.10
+- **Fundamentals**: EPS growth 11.2% YoY; Quality checklist passed (D/E 0.73, Current ratio 1.80, ROE 16.9%, Net margin 12.1%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.0pts (20d)
+- **Score breakdown**: Fundamentals +1.22 = Quality checklist passed (D/E 0.73, Current ratio 1.80, ROE 16.9%, Net margin 12.1%) {+1.00} ;; EPS growth 11.2% YoY {+0.22} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.0pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 196. Cenovus Energy Inc (CVE) -- [MODERATE] 2 signals, strength 2.10
+## 191. Cenovus Energy Inc (CVE) -- [MODERATE] 2 signals, strength 2.10
 - **Fundamentals**: Revenue growth 12.1% YoY; EPS growth 171.6% YoY; Quality checklist passed (D/E 0.45, Current ratio 1.57, ROE 26.2%, Net margin 15.4%)
 - **Technical**: Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +1.74 = EPS growth 171.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.45, Current ratio 1.57, ROE 26.2%, Net margin 15.4%) {+0.60} ;; Revenue growth 12.1% YoY {+0.14} || Technical +0.36 = Outperforming S&P 500 by 5.4pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 197. Fastenal Company (FAST) -- [MODERATE] 2 signals, strength 2.10
+## 192. Fastenal Company (FAST) -- [MODERATE] 2 signals, strength 2.10
 - **Fundamentals**: Revenue growth 13.5% YoY; EPS growth 15.6% YoY; Quality checklist passed (D/E 0.03, Current ratio 4.85, ROE 35.1%, Net margin 15.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.7pts (20d)
 - **Score breakdown**: Fundamentals +1.47 = Quality checklist passed (D/E 0.03, Current ratio 4.85, ROE 35.1%, Net margin 15.6%) {+1.00} ;; EPS growth 15.6% YoY {+0.31} ;; Revenue growth 13.5% YoY {+0.16} || Technical +0.63 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.7pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 8 sell/strongSell vs. 5 last month
 
-## 198. Zurn Elkay Water Solutions Corporation (ZWS) -- [MODERATE] 2 signals, strength 2.10
+## 193. Zurn Elkay Water Solutions Corporation (ZWS) -- [MODERATE] 2 signals, strength 2.10
 - **Fundamentals**: Revenue growth 10.1% YoY; EPS growth 53.0% YoY; Quality checklist passed (D/E 0.31, Current ratio 3.13, ROE 17.7%, Net margin 15.9%)
 - **Technical**: Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +1.72 = EPS growth 53.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.31, Current ratio 3.13, ROE 17.7%, Net margin 15.9%) {+0.60} ;; Revenue growth 10.1% YoY {+0.12} || Technical +0.38 = Outperforming S&P 500 by 5.7pts (20d) {+0.38}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 199. Super Group (SGHC) Limited (SGHC) -- [MODERATE] 2 signals, strength 2.10
+## 194. Super Group (SGHC) Limited (SGHC) -- [MODERATE] 2 signals, strength 2.10
 - **Fundamentals**: Revenue growth 13.7% YoY; EPS growth 88.1% YoY; Quality checklist passed (D/E 0.10, Current ratio 1.94, ROE 50.1%, Net margin 16.7%)
 - **Technical**: Outperforming S&P 500 by 5.0pts (20d)
 - **Score breakdown**: Fundamentals +1.76 = EPS growth 88.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.10, Current ratio 1.94, ROE 50.1%, Net margin 16.7%) {+0.60} ;; Revenue growth 13.7% YoY {+0.16} || Technical +0.33 = Outperforming S&P 500 by 5.0pts (20d) {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 200. Target Corporation (TGT) -- [MODERATE] 2 signals, strength 2.09
+## 195. Target Corporation (TGT) -- [MODERATE] 2 signals, strength 2.09
 - **Fundamentals**: EPS growth 30.6% YoY; Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.2pts (20d)
+- **News (context, not scored)**: [Finnhub] EU to target magnets, inverters as first step to cut reliance on China - Reuters
 - **Score breakdown**: Fundamentals +1.12 = EPS growth 30.6% YoY {+1.00} ;; Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month {+0.12} || Technical +0.97 = Outperforming S&P 500 by 9.2pts (20d) {+0.61} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 201. Agilent Technologies, Inc. (A) -- [MODERATE] 2 signals, strength 2.09
+## 196. Agilent Technologies, Inc. (A) -- [MODERATE] 2 signals, strength 2.09
 - **Fundamentals**: EPS growth 12.7% YoY; Quality checklist passed (D/E 0.47, Current ratio 1.73, ROE 20.0%, Net margin 19.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +1.25 = Quality checklist passed (D/E 0.47, Current ratio 1.73, ROE 20.0%, Net margin 19.3%) {+1.00} ;; EPS growth 12.7% YoY {+0.25} || Technical +0.84 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.9pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 202. TransMedics Group, Inc. (TMDX) -- [MODERATE] 2 signals, strength 2.09 · ↩ Back (was Day 4)
+## 197. TransMedics Group, Inc. (TMDX) -- [MODERATE] 2 signals, strength 2.09 · ↩ Back (was Day 4)
 - **Fundamentals**: Revenue growth 28.5% YoY; EPS growth 54.8% YoY; Quality checklist passed (Current ratio 7.14, ROE 28.4%, Net margin 19.9%)
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +1.84 = EPS growth 54.8% YoY {+1.00} ;; Revenue growth 28.5% YoY {+0.57} ;; Quality checklist passed (Current ratio 7.14, ROE 28.4%, Net margin 19.9%) {+0.27} || Technical +0.25 = Outperforming S&P 500 by 3.8pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 203. S&P Global Inc. (SPGI) -- [MODERATE] 2 signals, strength 2.09
+## 198. S&P Global Inc. (SPGI) -- [MODERATE] 2 signals, strength 2.09
 - **Fundamentals**: EPS growth 22.2% YoY; Quality checklist passed (D/E 0.42, ROE 17.5%, Net margin 31.3%); Analyst sentiment improving: 30 buy/strongBuy vs. 29 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +1.27 = Quality checklist passed (D/E 0.42, ROE 17.5%, Net margin 31.3%) {+0.75} ;; EPS growth 22.2% YoY {+0.44} ;; Analyst sentiment improving: 30 buy/strongBuy vs. 29 last month {+0.07} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.6pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 204. Alphabet Inc. - Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock (GOOGN) -- [MODERATE] 2 signals, strength 2.09
+## 199. Alphabet Inc. - Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock (GOOGN) -- [MODERATE] 2 signals, strength 2.09
 - **Fundamentals**: Revenue growth 22.2% YoY; EPS growth 91.9% YoY; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%)
 - **Technical**: Outperforming S&P 500 by 3.3pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = EPS growth 91.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%) {+0.60} ;; Revenue growth 22.2% YoY {+0.27} || Technical +0.22 = Outperforming S&P 500 by 3.3pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 205. Fox Corporation (FOX) -- [MODERATE] 2 signals, strength 2.09
+## 200. Fox Corporation (FOX) -- [MODERATE] 2 signals, strength 2.09
 - **Fundamentals**: Quality checklist passed (D/E 0.57, Current ratio 3.17, ROE 17.6%, Net margin 11.3%); Analyst sentiment improving: 20 buy/strongBuy vs. 18 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.1pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = Quality checklist passed (D/E 0.57, Current ratio 3.17, ROE 17.6%, Net margin 11.3%) {+1.00} ;; Analyst sentiment improving: 20 buy/strongBuy vs. 18 last month {+0.12} || Technical +0.97 = Outperforming S&P 500 by 9.1pts (20d) {+0.61} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 206. Lincoln Educational Services Corporation (LINC) -- [MODERATE] 2 signals, strength 2.08
+## 201. Lincoln Educational Services Corporation (LINC) -- [MODERATE] 2 signals, strength 2.08
 - **Fundamentals**: Revenue growth 19.0% YoY; EPS growth 66.8% YoY
 - **Technical**: Outperforming S&P 500 by 10.6pts (20d)
 - **Score breakdown**: Fundamentals +1.38 = EPS growth 66.8% YoY {+1.00} ;; Revenue growth 19.0% YoY {+0.38} || Technical +0.71 = Outperforming S&P 500 by 10.6pts (20d) {+0.71}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 207. IDEXX Laboratories, Inc. (IDXX) -- [MODERATE] 2 signals, strength 2.08
+## 202. IDEXX Laboratories, Inc. (IDXX) -- [MODERATE] 2 signals, strength 2.08
 - **Fundamentals**: Revenue growth 11.9% YoY; EPS growth 17.6% YoY; Quality checklist passed (D/E 0.53, ROE 71.2%, Net margin 25.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = Quality checklist passed (D/E 0.53, ROE 71.2%, Net margin 25.4%) {+0.75} ;; EPS growth 17.6% YoY {+0.35} ;; Revenue growth 11.9% YoY {+0.14} || Technical +0.84 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.0pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 208. Federated Hermes, Inc. (FHI) -- [MODERATE] 2 signals, strength 2.08
+## 203. Federated Hermes, Inc. (FHI) -- [MODERATE] 2 signals, strength 2.08
 - **Fundamentals**: Revenue growth 13.3% YoY; EPS growth 16.0% YoY; Quality checklist passed (D/E 0.29, Current ratio 2.75, ROE 33.9%, Net margin 21.2%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.48 = Quality checklist passed (D/E 0.29, Current ratio 2.75, ROE 33.9%, Net margin 21.2%) {+1.00} ;; EPS growth 16.0% YoY {+0.32} ;; Revenue growth 13.3% YoY {+0.16} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 209. Ciena Corporation (CIEN) -- [MODERATE] 2 signals, strength 2.07 · 📅 Day 3
+## 204. Ciena Corporation (CIEN) -- [MODERATE] 2 signals, strength 2.07
 - **Fundamentals**: Revenue growth 32.6% YoY; EPS growth 362.8% YoY; Quality checklist passed (D/E 0.58, Current ratio 2.73, ROE 22.8%, Net margin 10.9%)
 - **Technical**: Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 32.6% YoY {+1.00} ;; EPS growth 362.8% YoY {+0.60} ;; Quality checklist passed (D/E 0.58, Current ratio 2.73, ROE 22.8%, Net margin 10.9%) {+0.36} || Technical +0.11 = Outperforming S&P 500 by 1.7pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 2d (2026-12-10) -- gap risk on a swing hold
+- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 1d (2026-12-10) -- gap risk on a swing hold
 
-## 210. CVR Energy Inc. (CVI) -- [MODERATE] 2 signals, strength 2.07
+## 205. CVR Energy Inc. (CVI) -- [MODERATE] 2 signals, strength 2.07
 - **Fundamentals**: Revenue growth 34.4% YoY; EPS growth 59.6% YoY; Analyst sentiment improving: 0 buy/strongBuy vs. 0 last month
 - **Technical**: RSI oversold (13.4)
 - **Score breakdown**: Fundamentals +1.67 = Revenue growth 34.4% YoY {+1.00} ;; EPS growth 59.6% YoY {+0.60} ;; Analyst sentiment improving: 0 buy/strongBuy vs. 0 last month {+0.07} || Technical +0.40 = RSI oversold (13.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 211. Amneal Pharmaceuticals, Inc. (AMRX) -- [MODERATE] 2 signals, strength 2.07
+## 206. Amneal Pharmaceuticals, Inc. (AMRX) -- [MODERATE] 2 signals, strength 2.07
 - **Fundamentals**: EPS growth 2788.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 2788.7% YoY {+1.00} || Technical +1.07 = Outperforming S&P 500 by 10.6pts (20d) {+0.71} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 212. Fox Corporation (FOXA) -- [MODERATE] 2 signals, strength 2.07
+## 207. Fox Corporation (FOXA) -- [MODERATE] 2 signals, strength 2.07
 - **Fundamentals**: Quality checklist passed (D/E 0.57, Current ratio 3.17, ROE 17.6%, Net margin 11.3%); Analyst sentiment improving: 20 buy/strongBuy vs. 18 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.7pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = Quality checklist passed (D/E 0.57, Current ratio 3.17, ROE 17.6%, Net margin 11.3%) {+1.00} ;; Analyst sentiment improving: 20 buy/strongBuy vs. 18 last month {+0.12} || Technical +0.95 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.7pts (20d) {+0.35}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 213. Danaher Corporation (DHR) -- [MODERATE] 2 signals, strength 2.07
+## 208. Danaher Corporation (DHR) -- [MODERATE] 2 signals, strength 2.07
 - **Fundamentals**: EPS growth 25.7% YoY; Quality checklist passed (D/E 0.35, Current ratio 1.87, Net margin 16.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.0pts (20d)
 - **Score breakdown**: Fundamentals +1.31 = EPS growth 25.7% YoY {+0.86} ;; Quality checklist passed (D/E 0.35, Current ratio 1.87, Net margin 16.9%) {+0.45} || Technical +0.76 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.0pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 214. Latham Group, Inc. (SWIM) -- [MODERATE] 2 signals, strength 2.07 · ↩ Back (was Day 3)
+## 209. Latham Group, Inc. (SWIM) -- [MODERATE] 2 signals, strength 2.07 · ↩ Back (was Day 3)
 - **Fundamentals**: Revenue growth 11.9% YoY; EPS growth 48.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = EPS growth 48.6% YoY {+1.00} ;; Revenue growth 11.9% YoY {+0.24} || Technical +0.83 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.7pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 2 sell/strongSell vs. 2 last month
 
-## 215. Innoviva, Inc. (INVA) -- [MODERATE] 2 signals, strength 2.06
+## 210. Innoviva, Inc. (INVA) -- [MODERATE] 2 signals, strength 2.06
 - **Fundamentals**: Revenue growth 12.8% YoY; EPS growth 55.9% YoY; Quality checklist passed (D/E 0.22, Current ratio 14.64, ROE 15.8%, Net margin 44.1%)
 - **Technical**: Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +1.75 = EPS growth 55.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.22, Current ratio 14.64, ROE 15.8%, Net margin 44.1%) {+0.60} ;; Revenue growth 12.8% YoY {+0.15} || Technical +0.31 = Outperforming S&P 500 by 4.7pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 216. Arxis, Inc. (ARXS) -- [MODERATE] 2 signals, strength 2.06
+## 211. Arxis, Inc. (ARXS) -- [MODERATE] 2 signals, strength 2.06
 - **Fundamentals**: Revenue growth 25.0% YoY
 - **Technical**: Volume spike (4.0x average); Outperforming S&P 500 by 10.5pts (20d)
 - **Score breakdown**: Fundamentals +0.83 = Revenue growth 25.0% YoY {+0.83} || Technical +1.23 = Volume spike (4.0x average) {+0.81} ;; Outperforming S&P 500 by 10.5pts (20d) {+0.42}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 217. General Motors Company (GM) -- [MODERATE] 2 signals, strength 2.06
+## 212. General Motors Company (GM) -- [MODERATE] 2 signals, strength 2.06
 - **Fundamentals**: EPS growth 35.7% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 35.7% YoY {+1.00} || Technical +1.06 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 218. Chubb Limited (CB) -- [MODERATE] 2 signals, strength 2.06
+## 213. Chubb Limited (CB) -- [MODERATE] 2 signals, strength 2.06
 - **Fundamentals**: EPS growth 19.3% YoY; Quality checklist passed (D/E 0.24, ROE 15.2%, Net margin 18.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.14 = Quality checklist passed (D/E 0.24, ROE 15.2%, Net margin 18.1%) {+0.75} ;; EPS growth 19.3% YoY {+0.39} || Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.0pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 219. Broadcom Inc. (AVGO) -- [MODERATE] 2 signals, strength 2.06
+## 214. Broadcom Inc. (AVGO) -- [MODERATE] 2 signals, strength 2.06
 - **Fundamentals**: Revenue growth 48.7% YoY; EPS growth 100.1% YoY; Quality checklist passed (D/E 0.80, Current ratio 1.71, ROE 43.9%, Net margin 42.9%)
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 48.7% YoY {+1.00} ;; EPS growth 100.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.80, Current ratio 1.71, ROE 43.9%, Net margin 42.9%) {+0.36} || Technical +0.10 = Outperforming S&P 500 by 1.4pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 1d (2026-12-09) -- gap risk on a swing hold
+- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-09) -- gap risk on a swing hold
 
-## 220. OR Royalties Inc. (OR) -- [MODERATE] 2 signals, strength 2.05
+## 215. OR Royalties Inc. (OR) -- [MODERATE] 2 signals, strength 2.05
 - **Fundamentals**: Revenue growth 56.5% YoY; EPS growth 73.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.53, ROE 17.3%, Net margin 67.0%)
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 56.5% YoY {+1.00} ;; EPS growth 73.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 4.53, ROE 17.3%, Net margin 67.0%) {+0.36} || Technical +0.09 = Outperforming S&P 500 by 1.4pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 221. Zymeworks Inc. (ZYME) -- [MODERATE] 2 signals, strength 2.05
-- **Technical**: Price above rising 50/200-day MAs
-- **Fundamentals**: Revenue growth 147.7% YoY; Quality checklist passed (Current ratio 5.88, ROE 22.5%, Net margin 16.3%)
-- **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +1.45 = Revenue growth 147.7% YoY {+1.00} ;; Quality checklist passed (Current ratio 5.88, ROE 22.5%, Net margin 16.3%) {+0.45}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 222. CKX Lands, Inc. (CKX) -- [MODERATE] 2 signals, strength 2.05 · ↩ Back (was Day 3)
-- **Fundamentals**: EPS growth 568.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 24.73, Net margin 411.5%)
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.45 = EPS growth 568.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 24.73, Net margin 411.5%) {+0.45} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 223. Tenet Healthcare Corporation (THC) -- [MODERATE] 2 signals, strength 2.05
+## 216. Tenet Healthcare Corporation (THC) -- [MODERATE] 2 signals, strength 2.05
 - **Fundamentals**: EPS growth 136.4% YoY; Quality checklist passed (Current ratio 1.76, ROE 60.6%, Net margin 12.8%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 136.4% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.76, ROE 60.6%, Net margin 12.8%) {+0.45} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 224. Eton Pharmaceuticals, Inc. (ETON) -- [MODERATE] 2 signals, strength 2.05 · ↩ Back (was Day 4)
+## 217. CKX Lands, Inc. (CKX) -- [MODERATE] 2 signals, strength 2.05
+- **Fundamentals**: EPS growth 568.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 24.73, Net margin 411.5%)
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.45 = EPS growth 568.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 24.73, Net margin 411.5%) {+0.45} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 218. Eton Pharmaceuticals, Inc. (ETON) -- [MODERATE] 2 signals, strength 2.05 · ↩ Back (was Day 4)
 - **Fundamentals**: Revenue growth 100.6% YoY; Quality checklist passed (Current ratio 1.57, ROE 104.8%, Net margin 35.4%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 100.6% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.57, ROE 104.8%, Net margin 35.4%) {+0.45} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 225. National Energy Services Reunited Corp (NESR) -- [MODERATE] 2 signals, strength 2.05
+## 219. Zymeworks Inc. (ZYME) -- [MODERATE] 2 signals, strength 2.05
+- **Technical**: Price above rising 50/200-day MAs
+- **Fundamentals**: Revenue growth 147.7% YoY; Quality checklist passed (Current ratio 5.88, ROE 22.5%, Net margin 16.3%)
+- **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +1.45 = Revenue growth 147.7% YoY {+1.00} ;; Quality checklist passed (Current ratio 5.88, ROE 22.5%, Net margin 16.3%) {+0.45}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 220. National Energy Services Reunited Corp (NESR) -- [MODERATE] 2 signals, strength 2.05
 - **Fundamentals**: Revenue growth 44.0% YoY; EPS growth 48.5% YoY
 - **Technical**: Outperforming S&P 500 by 6.7pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 44.0% YoY {+1.00} ;; EPS growth 48.5% YoY {+0.60} || Technical +0.45 = Outperforming S&P 500 by 6.7pts (20d) {+0.45}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 226. Entegris, Inc. (ENTG) -- [MODERATE] 2 signals, strength 2.05
+## 221. Entegris, Inc. (ENTG) -- [MODERATE] 2 signals, strength 2.05
 - **Fundamentals**: EPS growth 34.0% YoY; Quality checklist passed (D/E 0.94, Current ratio 3.35, Net margin 11.1%)
 - **Technical**: Outperforming S&P 500 by 8.9pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 34.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.94, Current ratio 3.35, Net margin 11.1%) {+0.45} || Technical +0.60 = Outperforming S&P 500 by 8.9pts (20d) {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 227. East West Bancorp, Inc. (EWBC) -- [MODERATE] 2 signals, strength 2.04
+## 222. East West Bancorp, Inc. (EWBC) -- [MODERATE] 2 signals, strength 2.04
 - **Fundamentals**: Revenue growth 74.7% YoY; EPS growth 16.0% YoY; Quality checklist passed (D/E 0.00, ROE 16.1%, Net margin 48.0%)
 - **Technical**: RSI oversold (27.1)
 - **Score breakdown**: Fundamentals +1.64 = Revenue growth 74.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, ROE 16.1%, Net margin 48.0%) {+0.45} ;; EPS growth 16.0% YoY {+0.19} || Technical +0.40 = RSI oversold (27.1) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 228. Simon Property Group, Inc. (SPG) -- [MODERATE] 2 signals, strength 2.04
+## 223. Simon Property Group, Inc. (SPG) -- [MODERATE] 2 signals, strength 2.04
 - **Fundamentals**: Revenue growth 16.2% YoY; EPS growth 62.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.9pts (20d)
 - **Score breakdown**: Fundamentals +1.32 = EPS growth 62.1% YoY {+1.00} ;; Revenue growth 16.2% YoY {+0.32} || Technical +0.72 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.9pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 229. Alphabet Inc. (GOOGL) -- [MODERATE] 2 signals, strength 2.04
+## 224. Alphabet Inc. (GOOGL) -- [MODERATE] 2 signals, strength 2.04
 - **Fundamentals**: Revenue growth 22.2% YoY; EPS growth 91.9% YoY; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%)
 - **Technical**: Outperforming S&P 500 by 2.6pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = EPS growth 91.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%) {+0.60} ;; Revenue growth 22.2% YoY {+0.27} || Technical +0.17 = Outperforming S&P 500 by 2.6pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 230. Pembina Pipeline Corp. (PBA) -- [MODERATE] 2 signals, strength 2.03
+## 225. Pembina Pipeline Corp. (PBA) -- [MODERATE] 2 signals, strength 2.03
 - **Fundamentals**: EPS growth 16.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.5pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.55 = EPS growth 16.5% YoY {+0.55} || Technical +1.48 = Outperforming S&P 500 by 10.5pts (20d) {+0.70} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.6x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 231. BGC Group, Inc. (BGC) -- [MODERATE] 2 signals, strength 2.03
+## 226. BGC Group, Inc. (BGC) -- [MODERATE] 2 signals, strength 2.03
 - **Fundamentals**: Revenue growth 22.9% YoY; EPS growth 47.7% YoY
 - **Technical**: Outperforming S&P 500 by 8.6pts (20d)
 - **Score breakdown**: Fundamentals +1.46 = EPS growth 47.7% YoY {+1.00} ;; Revenue growth 22.9% YoY {+0.46} || Technical +0.57 = Outperforming S&P 500 by 8.6pts (20d) {+0.57}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 232. Triple Flag Precious Metals Corp. (TFPM) -- [MODERATE] 2 signals, strength 2.03
+## 227. Triple Flag Precious Metals Corp. (TFPM) -- [MODERATE] 2 signals, strength 2.03
 - **Fundamentals**: Revenue growth 45.9% YoY; EPS growth 98.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.92, ROE 18.9%, Net margin 82.6%)
 - **Technical**: Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 45.9% YoY {+1.00} ;; EPS growth 98.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 3.92, ROE 18.9%, Net margin 82.6%) {+0.36} || Technical +0.07 = Outperforming S&P 500 by 1.0pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 233. Santacruz Silver Mining Ltd. (SCZM) -- [MODERATE] 2 signals, strength 2.03
+## 228. Santacruz Silver Mining Ltd. (SCZM) -- [MODERATE] 2 signals, strength 2.03
 - **Fundamentals**: Revenue growth 62.8% YoY; EPS growth 12.2% YoY; Quality checklist passed (D/E 0.34, ROE 29.8%, Net margin 12.8%)
 - **Technical**: Outperforming S&P 500 by 6.5pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 62.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.34, ROE 29.8%, Net margin 12.8%) {+0.45} ;; EPS growth 12.2% YoY {+0.15} || Technical +0.43 = Outperforming S&P 500 by 6.5pts (20d) {+0.43}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 234. Hasbro, Inc. (HAS) -- [MODERATE] 2 signals, strength 2.02
+## 229. Hasbro, Inc. (HAS) -- [MODERATE] 2 signals, strength 2.02
 - **Fundamentals**: Revenue growth 18.9% YoY; EPS growth 68.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.2pts (20d)
 - **Score breakdown**: Fundamentals +1.38 = EPS growth 68.8% YoY {+1.00} ;; Revenue growth 18.9% YoY {+0.38} || Technical +0.65 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.2pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 235. Leidos Holdings, Inc. (LDOS) -- [MODERATE] 2 signals, strength 2.02
+## 230. Leidos Holdings, Inc. (LDOS) -- [MODERATE] 2 signals, strength 2.02
 - **Fundamentals**: EPS growth 91.9% YoY; Quality checklist passed (D/E 0.95, Current ratio 1.70, ROE 27.8%)
 - **Technical**: Outperforming S&P 500 by 8.6pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 91.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.95, Current ratio 1.70, ROE 27.8%) {+0.45} || Technical +0.57 = Outperforming S&P 500 by 8.6pts (20d) {+0.57}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 236. Manhattan Associates, Inc. (MANH) -- [MODERATE] 2 signals, strength 2.02
+## 231. Smith & Wesson Brands, Inc. (SWBI) -- [MODERATE] 2 signals, strength 2.02 · 📅 Day 3
+- **Fundamentals**: Revenue growth 17.0% YoY; EPS growth 86.7% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.1pts (20d)
+- **Score breakdown**: Fundamentals +1.34 = EPS growth 86.7% YoY {+1.00} ;; Revenue growth 17.0% YoY {+0.34} || Technical +0.68 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.1pts (20d) {+0.08}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 232. Manhattan Associates, Inc. (MANH) -- [MODERATE] 2 signals, strength 2.02
 - **Fundamentals**: Quality checklist passed (D/E 0.00, ROE 97.0%, Net margin 18.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 15.2% below all-time high ($309.78) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, ROE 97.0%, Net margin 18.4%) {+0.75} || Technical +1.27 = Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.65} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 8.2pts (20d) {+0.20} ;; 52-week high, but still 15.2% below all-time high ($309.78) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.8x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 237. PagerDuty, Inc. (PD) -- [MODERATE] 2 signals, strength 2.02
+## 233. PagerDuty, Inc. (PD) -- [MODERATE] 2 signals, strength 2.02
 - **Fundamentals**: Earnings beat by 14.3% (5d ago)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.2pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = Earnings beat by 14.3% (5d ago) {+0.72} || Technical +1.30 = Outperforming S&P 500 by 14.2pts (20d) {+0.94} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 238. ConocoPhillips (COP) -- [MODERATE] 2 signals, strength 2.02
+## 234. ConocoPhillips (COP) -- [MODERATE] 2 signals, strength 2.02
 - **Fundamentals**: Revenue growth 13.3% YoY; EPS growth 34.5% YoY; Quality checklist passed (D/E 0.36, ROE 17.8%, Net margin 17.1%)
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +1.61 = EPS growth 34.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.36, ROE 17.8%, Net margin 17.1%) {+0.45} ;; Revenue growth 13.3% YoY {+0.16} || Technical +0.41 = Outperforming S&P 500 by 6.1pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 239. Omega Healthcare Investors, Inc. (OHI) -- [MODERATE] 2 signals, strength 2.01
+## 235. Omega Healthcare Investors, Inc. (OHI) -- [MODERATE] 2 signals, strength 2.01
 - **Fundamentals**: Revenue growth 14.0% YoY; EPS growth 34.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.4pts (20d)
 - **Score breakdown**: Fundamentals +1.28 = EPS growth 34.1% YoY {+1.00} ;; Revenue growth 14.0% YoY {+0.28} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.4pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 240. Ascendis Pharma A/S - Ordinary Share (ASND) -- [MODERATE] 2 signals, strength 2.01
+## 236. Ascendis Pharma A/S - Ordinary Share (ASND) -- [MODERATE] 2 signals, strength 2.01
 - **Fundamentals**: Revenue growth 86.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 86.1% YoY {+1.00} || Technical +1.01 = Outperforming S&P 500 by 9.8pts (20d) {+0.65} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 241. Ryan Specialty Holdings, Inc. (RYAN) -- [MODERATE] 2 signals, strength 2.01
+## 237. Ryan Specialty Holdings, Inc. (RYAN) -- [MODERATE] 2 signals, strength 2.01
 - **Fundamentals**: EPS growth 235.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 235.8% YoY {+1.00} || Technical +1.01 = Outperforming S&P 500 by 9.7pts (20d) {+0.65} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 242. Intapp, Inc. (INTA) -- [MODERATE] 2 signals, strength 2.01
+## 238. Intapp, Inc. (INTA) -- [MODERATE] 2 signals, strength 2.01
 - **Fundamentals**: Revenue growth 14.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.8pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 34.6% below all-time high ($74.10) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.48 = Revenue growth 14.4% YoY {+0.48} || Technical +1.52 = Outperforming S&P 500 by 12.8pts (20d) {+0.85} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 34.6% below all-time high ($74.10) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 243. TotalEnergies SE (TTE) -- [MODERATE] 2 signals, strength 2.00
+## 239. TotalEnergies SE (TTE) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 16.8% YoY; EPS growth 60.0% YoY; Quality checklist passed (D/E 0.52, ROE 18.0%, Net margin 10.5%); Analyst sentiment improving: 21 buy/strongBuy vs. 19 last month
 - **Technical**: Outperforming S&P 500 by 3.7pts (20d)
 - **Score breakdown**: Fundamentals +1.76 = EPS growth 60.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.52, ROE 18.0%, Net margin 10.5%) {+0.45} ;; Revenue growth 16.8% YoY {+0.20} ;; Analyst sentiment improving: 21 buy/strongBuy vs. 19 last month {+0.11} || Technical +0.24 = Outperforming S&P 500 by 3.7pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 244. Flowco Holdings Inc. (FLOC) -- [MODERATE] 2 signals, strength 2.00
+## 240. Flowco Holdings Inc. (FLOC) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 20.4% YoY; EPS growth 10.4% YoY; Quality checklist passed (D/E 0.84, Current ratio 3.34, ROE 15.5%)
 - **Technical**: Outperforming S&P 500 by 10.8pts (20d)
 - **Score breakdown**: Fundamentals +1.28 = Quality checklist passed (D/E 0.84, Current ratio 3.34, ROE 15.5%) {+0.75} ;; Revenue growth 20.4% YoY {+0.41} ;; EPS growth 10.4% YoY {+0.12} || Technical +0.72 = Outperforming S&P 500 by 10.8pts (20d) {+0.72}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 245. Dutch Bros Inc. (BROS) -- [MODERATE] 2 signals, strength 2.00
+## 241. Dutch Bros Inc. (BROS) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 30.7% YoY; EPS growth 54.6% YoY
 - **Technical**: Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 30.7% YoY {+1.00} ;; EPS growth 54.6% YoY {+0.60} || Technical +0.40 = Outperforming S&P 500 by 6.0pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 246. Astronics Corporation (ATRO) -- [MODERATE] 2 signals, strength 2.00
+## 242. Astronics Corporation (ATRO) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 20.7% YoY; Quality checklist passed (Current ratio 3.10, ROE 75.4%, Net margin 14.2%)
 - **Technical**: Outperforming S&P 500 by 12.6pts (20d)
 - **Score breakdown**: Fundamentals +1.16 = Quality checklist passed (Current ratio 3.10, ROE 75.4%, Net margin 14.2%) {+0.75} ;; Revenue growth 20.7% YoY {+0.41} || Technical +0.84 = Outperforming S&P 500 by 12.6pts (20d) {+0.84}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 247. UP Fintech Holding Limited - American Depositary Shares representing fifteen Class A (TIGR) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 41.4% YoY
-- **Technical**: Outperforming S&P 500 by 16.2pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 41.4% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.2pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 248. Pixelworks, Inc. (PXLW) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.51, ROE 142.2%, Net margin 3321.6%)
-- **Technical**: Outperforming S&P 500 by 36.9pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.00, Current ratio 2.51, ROE 142.2%, Net margin 3321.6%) {+1.00} || Technical +1.00 = Outperforming S&P 500 by 36.9pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 249. HF Sinclair Corporation (DINO) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: EPS growth 842.7% YoY; Quality checklist passed (D/E 0.31, Current ratio 1.94, ROE 34.5%, Net margin 10.1%)
-- **Technical**: RSI oversold (27.8)
-- **Score breakdown**: Fundamentals +1.60 = EPS growth 842.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.31, Current ratio 1.94, ROE 34.5%, Net margin 10.1%) {+0.60} || Technical +0.40 = RSI oversold (27.8) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 250. Northwest Bancshares, Inc. (NWBI) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 31.7% YoY; EPS growth 54.8% YoY
-- **Technical**: RSI oversold (16.3)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 31.7% YoY {+1.00} ;; EPS growth 54.8% YoY {+0.60} || Technical +0.40 = RSI oversold (16.3) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 251. Atlantic Union Bankshares Corporation (AUB) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 48.1% YoY; EPS growth 93.0% YoY
-- **Technical**: RSI oversold (21.8)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 48.1% YoY {+1.00} ;; EPS growth 93.0% YoY {+0.60} || Technical +0.40 = RSI oversold (21.8) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 252. Old Second Bancorp, Inc. (OSBC) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 59.3% YoY; EPS growth 41.0% YoY
-- **Technical**: RSI oversold (21.3)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 59.3% YoY {+1.00} ;; EPS growth 41.0% YoY {+0.60} || Technical +0.40 = RSI oversold (21.3) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 253. Eastern Bankshares, Inc. (EBC) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 38.3% YoY; EPS growth 602.4% YoY
-- **Technical**: RSI oversold (24.8)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 38.3% YoY {+1.00} ;; EPS growth 602.4% YoY {+0.60} || Technical +0.40 = RSI oversold (24.8) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -15.0% despite 602.4% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 254. Associated Banc-Corp (ASB) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 90.9% YoY; EPS growth 196.2% YoY
-- **Technical**: RSI oversold (21.1)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 90.9% YoY {+1.00} ;; EPS growth 196.2% YoY {+0.60} || Technical +0.40 = RSI oversold (21.1) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 255. Jackson Financial Inc. (JXN) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 34.1% YoY; EPS growth 63.1% YoY
-- **Technical**: RSI oversold (29.0)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 34.1% YoY {+1.00} ;; EPS growth 63.1% YoY {+0.60} || Technical +0.40 = RSI oversold (29.0) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 256. Jinko Holdings Limited American Depositary Shares (each representing 4 (JKS) -- [MODERATE] 2 signals, strength 2.00
+## 243. Jinko Holdings Limited American Depositary Shares (each representing 4 (JKS) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 63.2% YoY; Analyst sentiment improving: 6 buy/strongBuy vs. 1 last month
 - **Technical**: RSI oversold (29.0)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 63.2% YoY {+1.00} ;; Analyst sentiment improving: 6 buy/strongBuy vs. 1 last month {+0.60} || Technical +0.40 = RSI oversold (29.0) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -5.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 257. ITG, Inc. (ITG) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 48.1% YoY
-- **Technical**: Outperforming S&P 500 by 21.1pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 21.1pts (20d) {+1.00}
+## 244. Northwest Bancshares, Inc. (NWBI) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 31.7% YoY; EPS growth 54.8% YoY
+- **Technical**: RSI oversold (16.3)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 31.7% YoY {+1.00} ;; EPS growth 54.8% YoY {+0.60} || Technical +0.40 = RSI oversold (16.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 258. Axsome Therapeutics, Inc. (AXSM) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 54.2% YoY
-- **Technical**: Outperforming S&P 500 by 16.6pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 54.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.6pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -18.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 259. WesBanco, Inc. (WSBC) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 39.4% YoY; EPS growth 79.8% YoY
-- **Technical**: RSI oversold (22.3)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 39.4% YoY {+1.00} ;; EPS growth 79.8% YoY {+0.60} || Technical +0.40 = RSI oversold (22.3) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 260. Once Upon a Farm, PBC (OFRM) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 34.9% YoY
-- **Technical**: Outperforming S&P 500 by 16.2pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 34.9% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.2pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
-
-## 261. Amentum Holdings, Inc. (AMTM) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: EPS growth 413.1% YoY
-- **Technical**: Outperforming S&P 500 by 15.1pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 413.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 15.1pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 262. Bank Nova Scotia Halifax Pfd 3 (BNS) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 84.6% YoY; EPS growth 37.3% YoY
-- **Technical**: RSI oversold (26.4)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 84.6% YoY {+1.00} ;; EPS growth 37.3% YoY {+0.60} || Technical +0.40 = RSI oversold (26.4) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 263. First Busey Corporation (BUSE) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 37.9% YoY; EPS growth 120.7% YoY
-- **Technical**: RSI oversold (25.8)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.9% YoY {+1.00} ;; EPS growth 120.7% YoY {+0.60} || Technical +0.40 = RSI oversold (25.8) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 264. Chord Energy Corporation (CHRD) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 30.1% YoY; EPS growth 440.8% YoY
-- **Technical**: RSI oversold (19.8)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 30.1% YoY {+1.00} ;; EPS growth 440.8% YoY {+0.60} || Technical +0.40 = RSI oversold (19.8) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 265. First Interstate BancSystem, Inc. (FIBK) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 104.2% YoY; EPS growth 35.0% YoY
-- **Technical**: RSI oversold (20.7)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 104.2% YoY {+1.00} ;; EPS growth 35.0% YoY {+0.60} || Technical +0.40 = RSI oversold (20.7) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 266. AEVEX Corp. (AVEX) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 134.1% YoY
-- **Technical**: Outperforming S&P 500 by 46.5pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 134.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 46.5pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 267. Old National Bancorp (ONB) -- [MODERATE] 2 signals, strength 2.00
-- **Fundamentals**: Revenue growth 79.9% YoY; EPS growth 42.1% YoY
-- **Technical**: RSI oversold (25.2)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 79.9% YoY {+1.00} ;; EPS growth 42.1% YoY {+0.60} || Technical +0.40 = RSI oversold (25.2) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 268. Angel Studios, Inc. (ANGX) -- [MODERATE] 2 signals, strength 2.00
+## 245. Angel Studios, Inc. (ANGX) -- [MODERATE] 2 signals, strength 2.00
 - **Technical**: Outperforming S&P 500 by 23.0pts (20d)
 - **Fundamentals**: Revenue growth 107.8% YoY
 - **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 23.0pts (20d) {+1.00} || Fundamentals +1.00 = Revenue growth 107.8% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -24.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 269. PBF Energy Inc. (PBF) -- [MODERATE] 2 signals, strength 2.00
+## 246. HF Sinclair Corporation (DINO) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: EPS growth 842.7% YoY; Quality checklist passed (D/E 0.31, Current ratio 1.94, ROE 34.5%, Net margin 10.1%)
+- **Technical**: RSI oversold (27.8)
+- **Score breakdown**: Fundamentals +1.60 = EPS growth 842.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.31, Current ratio 1.94, ROE 34.5%, Net margin 10.1%) {+0.60} || Technical +0.40 = RSI oversold (27.8) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 247. First Busey Corporation (BUSE) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 37.9% YoY; EPS growth 120.7% YoY
+- **Technical**: RSI oversold (25.8)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.9% YoY {+1.00} ;; EPS growth 120.7% YoY {+0.60} || Technical +0.40 = RSI oversold (25.8) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 248. Old Second Bancorp, Inc. (OSBC) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 59.3% YoY; EPS growth 41.0% YoY
+- **Technical**: RSI oversold (21.3)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 59.3% YoY {+1.00} ;; EPS growth 41.0% YoY {+0.60} || Technical +0.40 = RSI oversold (21.3) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 249. PBF Energy Inc. (PBF) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 31.5% YoY; EPS growth 763.9% YoY
 - **Technical**: RSI oversold (29.2)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 31.5% YoY {+1.00} ;; EPS growth 763.9% YoY {+0.60} || Technical +0.40 = RSI oversold (29.2) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 270. Capital One Financial Corporation (COF) -- [MODERATE] 2 signals, strength 2.00
+## 250. Pixelworks, Inc. (PXLW) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.51, ROE 142.2%, Net margin 3321.6%)
+- **Technical**: Outperforming S&P 500 by 36.9pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.00, Current ratio 2.51, ROE 142.2%, Net margin 3321.6%) {+1.00} || Technical +1.00 = Outperforming S&P 500 by 36.9pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 251. Amentum Holdings, Inc. (AMTM) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: EPS growth 413.1% YoY
+- **Technical**: Outperforming S&P 500 by 15.1pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 413.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 15.1pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 252. Capital One Financial Corporation (COF) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 38.2% YoY; EPS growth 475.2% YoY
 - **Technical**: RSI oversold (28.9)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 38.2% YoY {+1.00} ;; EPS growth 475.2% YoY {+0.60} || Technical +0.40 = RSI oversold (28.9) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 271. Focus Universal Inc. (FCUV) -- [MODERATE] 2 signals, strength 2.00
+## 253. Chord Energy Corporation (CHRD) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 30.1% YoY; EPS growth 440.8% YoY
+- **Technical**: RSI oversold (19.8)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 30.1% YoY {+1.00} ;; EPS growth 440.8% YoY {+0.60} || Technical +0.40 = RSI oversold (19.8) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 254. UP Fintech Holding Limited - American Depositary Shares representing fifteen Class A (TIGR) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 41.4% YoY
+- **Technical**: Outperforming S&P 500 by 16.2pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 41.4% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.2pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 255. Focus Universal Inc. (FCUV) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 293.9% YoY
 - **Technical**: Outperforming S&P 500 by 35.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 293.9% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 35.2pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -328.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 272. Hope Bancorp, Inc. (HOPE) -- [MODERATE] 2 signals, strength 2.00
+## 256. Once Upon a Farm, PBC (OFRM) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 34.9% YoY
+- **Technical**: Outperforming S&P 500 by 16.2pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 34.9% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.2pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
+
+## 257. Old National Bancorp (ONB) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 79.9% YoY; EPS growth 42.1% YoY
+- **Technical**: RSI oversold (25.2)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 79.9% YoY {+1.00} ;; EPS growth 42.1% YoY {+0.60} || Technical +0.40 = RSI oversold (25.2) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 258. Associated Banc-Corp (ASB) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 90.9% YoY; EPS growth 196.2% YoY
+- **Technical**: RSI oversold (21.1)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 90.9% YoY {+1.00} ;; EPS growth 196.2% YoY {+0.60} || Technical +0.40 = RSI oversold (21.1) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 259. First Interstate BancSystem, Inc. (FIBK) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 104.2% YoY; EPS growth 35.0% YoY
+- **Technical**: RSI oversold (20.7)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 104.2% YoY {+1.00} ;; EPS growth 35.0% YoY {+0.60} || Technical +0.40 = RSI oversold (20.7) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 260. Axsome Therapeutics, Inc. (AXSM) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 54.2% YoY
+- **Technical**: Outperforming S&P 500 by 16.6pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 54.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.6pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -18.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 261. AEVEX Corp. (AVEX) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 134.1% YoY
+- **Technical**: Outperforming S&P 500 by 46.5pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 134.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 46.5pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 262. ITG, Inc. (ITG) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 48.1% YoY
+- **Technical**: Outperforming S&P 500 by 21.1pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 21.1pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 263. Bank Nova Scotia Halifax Pfd 3 (BNS) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 84.6% YoY; EPS growth 37.3% YoY
+- **Technical**: RSI oversold (26.4)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 84.6% YoY {+1.00} ;; EPS growth 37.3% YoY {+0.60} || Technical +0.40 = RSI oversold (26.4) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 264. Hope Bancorp, Inc. (HOPE) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 57.9% YoY; EPS growth 166.2% YoY
 - **Technical**: RSI oversold (19.1)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 57.9% YoY {+1.00} ;; EPS growth 166.2% YoY {+0.60} || Technical +0.40 = RSI oversold (19.1) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 273. Royal Bank Of Canada (RY) -- [MODERATE] 2 signals, strength 2.00
+## 265. Eastern Bankshares, Inc. (EBC) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 38.3% YoY; EPS growth 602.4% YoY
+- **Technical**: RSI oversold (24.8)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 38.3% YoY {+1.00} ;; EPS growth 602.4% YoY {+0.60} || Technical +0.40 = RSI oversold (24.8) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -15.0% despite 602.4% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 266. Jackson Financial Inc. (JXN) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 34.1% YoY; EPS growth 63.1% YoY
+- **Technical**: RSI oversold (29.0)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 34.1% YoY {+1.00} ;; EPS growth 63.1% YoY {+0.60} || Technical +0.40 = RSI oversold (29.0) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 267. Atlantic Union Bankshares Corporation (AUB) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 48.1% YoY; EPS growth 93.0% YoY
+- **Technical**: RSI oversold (21.8)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 48.1% YoY {+1.00} ;; EPS growth 93.0% YoY {+0.60} || Technical +0.40 = RSI oversold (21.8) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 268. WesBanco, Inc. (WSBC) -- [MODERATE] 2 signals, strength 2.00
+- **Fundamentals**: Revenue growth 39.4% YoY; EPS growth 79.8% YoY
+- **Technical**: RSI oversold (22.3)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 39.4% YoY {+1.00} ;; EPS growth 79.8% YoY {+0.60} || Technical +0.40 = RSI oversold (22.3) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 269. Royal Bank Of Canada (RY) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: Revenue growth 135.3% YoY; EPS growth 14.8% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +1.30 = Revenue growth 135.3% YoY {+1.00} ;; EPS growth 14.8% YoY {+0.30} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 
-## 274. Logitech International S.A. - Registered Shares (LOGI) -- [MODERATE] 2 signals, strength 2.00
+## 270. Logitech International S.A. - Registered Shares (LOGI) -- [MODERATE] 2 signals, strength 2.00
 - **Fundamentals**: EPS growth 25.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.22, ROE 35.8%, Net margin 16.4%)
 - **Technical**: Outperforming S&P 500 by 7.2pts (20d)
 - **Score breakdown**: Fundamentals +1.52 = Quality checklist passed (D/E 0.00, Current ratio 2.22, ROE 35.8%, Net margin 16.4%) {+1.00} ;; EPS growth 25.9% YoY {+0.52} || Technical +0.48 = Outperforming S&P 500 by 7.2pts (20d) {+0.48}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 275. Bloom Energy Corporation (BE) -- [MODERATE] 2 signals, strength 1.99
+## 271. Bloom Energy Corporation (BE) -- [MODERATE] 2 signals, strength 1.99
 - **Fundamentals**: Revenue growth 110.6% YoY; EPS growth 2094.2% YoY; Quality checklist passed (Current ratio 5.98, ROE 39.6%, Net margin 13.5%); Analyst sentiment improving: 26 buy/strongBuy vs. 24 last month
 - **Technical**: Outperforming S&P 500 by 1.1pts (20d)
 - **Score breakdown**: Fundamentals +1.91 = Revenue growth 110.6% YoY {+1.00} ;; EPS growth 2094.2% YoY {+0.60} ;; Quality checklist passed (Current ratio 5.98, ROE 39.6%, Net margin 13.5%) {+0.27} ;; Analyst sentiment improving: 26 buy/strongBuy vs. 24 last month {+0.04} || Technical +0.07 = Outperforming S&P 500 by 1.1pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 276. Columbia Financial, Inc. (CLBK) -- [MODERATE] 2 signals, strength 1.99
+## 272. Columbia Financial, Inc. (CLBK) -- [MODERATE] 2 signals, strength 1.99
 - **Fundamentals**: Revenue growth 29.3% YoY; EPS growth 226.8% YoY
 - **Technical**: RSI oversold (26.7)
 - **Score breakdown**: Fundamentals +1.59 = EPS growth 226.8% YoY {+1.00} ;; Revenue growth 29.3% YoY {+0.59} || Technical +0.40 = RSI oversold (26.7) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 277. American Superconductor Corporation (AMSC) -- [MODERATE] 2 signals, strength 1.98
+## 273. American Superconductor Corporation (AMSC) -- [MODERATE] 2 signals, strength 1.98
 - **Fundamentals**: Revenue growth 31.1% YoY; EPS growth 702.1% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.39, ROE 24.0%, Net margin 38.6%)
 - **Technical**: Outperforming S&P 500 by 0.4pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 31.1% YoY {+1.00} ;; EPS growth 702.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 2.39, ROE 24.0%, Net margin 38.6%) {+0.36} || Technical +0.02 = Outperforming S&P 500 by 0.4pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 278. Alphabet Inc. - Class C Capital Stock (GOOG) -- [MODERATE] 2 signals, strength 1.98
+## 274. Alphabet Inc. - Class C Capital Stock (GOOG) -- [MODERATE] 2 signals, strength 1.98
 - **Fundamentals**: Revenue growth 22.2% YoY; EPS growth 91.9% YoY; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%)
 - **Technical**: Outperforming S&P 500 by 1.8pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = EPS growth 91.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.12, Current ratio 2.01, ROE 42.6%, Net margin 50.0%) {+0.60} ;; Revenue growth 22.2% YoY {+0.27} || Technical +0.12 = Outperforming S&P 500 by 1.8pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 279. SouthState Bank Corporation (SSB) -- [MODERATE] 2 signals, strength 1.98
+## 275. SouthState Bank Corporation (SSB) -- [MODERATE] 2 signals, strength 1.98
 - **Fundamentals**: Revenue growth 49.5% YoY; EPS growth 29.0% YoY
 - **Technical**: RSI oversold (21.6)
 - **Score breakdown**: Fundamentals +1.58 = Revenue growth 49.5% YoY {+1.00} ;; EPS growth 29.0% YoY {+0.58} || Technical +0.40 = RSI oversold (21.6) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 280. Veralto Corp (VLTO) -- [MODERATE] 2 signals, strength 1.98
+## 276. Veralto Corp (VLTO) -- [MODERATE] 2 signals, strength 1.98
 - **Fundamentals**: EPS growth 10.8% YoY; Quality checklist passed (D/E 0.86, Current ratio 1.67, ROE 32.2%, Net margin 17.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.22 = Quality checklist passed (D/E 0.86, Current ratio 1.67, ROE 32.2%, Net margin 17.3%) {+1.00} ;; EPS growth 10.8% YoY {+0.22} || Technical +0.76 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.1pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 281. McCormick & Company, Incorporated (MKC) -- [MODERATE] 2 signals, strength 1.98
+## 277. McCormick & Company, Incorporated (MKC) -- [MODERATE] 2 signals, strength 1.98
 - **Fundamentals**: Revenue growth 13.2% YoY; EPS growth 91.6% YoY; Quality checklist passed (D/E 0.70, ROE 22.3%, Net margin 19.4%)
 - **Technical**: Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +1.61 = EPS growth 91.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.70, ROE 22.3%, Net margin 19.4%) {+0.45} ;; Revenue growth 13.2% YoY {+0.16} || Technical +0.37 = Outperforming S&P 500 by 5.6pts (20d) {+0.37}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 282. Charles River Laboratories International, Inc. (CRL) -- [MODERATE] 2 signals, strength 1.97
+## 278. Charles River Laboratories International, Inc. (CRL) -- [MODERATE] 2 signals, strength 1.98
 - **Fundamentals**: EPS growth 522.6% YoY
 - **Technical**: Volume spike (3.0x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.5pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 522.6% YoY {+1.00} || Technical +0.97 = Volume spike (3.0x average) {+0.60} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 0.5pts (20d) {+0.01}
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 522.6% YoY {+1.00} || Technical +0.98 = Volume spike (3.0x average) {+0.61} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 0.5pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 283. Wheaton Precious Metals Corp (WPM) -- [MODERATE] 2 signals, strength 1.97
+## 279. Wheaton Precious Metals Corp (WPM) -- [MODERATE] 2 signals, strength 1.97
 - **Fundamentals**: Revenue growth 89.4% YoY; EPS growth 108.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 7.78, ROE 22.2%, Net margin 60.4%)
 - **Technical**: Outperforming S&P 500 by 0.2pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 89.4% YoY {+1.00} ;; EPS growth 108.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 7.78, ROE 22.2%, Net margin 60.4%) {+0.36} || Technical +0.01 = Outperforming S&P 500 by 0.2pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 284. SEI Investments Company (SEIC) -- [MODERATE] 2 signals, strength 1.97
+## 280. SEI Investments Company (SEIC) -- [MODERATE] 2 signals, strength 1.97
 - **Fundamentals**: Revenue growth 12.8% YoY; Quality checklist passed (D/E 0.01, Current ratio 3.29, ROE 28.7%, Net margin 28.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.26 = Quality checklist passed (D/E 0.01, Current ratio 3.29, ROE 28.7%, Net margin 28.1%) {+1.00} ;; Revenue growth 12.8% YoY {+0.26} || Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.8pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 285. Destiny Tech100 Inc. (DXYZ) -- [MODERATE] 2 signals, strength 1.97
+## 281. Destiny Tech100 Inc. (DXYZ) -- [MODERATE] 2 signals, strength 1.97
 - **Fundamentals**: Revenue growth 84.1% YoY; EPS growth 250.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.60, ROE 26.7%, Net margin 3849.1%)
 - **Technical**: Outperforming S&P 500 by 0.1pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 84.1% YoY {+1.00} ;; EPS growth 250.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 3.60, ROE 26.7%, Net margin 3849.1%) {+0.36} || Technical +0.01 = Outperforming S&P 500 by 0.1pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 286. Canadian Natural Resources Limited (CNQ) -- [MODERATE] 2 signals, strength 1.97
+## 282. Canadian Natural Resources Limited (CNQ) -- [MODERATE] 2 signals, strength 1.97
 - **Fundamentals**: Revenue growth 24.2% YoY; EPS growth 114.7% YoY; Quality checklist passed (D/E 0.44, ROE 31.0%, Net margin 29.5%); Analyst sentiment improving: 12 buy/strongBuy vs. 11 last month
 - **Technical**: Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +1.82 = EPS growth 114.7% YoY {+1.00} ;; Revenue growth 24.2% YoY {+0.48} ;; Quality checklist passed (D/E 0.44, ROE 31.0%, Net margin 29.5%) {+0.27} ;; Analyst sentiment improving: 12 buy/strongBuy vs. 11 last month {+0.06} || Technical +0.15 = Outperforming S&P 500 by 2.2pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 287. Genmab A/S - American Depositary Shares (GMAB) -- [MODERATE] 2 signals, strength 1.96
+## 283. Genmab A/S - American Depositary Shares (GMAB) -- [MODERATE] 2 signals, strength 1.96
 - **Fundamentals**: Revenue growth 19.8% YoY; Quality checklist passed (D/E 0.93, Current ratio 2.02, Net margin 17.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.3pts (20d)
 - **Score breakdown**: Fundamentals +1.15 = Quality checklist passed (D/E 0.93, Current ratio 2.02, Net margin 17.0%) {+0.75} ;; Revenue growth 19.8% YoY {+0.40} || Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.3pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 288. MetLife, Inc. (MET) -- [MODERATE] 2 signals, strength 1.96
+## 284. MetLife, Inc. (MET) -- [MODERATE] 2 signals, strength 1.96
 - **Fundamentals**: Revenue growth 14.5% YoY; EPS growth 40.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +1.29 = EPS growth 40.9% YoY {+1.00} ;; Revenue growth 14.5% YoY {+0.29} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.7pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 289. First Advantage Corporation (FA) -- [MODERATE] 2 signals, strength 1.95
+## 285. First Advantage Corporation (FA) -- [MODERATE] 2 signals, strength 1.95
 - **Fundamentals**: Revenue growth 17.7% YoY; EPS growth 689.2% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.35 = EPS growth 689.2% YoY {+1.00} ;; Revenue growth 17.7% YoY {+0.35} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 290. STERIS plc (Ireland) (STE) -- [MODERATE] 2 signals, strength 1.95
+## 286. STERIS plc (Ireland) (STE) -- [MODERATE] 2 signals, strength 1.95
 - **Fundamentals**: EPS growth 20.8% YoY; Quality checklist passed (D/E 0.27, Current ratio 2.09, Net margin 13.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.6pts (20d)
 - **Score breakdown**: Fundamentals +1.17 = Quality checklist passed (D/E 0.27, Current ratio 2.09, Net margin 13.4%) {+0.75} ;; EPS growth 20.8% YoY {+0.42} || Technical +0.78 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.6pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 291. Perdoceo Education Corporation (PRDO) -- [MODERATE] 2 signals, strength 1.95
+## 287. Perdoceo Education Corporation (PRDO) -- [MODERATE] 2 signals, strength 1.95
 - **Fundamentals**: EPS growth 22.4% YoY; Quality checklist passed (D/E 0.01, Current ratio 5.06, ROE 17.9%, Net margin 21.1%)
 - **Technical**: Outperforming S&P 500 by 7.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Quality checklist passed (D/E 0.01, Current ratio 5.06, ROE 17.9%, Net margin 21.1%) {+1.00} ;; EPS growth 22.4% YoY {+0.45} || Technical +0.50 = Outperforming S&P 500 by 7.5pts (20d) {+0.50}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 292. CF Industries Holdings, Inc. (CF) -- [MODERATE] 2 signals, strength 1.95
+## 288. CF Industries Holdings, Inc. (CF) -- [MODERATE] 2 signals, strength 1.95
 - **Fundamentals**: Revenue growth 17.9% YoY; EPS growth 70.8% YoY; Quality checklist passed (D/E 0.66, Current ratio 3.37, ROE 40.3%, Net margin 27.5%)
 - **Technical**: Outperforming S&P 500 by 2.0pts (20d)
 - **Score breakdown**: Fundamentals +1.81 = EPS growth 70.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.66, Current ratio 3.37, ROE 40.3%, Net margin 27.5%) {+0.60} ;; Revenue growth 17.9% YoY {+0.21} || Technical +0.13 = Outperforming S&P 500 by 2.0pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 293. Delek US Holdings, Inc. (DK) -- [MODERATE] 2 signals, strength 1.94
+## 289. Delek US Holdings, Inc. (DK) -- [MODERATE] 2 signals, strength 1.94
 - **Fundamentals**: Revenue growth 27.1% YoY; EPS growth 523.9% YoY
 - **Technical**: RSI oversold (20.5)
 - **Score breakdown**: Fundamentals +1.54 = EPS growth 523.9% YoY {+1.00} ;; Revenue growth 27.1% YoY {+0.54} || Technical +0.40 = RSI oversold (20.5) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 294. Ardagh Metal Packaging S.A. (AMBP) -- [MODERATE] 2 signals, strength 1.94
+## 290. Ardagh Metal Packaging S.A. (AMBP) -- [MODERATE] 2 signals, strength 1.94
 - **Fundamentals**: Revenue growth 17.0% YoY; EPS growth 261.9% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.34 = EPS growth 261.9% YoY {+1.00} ;; Revenue growth 17.0% YoY {+0.34} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 295. Telefonica Brasil S.A. American Depositary Shares (Each representing One Common Share) (VIV) -- [MODERATE] 2 signals, strength 1.94
+## 291. Telefonica Brasil S.A. American Depositary Shares (Each representing One Common Share) (VIV) -- [MODERATE] 2 signals, strength 1.94
 - **Fundamentals**: EPS growth 19.9% YoY; Analyst sentiment improving: 12 buy/strongBuy vs. 3 last month
 - **Technical**: Outperforming S&P 500 by 8.1pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = Analyst sentiment improving: 12 buy/strongBuy vs. 3 last month {+1.00} ;; EPS growth 19.9% YoY {+0.40} || Technical +0.54 = Outperforming S&P 500 by 8.1pts (20d) {+0.54}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 296. Everus Construction Group, Inc. (ECG) -- [MODERATE] 2 signals, strength 1.94
+## 292. Everus Construction Group, Inc. (ECG) -- [MODERATE] 2 signals, strength 1.94
 - **Fundamentals**: Revenue growth 33.5% YoY; EPS growth 59.8% YoY; Quality checklist passed (D/E 0.45, Current ratio 1.76, ROE 39.2%)
 - **Technical**: Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 33.5% YoY {+1.00} ;; EPS growth 59.8% YoY {+0.60} ;; Quality checklist passed (D/E 0.45, Current ratio 1.76, ROE 39.2%) {+0.27} || Technical +0.07 = Outperforming S&P 500 by 1.0pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 297. TC Energy Corporation (TRP) -- [MODERATE] 2 signals, strength 1.93
+## 293. TC Energy Corporation (TRP) -- [MODERATE] 2 signals, strength 1.93
 - **Fundamentals**: Revenue growth 28.8% YoY; EPS growth 14.3% YoY
 - **Technical**: Outperforming S&P 500 by 10.3pts (20d)
 - **Score breakdown**: Fundamentals +1.25 = Revenue growth 28.8% YoY {+0.96} ;; EPS growth 14.3% YoY {+0.29} || Technical +0.69 = Outperforming S&P 500 by 10.3pts (20d) {+0.69}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 298. First Financial Bankshares, Inc. (FFIN) -- [MODERATE] 2 signals, strength 1.93
+## 294. First Financial Bankshares, Inc. (FFIN) -- [MODERATE] 2 signals, strength 1.93
 - **Fundamentals**: Revenue growth 24.4% YoY; EPS growth 22.6% YoY; Quality checklist passed (D/E 0.04, ROE 15.5%, Net margin 41.9%)
 - **Technical**: RSI oversold (12.5)
 - **Score breakdown**: Fundamentals +1.53 = Revenue growth 24.4% YoY {+0.81} ;; EPS growth 22.6% YoY {+0.45} ;; Quality checklist passed (D/E 0.04, ROE 15.5%, Net margin 41.9%) {+0.27} || Technical +0.40 = RSI oversold (12.5) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 299. VeriSign, Inc. (VRSN) -- [MODERATE] 2 signals, strength 1.93
+## 295. VeriSign, Inc. (VRSN) -- [MODERATE] 2 signals, strength 1.93
 - **Fundamentals**: Quality checklist passed (D/E 0.86, ROE 113.5%, Net margin 49.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.3pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.86, ROE 113.5%, Net margin 49.1%) {+0.75} || Technical +1.18 = Outperforming S&P 500 by 12.3pts (20d) {+0.82} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 300. AbbVie Inc. (ABBV) -- [MODERATE] 2 signals, strength 1.93
+## 296. AbbVie Inc. (ABBV) -- [MODERATE] 2 signals, strength 1.93
 - **Fundamentals**: Revenue growth 10.7% YoY; EPS growth 332.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.9pts (20d)
 - **Score breakdown**: Fundamentals +1.21 = EPS growth 332.9% YoY {+1.00} ;; Revenue growth 10.7% YoY {+0.21} || Technical +0.72 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.9pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 301. BP p.l.c. (BP) -- [MODERATE] 2 signals, strength 1.93
+## 297. BP p.l.c. (BP) -- [MODERATE] 2 signals, strength 1.93
 - **Fundamentals**: Revenue growth 26.3% YoY; EPS growth 496.1% YoY; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month
 - **Technical**: Outperforming S&P 500 by 5.0pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 496.1% YoY {+1.00} ;; Revenue growth 26.3% YoY {+0.53} ;; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month {+0.07} || Technical +0.33 = Outperforming S&P 500 by 5.0pts (20d) {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 302. Edwards Lifesciences Corporation (EW) -- [MODERATE] 2 signals, strength 1.93
+## 298. Edwards Lifesciences Corporation (EW) -- [MODERATE] 2 signals, strength 1.93
 - **Fundamentals**: Revenue growth 13.4% YoY; Quality checklist passed (D/E 0.06, Current ratio 3.72, Net margin 15.3%); Analyst sentiment improving: 33 buy/strongBuy vs. 32 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.09 = Quality checklist passed (D/E 0.06, Current ratio 3.72, Net margin 15.3%) {+0.75} ;; Revenue growth 13.4% YoY {+0.27} ;; Analyst sentiment improving: 33 buy/strongBuy vs. 32 last month {+0.07} || Technical +0.84 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.0pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 303. Acco Brands Corporation (ACCO) -- [MODERATE] 2 signals, strength 1.92
+## 299. Acco Brands Corporation (ACCO) -- [MODERATE] 2 signals, strength 1.92
 - **Fundamentals**: EPS growth 60.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 60.2% YoY {+1.00} || Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.0pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 304. Sterling Infrastructure, Inc. (STRL) -- [MODERATE] 2 signals, strength 1.92
+## 300. Sterling Infrastructure, Inc. (STRL) -- [MODERATE] 2 signals, strength 1.92
 - **Fundamentals**: Revenue growth 93.1% YoY; EPS growth 74.6% YoY; Quality checklist passed (D/E 0.26, ROE 42.9%, Net margin 12.8%)
 - **Technical**: Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 93.1% YoY {+1.00} ;; EPS growth 74.6% YoY {+0.60} ;; Quality checklist passed (D/E 0.26, ROE 42.9%, Net margin 12.8%) {+0.27} || Technical +0.05 = Outperforming S&P 500 by 0.8pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 305. Coty Inc. (COTY) -- [MODERATE] 2 signals, strength 1.92
+## 301. Coty Inc. (COTY) -- [MODERATE] 2 signals, strength 1.92
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.0pts (20d)
 - **Fundamentals**: EPS growth 60.1% YoY
 - **Score breakdown**: Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.0pts (20d) {+0.32} || Fundamentals +1.00 = EPS growth 60.1% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -9.7% despite 60.1% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 306. Ollie's Bargain Outlet Holdings, Inc. (OLLI) -- [MODERATE] 2 signals, strength 1.91
-- **Fundamentals**: Revenue growth 14.4% YoY; EPS growth 29.7% YoY
-- **Technical**: Volume spike (2.8x average); Outperforming S&P 500 by 1.7pts (20d)
-- **Score breakdown**: Fundamentals +1.28 = EPS growth 29.7% YoY {+0.99} ;; Revenue growth 14.4% YoY {+0.29} || Technical +0.64 = Volume spike (2.8x average) {+0.57} ;; Outperforming S&P 500 by 1.7pts (20d) {+0.07}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-08) -- gap risk on a swing hold
-
-## 307. Diageo plc (DEO) -- [MODERATE] 2 signals, strength 1.91
+## 302. Diageo plc (DEO) -- [MODERATE] 2 signals, strength 1.91
 - **Fundamentals**: Revenue growth 48.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.7% YoY {+1.00} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.8pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 308. Babcock & Wilcox Enterprises, Inc. (BW) -- [MODERATE] 2 signals, strength 1.91
+## 303. Babcock & Wilcox Enterprises, Inc. (BW) -- [MODERATE] 2 signals, strength 1.91
 - **Fundamentals**: Revenue growth 11.9% YoY; EPS growth 73.7% YoY
 - **Technical**: Outperforming S&P 500 by 10.1pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = EPS growth 73.7% YoY {+1.00} ;; Revenue growth 11.9% YoY {+0.24} || Technical +0.67 = Outperforming S&P 500 by 10.1pts (20d) {+0.67}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 309. Amgen Inc. (AMGN) -- [MODERATE] 2 signals, strength 1.91
+## 304. Amgen Inc. (AMGN) -- [MODERATE] 2 signals, strength 1.91
 - **Fundamentals**: EPS growth 33.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 33.3% YoY {+1.00} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.8pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 310. Martin Marietta Materials, Inc. (MLM) -- [MODERATE] 2 signals, strength 1.91
+## 305. Martin Marietta Materials, Inc. (MLM) -- [MODERATE] 2 signals, strength 1.91
 - **Fundamentals**: EPS growth 99.1% YoY; Quality checklist passed (D/E 0.56, Current ratio 3.57, ROE 18.2%, Net margin 31.9%)
 - **Technical**: Outperforming S&P 500 by 4.6pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 99.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.56, Current ratio 3.57, ROE 18.2%, Net margin 31.9%) {+0.60} || Technical +0.31 = Outperforming S&P 500 by 4.6pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 311. Mondelez International, Inc. (MDLZ) -- [MODERATE] 2 signals, strength 1.91
+## 306. Mondelez International, Inc. (MDLZ) -- [MODERATE] 2 signals, strength 1.91
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.6pts (20d)
 - **Fundamentals**: EPS growth 18.7% YoY; Quality checklist passed (D/E 0.82, ROE 15.6%, Net margin 10.2%)
 - **Score breakdown**: Technical +0.78 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.6pts (20d) {+0.18} || Fundamentals +1.12 = Quality checklist passed (D/E 0.82, ROE 15.6%, Net margin 10.2%) {+0.75} ;; EPS growth 18.7% YoY {+0.37}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 312. Sotera Health Company (SHC) -- [MODERATE] 2 signals, strength 1.91
+## 307. Sotera Health Company (SHC) -- [MODERATE] 2 signals, strength 1.91
 - **Fundamentals**: EPS growth 211.8% YoY; Quality checklist passed (Current ratio 2.46, ROE 26.4%, Net margin 14.1%)
 - **Technical**: Outperforming S&P 500 by 6.9pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 211.8% YoY {+1.00} ;; Quality checklist passed (Current ratio 2.46, ROE 26.4%, Net margin 14.1%) {+0.45} || Technical +0.46 = Outperforming S&P 500 by 6.9pts (20d) {+0.46}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 313. Allegion plc (ALLE) -- [MODERATE] 2 signals, strength 1.91
+## 308. Ralliant Corporation (RAL) -- [MODERATE] 2 signals, strength 1.91
+- **Fundamentals**: EPS growth 117.5% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.7pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 117.5% YoY {+1.00} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.7pts (20d) {+0.31}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -52.1% despite 117.5% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 309. Allegion plc (ALLE) -- [MODERATE] 2 signals, strength 1.91
 - **Fundamentals**: Revenue growth 10.3% YoY; Quality checklist passed (D/E 0.96, Current ratio 1.84, ROE 32.7%, Net margin 15.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.5pts (20d)
 - **Score breakdown**: Fundamentals +1.21 = Quality checklist passed (D/E 0.96, Current ratio 1.84, ROE 32.7%, Net margin 15.7%) {+1.00} ;; Revenue growth 10.3% YoY {+0.21} || Technical +0.70 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 314. Hayward Holdings, Inc. (HAYW) -- [MODERATE] 2 signals, strength 1.90
+## 310. Hayward Holdings, Inc. (HAYW) -- [MODERATE] 2 signals, strength 1.90
 - **Fundamentals**: EPS growth 23.7% YoY; Quality checklist passed (D/E 0.60, Current ratio 2.94, Net margin 14.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.6pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = EPS growth 23.7% YoY {+0.79} ;; Quality checklist passed (D/E 0.60, Current ratio 2.94, Net margin 14.3%) {+0.45} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.6pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 315. Ralliant Corporation (RAL) -- [MODERATE] 2 signals, strength 1.90
-- **Fundamentals**: EPS growth 117.5% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.6pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 117.5% YoY {+1.00} || Technical +0.90 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.6pts (20d) {+0.30}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -52.1% despite 117.5% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 316. Cognizant Technology Solutions Corporation (CTSH) -- [MODERATE] 2 signals, strength 1.90
+## 311. Cognizant Technology Solutions Corporation (CTSH) -- [MODERATE] 2 signals, strength 1.90
 - **Fundamentals**: EPS growth 27.3% YoY; Quality checklist passed (D/E 0.04, Current ratio 2.14, ROE 17.4%, Net margin 11.8%)
 - **Technical**: Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +1.55 = Quality checklist passed (D/E 0.04, Current ratio 2.14, ROE 17.4%, Net margin 11.8%) {+1.00} ;; EPS growth 27.3% YoY {+0.55} || Technical +0.36 = Outperforming S&P 500 by 5.4pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 
-## 317. Maplebear Inc. (CART) -- [MODERATE] 2 signals, strength 1.90
+## 312. Maplebear Inc. (CART) -- [MODERATE] 2 signals, strength 1.90
 - **Fundamentals**: Revenue growth 14.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.40, ROE 18.6%, Net margin 11.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.4pts (20d)
 - **Score breakdown**: Fundamentals +1.28 = Quality checklist passed (D/E 0.00, Current ratio 2.40, ROE 18.6%, Net margin 11.7%) {+1.00} ;; Revenue growth 14.2% YoY {+0.28} || Technical +0.62 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.4pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 318. TripAdvisor, Inc. (TRIP) -- [MODERATE] 2 signals, strength 1.90
+## 313. TripAdvisor, Inc. (TRIP) -- [MODERATE] 2 signals, strength 1.90
 - **Fundamentals**: EPS growth 30.6% YoY
 - **Technical**: Outperforming S&P 500 by 13.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 30.6% YoY {+1.00} || Technical +0.90 = Outperforming S&P 500 by 13.5pts (20d) {+0.90}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -21.6% despite 30.6% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 319. UL Solutions Inc. (ULS) -- [MODERATE] 2 signals, strength 1.90
+## 314. UL Solutions Inc. (ULS) -- [MODERATE] 2 signals, strength 1.90
 - **Fundamentals**: EPS growth 50.3% YoY; Quality checklist passed (D/E 0.39, ROE 34.9%, Net margin 16.1%)
 - **Technical**: Outperforming S&P 500 by 6.7pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 50.3% YoY {+1.00} ;; Quality checklist passed (D/E 0.39, ROE 34.9%, Net margin 16.1%) {+0.45} || Technical +0.45 = Outperforming S&P 500 by 6.7pts (20d) {+0.45}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 320. ExxonMobil Holdings Corporation (XOM) -- [MODERATE] 2 signals, strength 1.90
+## 315. ExxonMobil Holdings Corporation (XOM) -- [MODERATE] 2 signals, strength 1.90
 - **Fundamentals**: Revenue growth 19.5% YoY; EPS growth 41.4% YoY; Quality checklist passed (D/E 0.17, ROE 15.6%, Net margin 10.5%)
 - **Technical**: Outperforming S&P 500 by 3.2pts (20d)
 - **Score breakdown**: Fundamentals +1.68 = EPS growth 41.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.17, ROE 15.6%, Net margin 10.5%) {+0.45} ;; Revenue growth 19.5% YoY {+0.23} || Technical +0.21 = Outperforming S&P 500 by 3.2pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 
-## 321. NCR Atleos Corporation (NATL) -- [MODERATE] 2 signals, strength 1.89
+## 316. NCR Atleos Corporation (NATL) -- [MODERATE] 2 signals, strength 1.89
 - **Fundamentals**: EPS growth 87.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 87.5% YoY {+1.00} || Technical +0.89 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.4pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 322. Laureate Education, Inc. (LAUR) -- [MODERATE] 2 signals, strength 1.89
+## 317. Laureate Education, Inc. (LAUR) -- [MODERATE] 2 signals, strength 1.89
 - **Fundamentals**: Revenue growth 20.9% YoY; EPS growth 99.7% YoY; Quality checklist passed (D/E 0.11, ROE 34.2%, Net margin 20.3%)
 - **Technical**: Outperforming S&P 500 by 2.9pts (20d)
 - **Score breakdown**: Fundamentals +1.70 = EPS growth 99.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.11, ROE 34.2%, Net margin 20.3%) {+0.45} ;; Revenue growth 20.9% YoY {+0.25} || Technical +0.19 = Outperforming S&P 500 by 2.9pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 323. Labcorp Holdings Inc. (LH) -- [MODERATE] 2 signals, strength 1.89
+## 318. Labcorp Holdings Inc. (LH) -- [MODERATE] 2 signals, strength 1.89
 - **Fundamentals**: EPS growth 19.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.2pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.66 = EPS growth 19.7% YoY {+0.66} || Technical +1.23 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.2pts (20d) {+0.17}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 324. New York Times Company (The) (NYT) -- [MODERATE] 2 signals, strength 1.89
+## 319. New York Times Company (The) (NYT) -- [MODERATE] 2 signals, strength 1.89
 - **Fundamentals**: Revenue growth 10.8% YoY; EPS growth 21.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.54, ROE 20.1%, Net margin 13.4%)
 - **Technical**: Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.56 = Quality checklist passed (D/E 0.00, Current ratio 1.54, ROE 20.1%, Net margin 13.4%) {+1.00} ;; EPS growth 21.8% YoY {+0.44} ;; Revenue growth 10.8% YoY {+0.13} || Technical +0.32 = Outperforming S&P 500 by 4.9pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 325. Steel Dynamics, Inc. (STLD) -- [MODERATE] 2 signals, strength 1.88
+## 320. Steel Dynamics, Inc. (STLD) -- [MODERATE] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 26.0% YoY; EPS growth 79.8% YoY; Quality checklist passed (D/E 0.47, Current ratio 3.06, ROE 21.0%)
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.79 = EPS growth 79.8% YoY {+1.00} ;; Revenue growth 26.0% YoY {+0.52} ;; Quality checklist passed (D/E 0.47, Current ratio 3.06, ROE 21.0%) {+0.27} || Technical +0.09 = Outperforming S&P 500 by 1.4pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 326. Insight Enterprises, Inc. (NSIT) -- [MODERATE] 2 signals, strength 1.88
+## 321. Insight Enterprises, Inc. (NSIT) -- [MODERATE] 2 signals, strength 1.88
 - **Fundamentals**: EPS growth 39.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 39.0% YoY {+1.00} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.1pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 327. OneSpaWorld Holdings Limited (OSW) -- [MODERATE] 2 signals, strength 1.88
+## 322. OneSpaWorld Holdings Limited (OSW) -- [MODERATE] 2 signals, strength 1.88
 - **Fundamentals**: EPS growth 17.6% YoY; Quality checklist passed (D/E 0.15, Current ratio 1.91, ROE 15.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.10 = Quality checklist passed (D/E 0.15, Current ratio 1.91, ROE 15.0%) {+0.75} ;; EPS growth 17.6% YoY {+0.35} || Technical +0.78 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.5pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 328. Primo Brands Corporation (PRMB) -- [MODERATE] 2 signals, strength 1.88
+## 323. Primo Brands Corporation (PRMB) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 33.0% YoY; EPS growth 194.6% YoY
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 33.0% YoY {+1.00} ;; EPS growth 194.6% YoY {+0.60} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 329. Rocket Companies, Inc. (RKT) -- [MODERATE] 2 signals, strength 1.88
+## 324. Rocket Companies, Inc. (RKT) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 94.0% YoY; EPS growth 393.3% YoY
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 94.0% YoY {+1.00} ;; EPS growth 393.3% YoY {+0.60} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 330. Vertex Pharmaceuticals Incorporated (VRTX) -- [MODERATE] 2 signals, strength 1.88
+## 325. Vertex Pharmaceuticals Incorporated (VRTX) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 10.5% YoY; Quality checklist passed (D/E 0.01, Current ratio 2.90, ROE 20.1%, Net margin 30.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.8pts (20d)
 - **Score breakdown**: Fundamentals +1.21 = Quality checklist passed (D/E 0.01, Current ratio 2.90, ROE 20.1%, Net margin 30.7%) {+1.00} ;; Revenue growth 10.5% YoY {+0.21} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.8pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 331. e.l.f. Beauty, Inc. (ELF) -- [MODERATE] 2 signals, strength 1.88
+## 326. e.l.f. Beauty, Inc. (ELF) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 39.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 39.9% YoY {+1.00} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.0pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 332. Mizuho Financial Group, Inc. Sponosred ADR (Japan) (MFG) -- [MODERATE] 2 signals, strength 1.88
+## 327. Mizuho Financial Group, Inc. Sponosred ADR (Japan) (MFG) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 153.2% YoY; EPS growth 47.8% YoY
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 153.2% YoY {+1.00} ;; EPS growth 47.8% YoY {+0.60} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 333. Roper Technologies, Inc. (ROP) -- [MODERATE] 2 signals, strength 1.88
+## 328. Roper Technologies, Inc. (ROP) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: EPS growth 74.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 74.6% YoY {+1.00} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.9pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 334. Teleflex Incorporated (TFX) -- [WATCH] 2 signals, strength 1.88
+## 329. Teleflex Incorporated (TFX) -- [WATCH] 2 signals, strength 1.88
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.5pts (20d)
 - **Fundamentals**: Quality checklist passed (D/E 0.85, Current ratio 2.54, Net margin 13.5%)
 - **Score breakdown**: Technical +1.13 = Outperforming S&P 500 by 11.5pts (20d) {+0.77} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.75 = Quality checklist passed (D/E 0.85, Current ratio 2.54, Net margin 13.5%) {+0.75}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 335. Dell Technologies Inc. (DELL) -- [WATCH] 2 signals, strength 1.88
+## 330. Dell Technologies Inc. (DELL) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 72.1% YoY; EPS growth 210.3% YoY; Analyst sentiment improving: 27 buy/strongBuy vs. 26 last month
 - **Technical**: Outperforming S&P 500 by 2.5pts (20d)
 - **Score breakdown**: Fundamentals +1.71 = Revenue growth 72.1% YoY {+1.00} ;; EPS growth 210.3% YoY {+0.60} ;; Analyst sentiment improving: 27 buy/strongBuy vs. 26 last month {+0.11} || Technical +0.17 = Outperforming S&P 500 by 2.5pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 336. Garmin Ltd. (GRMN) -- [WATCH] 2 signals, strength 1.88
+## 331. Garmin Ltd. (GRMN) -- [WATCH] 2 signals, strength 1.88
 - **Fundamentals**: Revenue growth 13.6% YoY; EPS growth 28.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.63, ROE 21.9%, Net margin 25.6%)
 - **Technical**: Outperforming S&P 500 by 2.1pts (20d)
 - **Score breakdown**: Fundamentals +1.73 = Quality checklist passed (D/E 0.00, Current ratio 3.63, ROE 21.9%, Net margin 25.6%) {+1.00} ;; EPS growth 28.5% YoY {+0.57} ;; Revenue growth 13.6% YoY {+0.16} || Technical +0.14 = Outperforming S&P 500 by 2.1pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 337. Chatham Lodging Trust (REIT) (CLDT) -- [WATCH] 2 signals, strength 1.87
+## 332. BlackRock, Inc. (BLK) -- [WATCH] 2 signals, strength 1.87
+- **Fundamentals**: Revenue growth 24.7% YoY; Quality checklist passed (D/E 0.23, Current ratio 2.13, Net margin 24.2%)
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.27 = Revenue growth 24.7% YoY {+0.82} ;; Quality checklist passed (D/E 0.23, Current ratio 2.13, Net margin 24.2%) {+0.45} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 333. Chatham Lodging Trust (REIT) (CLDT) -- [WATCH] 2 signals, strength 1.87
 - **Fundamentals**: EPS growth 83.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 83.8% YoY {+1.00} || Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.8pts (20d) {+0.27}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 338. British American Tobacco  Industries, p.l.c. (BTI) -- [WATCH] 2 signals, strength 1.87
+## 334. British American Tobacco  Industries, p.l.c. (BTI) -- [WATCH] 2 signals, strength 1.87
 - **Fundamentals**: EPS growth 110.6% YoY; Analyst sentiment improving: 18 buy/strongBuy vs. 16 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = EPS growth 110.6% YoY {+1.00} ;; Analyst sentiment improving: 18 buy/strongBuy vs. 16 last month {+0.12} || Technical +0.75 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.8pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 339. Arqit Quantum Inc. (ARQQ) -- [WATCH] 2 signals, strength 1.87
+## 335. Arqit Quantum Inc. (ARQQ) -- [WATCH] 2 signals, strength 1.87
 - **Fundamentals**: Revenue growth 350.6% YoY
 - **Technical**: Outperforming S&P 500 by 13.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 350.6% YoY {+1.00} || Technical +0.87 = Outperforming S&P 500 by 13.0pts (20d) {+0.87}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -4715.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 340. WEX Inc. (WEX) -- [WATCH] 2 signals, strength 1.87
-- **Fundamentals**: EPS growth 50.9% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.7pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 50.9% YoY {+1.00} || Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.7pts (20d) {+0.27}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 341. GoDaddy Inc. (GDDY) -- [WATCH] 2 signals, strength 1.87
+## 336. GoDaddy Inc. (GDDY) -- [WATCH] 2 signals, strength 1.87
 - **Fundamentals**: EPS growth 26.0% YoY
 - **Technical**: Volume spike (12.7x average)
 - **Score breakdown**: Fundamentals +0.87 = EPS growth 26.0% YoY {+0.87} || Technical +1.00 = Volume spike (12.7x average) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 342. Plains GP Holdings, L.P. - Class A Shares representing limited partner interests (PAGP) -- [WATCH] 2 signals, strength 1.86
+## 337. Plains GP Holdings, L.P. - Class A Shares representing limited partner interests (PAGP) -- [WATCH] 2 signals, strength 1.86
 - **Fundamentals**: Revenue growth 19.9% YoY; EPS growth 210.7% YoY
 - **Technical**: Outperforming S&P 500 by 7.0pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = EPS growth 210.7% YoY {+1.00} ;; Revenue growth 19.9% YoY {+0.40} || Technical +0.47 = Outperforming S&P 500 by 7.0pts (20d) {+0.47}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 343. Entravision Communications Corporation (EVC) -- [WATCH] 2 signals, strength 1.86
+## 338. Entravision Communications Corporation (EVC) -- [WATCH] 2 signals, strength 1.86
 - **Fundamentals**: Revenue growth 87.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 87.0% YoY {+1.00} || Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.6pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 344. PVH Corp. (PVH) -- [WATCH] 2 signals, strength 1.86
+## 339. PVH Corp. (PVH) -- [WATCH] 2 signals, strength 1.86
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.5pts (20d)
 - **Fundamentals**: EPS growth 1422.0% YoY
 - **Score breakdown**: Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.5pts (20d) {+0.26} || Fundamentals +1.00 = EPS growth 1422.0% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 345. KE Holdings Inc American Depositary Shares (each representing three Class A (BEKE) -- [WATCH] 2 signals, strength 1.86
+## 340. KE Holdings Inc American Depositary Shares (each representing three Class A (BEKE) -- [WATCH] 2 signals, strength 1.86
 - **Fundamentals**: EPS growth 85.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 85.4% YoY {+1.00} || Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.5pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 346. Geo Group Inc (The) REIT (GEO) -- [WATCH] 2 signals, strength 1.85
+## 341. Geo Group Inc (The) REIT (GEO) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: Revenue growth 14.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.8pts (20d)
 - **Score breakdown**: Fundamentals +0.49 = Revenue growth 14.8% YoY {+0.49} || Technical +1.36 = Outperforming S&P 500 by 16.8pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 347. Select Water Solutions, Inc. (WTTR) -- [WATCH] 2 signals, strength 1.85
+## 342. Select Water Solutions, Inc. (WTTR) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: EPS growth 106.7% YoY
 - **Technical**: Outperforming S&P 500 by 12.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 106.7% YoY {+1.00} || Technical +0.85 = Outperforming S&P 500 by 12.8pts (20d) {+0.85}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 348. Medtronic plc. (MDT) -- [WATCH] 2 signals, strength 1.85
-- **Fundamentals**: EPS growth 40.5% YoY; Quality checklist passed (D/E 0.57, Current ratio 2.13, Net margin 17.6%)
-- **Technical**: RSI oversold (22.0)
-- **Score breakdown**: Fundamentals +1.45 = EPS growth 40.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.57, Current ratio 2.13, Net margin 17.6%) {+0.45} || Technical +0.40 = RSI oversold (22.0) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 349. F&G Annuities & Life, Inc. (FG) -- [WATCH] 2 signals, strength 1.85
+## 343. F&G Annuities & Life, Inc. (FG) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: EPS growth 120.0% YoY; Quality checklist passed (D/E 0.47, ROE 22.6%, Net margin 18.9%)
 - **Technical**: RSI oversold (28.4)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 120.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.47, ROE 22.6%, Net margin 18.9%) {+0.45} || Technical +0.40 = RSI oversold (28.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 350. TOYO Co., Ltd (TOYO) -- [WATCH] 2 signals, strength 1.85
+## 344. TOYO Co., Ltd (TOYO) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: EPS growth 343.8% YoY; Quality checklist passed (D/E 0.32, ROE 55.6%, Net margin 12.4%)
 - **Technical**: RSI oversold (25.2)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 343.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.32, ROE 55.6%, Net margin 12.4%) {+0.45} || Technical +0.40 = RSI oversold (25.2) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 351. DT Midstream, Inc. (DTM) -- [WATCH] 2 signals, strength 1.85
+## 345. Medtronic plc. (MDT) -- [WATCH] 2 signals, strength 1.85
+- **Fundamentals**: EPS growth 40.5% YoY; Quality checklist passed (D/E 0.57, Current ratio 2.13, Net margin 17.6%)
+- **Technical**: RSI oversold (22.0)
+- **Score breakdown**: Fundamentals +1.45 = EPS growth 40.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.57, Current ratio 2.13, Net margin 17.6%) {+0.45} || Technical +0.40 = RSI oversold (22.0) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 346. DT Midstream, Inc. (DTM) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: Revenue growth 13.4% YoY; EPS growth 49.8% YoY
 - **Technical**: Outperforming S&P 500 by 8.7pts (20d)
 - **Score breakdown**: Fundamentals +1.27 = EPS growth 49.8% YoY {+1.00} ;; Revenue growth 13.4% YoY {+0.27} || Technical +0.58 = Outperforming S&P 500 by 8.7pts (20d) {+0.58}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 352. Urban Outfitters, Inc. (URBN) -- [WATCH] 2 signals, strength 1.85
+## 347. Urban Outfitters, Inc. (URBN) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: Revenue growth 10.2% YoY; EPS growth 26.3% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.51, ROE 20.8%)
 - **Technical**: RSI oversold (29.3)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 26.3% YoY {+0.88} ;; Quality checklist passed (D/E 0.00, Current ratio 1.51, ROE 20.8%) {+0.45} ;; Revenue growth 10.2% YoY {+0.12} || Technical +0.40 = RSI oversold (29.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 353. Harmony Biosciences Holdings, Inc. (HRMY) -- [WATCH] 2 signals, strength 1.85
+## 348. Harmony Biosciences Holdings, Inc. (HRMY) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: Revenue growth 19.8% YoY; Quality checklist passed (D/E 0.19, Current ratio 3.60, ROE 18.6%, Net margin 18.1%)
 - **Technical**: Outperforming S&P 500 by 6.8pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = Quality checklist passed (D/E 0.19, Current ratio 3.60, ROE 18.6%, Net margin 18.1%) {+1.00} ;; Revenue growth 19.8% YoY {+0.40} || Technical +0.45 = Outperforming S&P 500 by 6.8pts (20d) {+0.45}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 354. Restaurant Brands International Inc. (QSR) -- [WATCH] 2 signals, strength 1.85
+## 349. Restaurant Brands International Inc. (QSR) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: EPS growth 62.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 62.0% YoY {+1.00} || Technical +0.85 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.2pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 355. Iridium Communications Inc (IRDM) -- [WATCH] 2 signals, strength 1.85
+## 350. Iridium Communications Inc (IRDM) -- [WATCH] 2 signals, strength 1.85
 - **Fundamentals**: EPS growth 32.5% YoY; Quality checklist passed (Current ratio 2.48, ROE 32.9%, Net margin 18.1%)
 - **Technical**: Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 32.5% YoY {+1.00} ;; Quality checklist passed (Current ratio 2.48, ROE 32.9%, Net margin 18.1%) {+0.45} || Technical +0.40 = Outperforming S&P 500 by 5.9pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 3 sell/strongSell vs. 0 last month
 
-## 356. BWX Technologies, Inc. (BWXT) -- [WATCH] 2 signals, strength 1.84
+## 351. BWX Technologies, Inc. (BWXT) -- [WATCH] 2 signals, strength 1.84
 - **Fundamentals**: Revenue growth 17.7% YoY; EPS growth 21.9% YoY; Quality checklist passed (Current ratio 2.32, ROE 28.5%, Net margin 10.4%)
 - **Technical**: Outperforming S&P 500 by 6.6pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = Quality checklist passed (Current ratio 2.32, ROE 28.5%, Net margin 10.4%) {+0.75} ;; EPS growth 21.9% YoY {+0.44} ;; Revenue growth 17.7% YoY {+0.21} || Technical +0.44 = Outperforming S&P 500 by 6.6pts (20d) {+0.44}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 357. UroGen Pharma Ltd. (URGN) -- [WATCH] 2 signals, strength 1.84
+## 352. UroGen Pharma Ltd. (URGN) -- [WATCH] 2 signals, strength 1.84
 - **Fundamentals**: Revenue growth 159.3% YoY
 - **Technical**: Outperforming S&P 500 by 12.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 159.3% YoY {+1.00} || Technical +0.84 = Outperforming S&P 500 by 12.6pts (20d) {+0.84}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -26.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 358. Valero Energy Corporation (VLO) -- [WATCH] 2 signals, strength 1.84
+## 353. Valero Energy Corporation (VLO) -- [WATCH] 2 signals, strength 1.84
 - **Fundamentals**: Revenue growth 24.6% YoY; EPS growth 823.9% YoY; Quality checklist passed (D/E 0.45, Current ratio 1.65, ROE 51.5%)
 - **Technical**: Outperforming S&P 500 by 1.2pts (20d)
 - **Score breakdown**: Fundamentals +1.76 = EPS growth 823.9% YoY {+1.00} ;; Revenue growth 24.6% YoY {+0.49} ;; Quality checklist passed (D/E 0.45, Current ratio 1.65, ROE 51.5%) {+0.27} || Technical +0.08 = Outperforming S&P 500 by 1.2pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 359. Oceaneering International, Inc. (OII) -- [WATCH] 2 signals, strength 1.84
+## 354. Oceaneering International, Inc. (OII) -- [WATCH] 2 signals, strength 1.84
 - **Fundamentals**: EPS growth 43.9% YoY; Quality checklist passed (D/E 0.46, Current ratio 1.99, ROE 29.0%, Net margin 11.4%)
 - **Technical**: Outperforming S&P 500 by 3.6pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 43.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.46, Current ratio 1.99, ROE 29.0%, Net margin 11.4%) {+0.60} || Technical +0.24 = Outperforming S&P 500 by 3.6pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 360. iPath Series B S&P 500 VIX Short-Term Futures ETN (VXX) -- [WATCH] 2 signals, strength 1.84
+## 355. iPath Series B S&P 500 VIX Short-Term Futures ETN (VXX) -- [WATCH] 2 signals, strength 1.84
 - **Fundamentals**: EPS growth 51.0% YoY
 - **Technical**: Outperforming S&P 500 by 12.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 51.0% YoY {+1.00} || Technical +0.84 = Outperforming S&P 500 by 12.5pts (20d) {+0.84}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 361. Estee Lauder Companies, Inc. (The) (EL) -- [WATCH] 2 signals, strength 1.83
+## 356. Estee Lauder Companies, Inc. (The) (EL) -- [WATCH] 2 signals, strength 1.83
 - **Fundamentals**: EPS growth 391.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 391.8% YoY {+1.00} || Technical +0.83 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.9pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 362. CDW Corporation (CDW) -- [WATCH] 2 signals, strength 1.83
+## 357. CDW Corporation (CDW) -- [WATCH] 2 signals, strength 1.83
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.1pts (20d); 52-week high, but still 25.4% below all-time high ($246.86) -- possible overhead resistance
 - **Fundamentals**: Revenue growth 10.9% YoY
 - **Score breakdown**: Technical +1.47 = Outperforming S&P 500 by 16.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} ;; 52-week high, but still 25.4% below all-time high ($246.86) -- possible overhead resistance {+0.11} || Fundamentals +0.36 = Revenue growth 10.9% YoY {+0.36}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 363. Masco Corporation (MAS) -- [WATCH] 2 signals, strength 1.83
+## 358. Masco Corporation (MAS) -- [WATCH] 2 signals, strength 1.83
 - **Fundamentals**: EPS growth 18.2% YoY; Quality checklist passed (Current ratio 1.81, ROE 279.8%, Net margin 12.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.0pts (20d)
 - **Score breakdown**: Fundamentals +1.11 = Quality checklist passed (Current ratio 1.81, ROE 279.8%, Net margin 12.1%) {+0.75} ;; EPS growth 18.2% YoY {+0.36} || Technical +0.72 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.0pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 364. First Commonwealth Financial Corporation (FCF) -- [WATCH] 2 signals, strength 1.83
+## 359. First Commonwealth Financial Corporation (FCF) -- [WATCH] 2 signals, strength 1.83
 - **Fundamentals**: Revenue growth 56.9% YoY; EPS growth 21.6% YoY
 - **Technical**: RSI oversold (15.4)
 - **Score breakdown**: Fundamentals +1.43 = Revenue growth 56.9% YoY {+1.00} ;; EPS growth 21.6% YoY {+0.43} || Technical +0.40 = RSI oversold (15.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 365. Glacier Bancorp, Inc. (GBCI) -- [WATCH] 2 signals, strength 1.83
+## 360. Glacier Bancorp, Inc. (GBCI) -- [WATCH] 2 signals, strength 1.83
 - **Fundamentals**: Revenue growth 21.6% YoY; EPS growth 30.4% YoY
-- **Technical**: RSI oversold (18.4)
-- **Score breakdown**: Fundamentals +1.43 = EPS growth 30.4% YoY {+1.00} ;; Revenue growth 21.6% YoY {+0.43} || Technical +0.40 = RSI oversold (18.4) {+0.40}
+- **Technical**: RSI oversold (19.3)
+- **Score breakdown**: Fundamentals +1.43 = EPS growth 30.4% YoY {+1.00} ;; Revenue growth 21.6% YoY {+0.43} || Technical +0.40 = RSI oversold (19.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 366. Syntec Optics Holdings, Inc. (OPTX) -- [WATCH] 2 signals, strength 1.83
+## 361. Syntec Optics Holdings, Inc. (OPTX) -- [WATCH] 2 signals, strength 1.83
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 52.1pts (20d)
 - **Fundamentals**: Revenue growth 10.5% YoY
 - **Score breakdown**: Technical +1.48 = Outperforming S&P 500 by 52.1pts (20d) {+1.00} ;; 20/50-day MA bullish crossover {+0.48} || Fundamentals +0.35 = Revenue growth 10.5% YoY {+0.35}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 367. Allison Transmission Holdings, Inc. (ALSN) -- [WATCH] 2 signals, strength 1.83 · ↩ Back (was Day 3)
+## 362. Allison Transmission Holdings, Inc. (ALSN) -- [WATCH] 2 signals, strength 1.83 · ↩ Back (was Day 3)
 - **Fundamentals**: Revenue growth 70.8% YoY; Quality checklist passed (Current ratio 4.85, ROE 29.8%, Net margin 11.1%)
 - **Technical**: Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 70.8% YoY {+1.00} ;; Quality checklist passed (Current ratio 4.85, ROE 29.8%, Net margin 11.1%) {+0.45} || Technical +0.38 = Outperforming S&P 500 by 5.7pts (20d) {+0.38}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 368. RLI Corp. (RLI) -- [WATCH] 2 signals, strength 1.82
+## 363. RLI Corp. (RLI) -- [WATCH] 2 signals, strength 1.82
 - **Fundamentals**: EPS growth 12.3% YoY; Quality checklist passed (D/E 0.06, ROE 22.5%, Net margin 20.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.06, ROE 22.5%, Net margin 20.3%) {+0.75} ;; EPS growth 12.3% YoY {+0.25} || Technical +0.83 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.7pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 369. Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp American Depositary Shares (Each repstg 250 (SBS) -- [WATCH] 2 signals, strength 1.82
+## 364. Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp American Depositary Shares (Each repstg 250 (SBS) -- [WATCH] 2 signals, strength 1.82
 - **Fundamentals**: Revenue growth 44.1% YoY; Quality checklist passed (D/E 0.95, ROE 18.5%, Net margin 21.9%)
 - **Technical**: Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 44.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.95, ROE 18.5%, Net margin 21.9%) {+0.45} || Technical +0.37 = Outperforming S&P 500 by 5.6pts (20d) {+0.37}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 370. Braze, Inc. (BRZE) -- [WATCH] 2 signals, strength 1.82
-- **Fundamentals**: Revenue growth 27.4% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.0pts (20d); 52-week high, but still 50.5% below all-time high ($94.16) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +0.91 = Revenue growth 27.4% YoY {+0.91} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.0pts (20d) {+0.20} ;; 52-week high, but still 50.5% below all-time high ($94.16) -- possible overhead resistance {+0.11}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.5x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -13.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Earnings scheduled today (2026-12-08) -- gap risk on a swing hold
-
-## 371. F.N.B. Corporation (FNB) -- [WATCH] 2 signals, strength 1.82
+## 365. F.N.B. Corporation (FNB) -- [WATCH] 2 signals, strength 1.82
 - **Fundamentals**: Revenue growth 64.8% YoY; EPS growth 21.1% YoY
 - **Technical**: RSI oversold (23.7)
 - **Score breakdown**: Fundamentals +1.42 = Revenue growth 64.8% YoY {+1.00} ;; EPS growth 21.1% YoY {+0.42} || Technical +0.40 = RSI oversold (23.7) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 372. Provident Financial Services, Inc (PFS) -- [WATCH] 2 signals, strength 1.82
+## 366. Provident Financial Services, Inc (PFS) -- [WATCH] 2 signals, strength 1.82
 - **Fundamentals**: Revenue growth 36.7% YoY; EPS growth 21.0% YoY
 - **Technical**: RSI oversold (24.6)
 - **Score breakdown**: Fundamentals +1.42 = Revenue growth 36.7% YoY {+1.00} ;; EPS growth 21.0% YoY {+0.42} || Technical +0.40 = RSI oversold (24.6) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 373. TE Connectivity plc (TEL) -- [WATCH] 2 signals, strength 1.82
+## 367. TE Connectivity plc (TEL) -- [WATCH] 2 signals, strength 1.82
 - **Fundamentals**: Revenue growth 15.2% YoY; EPS growth 79.2% YoY; Quality checklist passed (D/E 0.42, Current ratio 1.73, ROE 24.5%, Net margin 16.4%)
 - **Technical**: Outperforming S&P 500 by 0.5pts (20d)
 - **Score breakdown**: Fundamentals +1.78 = EPS growth 79.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.42, Current ratio 1.73, ROE 24.5%, Net margin 16.4%) {+0.60} ;; Revenue growth 15.2% YoY {+0.18} || Technical +0.03 = Outperforming S&P 500 by 0.5pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 374. United Bankshares, Inc. (UBSI) -- [WATCH] 2 signals, strength 1.82
+## 368. United Bankshares, Inc. (UBSI) -- [WATCH] 2 signals, strength 1.82
 - **Fundamentals**: Revenue growth 50.6% YoY; EPS growth 20.8% YoY
 - **Technical**: RSI oversold (18.7)
 - **Score breakdown**: Fundamentals +1.42 = Revenue growth 50.6% YoY {+1.00} ;; EPS growth 20.8% YoY {+0.42} || Technical +0.40 = RSI oversold (18.7) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 375. ONEOK, Inc. (OKE) -- [WATCH] 2 signals, strength 1.81
+## 369. ONEOK, Inc. (OKE) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: EPS growth 18.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.6pts (20d)
 - **Score breakdown**: Fundamentals +0.61 = EPS growth 18.4% YoY {+0.61} || Technical +1.20 = Outperforming S&P 500 by 12.6pts (20d) {+0.84} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 376. SM Energy Company (SM) -- [WATCH] 2 signals, strength 1.81
+## 370. SM Energy Company (SM) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 99.7% YoY
 - **Technical**: Outperforming S&P 500 by 12.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 99.7% YoY {+1.00} || Technical +0.81 = Outperforming S&P 500 by 12.2pts (20d) {+0.81}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 377. Acadia Realty Trust (AKR) -- [WATCH] 2 signals, strength 1.81
+## 371. Acadia Realty Trust (AKR) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: EPS growth 143.0% YoY; Quality checklist passed (D/E 0.85, Current ratio 1.70, Net margin 11.5%)
 - **Technical**: Outperforming S&P 500 by 5.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 143.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.85, Current ratio 1.70, Net margin 11.5%) {+0.45} || Technical +0.36 = Outperforming S&P 500 by 5.5pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 378. Globus Medical, Inc. (GMED) -- [WATCH] 2 signals, strength 1.81
+## 372. Globus Medical, Inc. (GMED) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 13.3% YoY; EPS growth 31.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.26, Net margin 17.8%); Analyst sentiment improving: 16 buy/strongBuy vs. 15 last month
 - **Technical**: Outperforming S&P 500 by 2.4pts (20d)
 - **Score breakdown**: Fundamentals +1.65 = EPS growth 31.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 4.26, Net margin 17.8%) {+0.45} ;; Revenue growth 13.3% YoY {+0.16} ;; Analyst sentiment improving: 16 buy/strongBuy vs. 15 last month {+0.04} || Technical +0.16 = Outperforming S&P 500 by 2.4pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 379. WaFd, Inc. (WAFD) -- [WATCH] 2 signals, strength 1.81
+## 373. WaFd, Inc. (WAFD) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 56.5% YoY; EPS growth 20.6% YoY
 - **Technical**: RSI oversold (13.4)
 - **Score breakdown**: Fundamentals +1.41 = Revenue growth 56.5% YoY {+1.00} ;; EPS growth 20.6% YoY {+0.41} || Technical +0.40 = RSI oversold (13.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 380. StoneX Group Inc. (SNEX) -- [WATCH] 2 signals, strength 1.81
+## 374. StoneX Group Inc. (SNEX) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 20.6% YoY; EPS growth 96.8% YoY
 - **Technical**: RSI oversold (20.4)
 - **Score breakdown**: Fundamentals +1.41 = EPS growth 96.8% YoY {+1.00} ;; Revenue growth 20.6% YoY {+0.41} || Technical +0.40 = RSI oversold (20.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 381. New Oriental Education & Technology Group, Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands) (EDU) -- [WATCH] 2 signals, strength 1.81
+## 375. New Oriental Education & Technology Group, Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands) (EDU) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 20.6% YoY; EPS growth 41.8% YoY
 - **Technical**: RSI oversold (27.5)
 - **Score breakdown**: Fundamentals +1.41 = EPS growth 41.8% YoY {+1.00} ;; Revenue growth 20.6% YoY {+0.41} || Technical +0.40 = RSI oversold (27.5) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 382. Novartis AG (NVS) -- [WATCH] 2 signals, strength 1.81
-- **Fundamentals**: Quality checklist passed (D/E 0.77, ROE 24.6%, Net margin 17.5%)
-- **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.77, ROE 24.6%, Net margin 17.5%) {+0.75} || Technical +1.06 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 383. CrowdStrike Holdings, Inc. (CRWD) -- [WATCH] 2 signals, strength 1.81
+## 376. CrowdStrike Holdings, Inc. (CRWD) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 24.3% YoY
 - **Technical**: Outperforming S&P 500 by 16.3pts (20d)
 - **Score breakdown**: Fundamentals +0.81 = Revenue growth 24.3% YoY {+0.81} || Technical +1.00 = Outperforming S&P 500 by 16.3pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 384. Texas Pacific Land Corporation (TPL) -- [WATCH] 2 signals, strength 1.81
+## 377. Novartis AG (NVS) -- [WATCH] 2 signals, strength 1.81
+- **Fundamentals**: Quality checklist passed (D/E 0.77, ROE 24.6%, Net margin 17.5%)
+- **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.77, ROE 24.6%, Net margin 17.5%) {+0.75} || Technical +1.06 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 378. Texas Pacific Land Corporation (TPL) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 25.3% YoY; EPS growth 23.4% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.40, ROE 36.2%, Net margin 60.7%)
 - **Technical**: Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +1.79 = Quality checklist passed (D/E 0.00, Current ratio 4.40, ROE 36.2%, Net margin 60.7%) {+1.00} ;; Revenue growth 25.3% YoY {+0.51} ;; EPS growth 23.4% YoY {+0.28} || Technical +0.02 = Outperforming S&P 500 by 0.3pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 385. Lockheed Martin Corporation (LMT) -- [WATCH] 2 signals, strength 1.81
+## 379. Lockheed Martin Corporation (LMT) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: EPS growth 57.2% YoY; Analyst sentiment improving: 19 buy/strongBuy vs. 17 last month
 - **Technical**: Outperforming S&P 500 by 10.3pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = EPS growth 57.2% YoY {+1.00} ;; Analyst sentiment improving: 19 buy/strongBuy vs. 17 last month {+0.12} || Technical +0.69 = Outperforming S&P 500 by 10.3pts (20d) {+0.69}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 386. PNC Financial Services Group, Inc. (The) (PNC) -- [WATCH] 2 signals, strength 1.81
+## 380. PNC Financial Services Group, Inc. (The) (PNC) -- [WATCH] 2 signals, strength 1.81
 - **Fundamentals**: Revenue growth 72.3% YoY; EPS growth 20.3% YoY
 - **Technical**: RSI oversold (29.9)
 - **Score breakdown**: Fundamentals +1.41 = Revenue growth 72.3% YoY {+1.00} ;; EPS growth 20.3% YoY {+0.41} || Technical +0.40 = RSI oversold (29.9) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 387. Host Hotels & Resorts, Inc. (HST) -- [WATCH] 2 signals, strength 1.80
+## 381. Host Hotels & Resorts, Inc. (HST) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: EPS growth 28.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.8pts (20d)
 - **Score breakdown**: Fundamentals +0.93 = EPS growth 28.0% YoY {+0.93} || Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.8pts (20d) {+0.27}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 388. Hewlett Packard Enterprise Company (HPE) -- [WATCH] 2 signals, strength 1.80
+## 382. Hewlett Packard Enterprise Company (HPE) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: Revenue growth 36.3% YoY; EPS growth 857.6% YoY
 - **Technical**: Outperforming S&P 500 by 3.0pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 36.3% YoY {+1.00} ;; EPS growth 857.6% YoY {+0.60} || Technical +0.20 = Outperforming S&P 500 by 3.0pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 389. W.R. Berkley Corporation (WRB) -- [WATCH] 2 signals, strength 1.80
+## 383. W.R. Berkley Corporation (WRB) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: Quality checklist passed (D/E 0.29, Current ratio 16.71, ROE 19.2%, Net margin 12.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.29, Current ratio 16.71, ROE 19.2%, Net margin 12.4%) {+1.00} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.0pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 390. Knowles Corporation (KN) -- [WATCH] 2 signals, strength 1.80
+## 384. Knowles Corporation (KN) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: Revenue growth 16.1% YoY; EPS growth 71.8% YoY; Quality checklist passed (D/E 0.15, Current ratio 2.75, Net margin 10.8%)
 - **Technical**: Outperforming S&P 500 by 2.3pts (20d)
 - **Score breakdown**: Fundamentals +1.64 = EPS growth 71.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.15, Current ratio 2.75, Net margin 10.8%) {+0.45} ;; Revenue growth 16.1% YoY {+0.19} || Technical +0.15 = Outperforming S&P 500 by 2.3pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 391. Lantheus Holdings, Inc. (LNTH) -- [WATCH] 2 signals, strength 1.80
+## 385. Lantheus Holdings, Inc. (LNTH) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: Quality checklist passed (D/E 0.52, Current ratio 2.70, ROE 23.3%, Net margin 17.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.52, Current ratio 2.70, ROE 23.3%, Net margin 17.7%) {+1.00} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.9pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 392. Permian Resources Corporation (PR) -- [WATCH] 2 signals, strength 1.80
+## 386. Permian Resources Corporation (PR) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: Revenue growth 22.8% YoY; EPS growth 75.8% YoY
 - **Technical**: Outperforming S&P 500 by 5.1pts (20d)
 - **Score breakdown**: Fundamentals +1.46 = EPS growth 75.8% YoY {+1.00} ;; Revenue growth 22.8% YoY {+0.45} || Technical +0.34 = Outperforming S&P 500 by 5.1pts (20d) {+0.34}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 393. Smith & Nephew SNATS, Inc. (SNN) -- [WATCH] 2 signals, strength 1.80
+## 387. Smith & Nephew SNATS, Inc. (SNN) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: EPS growth 31.7% YoY; Quality checklist passed (D/E 0.63, Current ratio 2.57, Net margin 10.1%)
 - **Technical**: Outperforming S&P 500 by 5.2pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 31.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.63, Current ratio 2.57, Net margin 10.1%) {+0.45} || Technical +0.35 = Outperforming S&P 500 by 5.2pts (20d) {+0.35}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 394. Donaldson Company, Inc. (DCI) -- [WATCH] 2 signals, strength 1.80
+## 388. Donaldson Company, Inc. (DCI) -- [WATCH] 2 signals, strength 1.80
 - **Fundamentals**: EPS growth 23.3% YoY; Quality checklist passed (D/E 0.75, Current ratio 2.08, ROE 27.1%, Net margin 11.7%)
 - **Technical**: Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.47 = Quality checklist passed (D/E 0.75, Current ratio 2.08, ROE 27.1%, Net margin 11.7%) {+1.00} ;; EPS growth 23.3% YoY {+0.47} || Technical +0.33 = Outperforming S&P 500 by 4.9pts (20d) {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 395. Tenaris S.A. American Depositary Shares (TS) -- [WATCH] 2 signals, strength 1.79
+## 389. Tenaris S.A. American Depositary Shares (TS) -- [WATCH] 2 signals, strength 1.79
 - **Fundamentals**: Quality checklist passed (D/E 0.03, Current ratio 3.87, Net margin 16.2%); Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.1pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = Quality checklist passed (D/E 0.03, Current ratio 3.87, Net margin 16.2%) {+0.75} ;; Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month {+0.24} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.1pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 396. TD SYNNEX Corporation (SNX) -- [WATCH] 2 signals, strength 1.79
+## 390. TD SYNNEX Corporation (SNX) -- [WATCH] 2 signals, strength 1.79
 - **Fundamentals**: Revenue growth 24.1% YoY; EPS growth 78.3% YoY
 - **Technical**: Outperforming S&P 500 by 4.6pts (20d)
 - **Score breakdown**: Fundamentals +1.48 = EPS growth 78.3% YoY {+1.00} ;; Revenue growth 24.1% YoY {+0.48} || Technical +0.31 = Outperforming S&P 500 by 4.6pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 397. Viavi Solutions Inc. (VIAV) -- [WATCH] 2 signals, strength 1.79
+## 391. Viavi Solutions Inc. (VIAV) -- [WATCH] 2 signals, strength 1.79
 - **Fundamentals**: Revenue growth 47.4% YoY; EPS growth 255.2% YoY
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 47.4% YoY {+1.00} ;; EPS growth 255.2% YoY {+0.60} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 398. Golar LNG Limited (GLNG) -- [WATCH] 2 signals, strength 1.79
+## 392. Golar LNG Limited (GLNG) -- [WATCH] 2 signals, strength 1.79
 - **Fundamentals**: Revenue growth 48.4% YoY; EPS growth 155.9% YoY
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 48.4% YoY {+1.00} ;; EPS growth 155.9% YoY {+0.60} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 399. MSCI Inc. (MSCI) -- [WATCH] 2 signals, strength 1.78
+## 393. MSCI Inc. (MSCI) -- [WATCH] 2 signals, strength 1.78
 - **Fundamentals**: Revenue growth 12.3% YoY; EPS growth 19.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.0pts (20d)
 - **Score breakdown**: Fundamentals +0.90 = EPS growth 19.7% YoY {+0.66} ;; Revenue growth 12.3% YoY {+0.25} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.0pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 400. Clear Secure, Inc. (YOU) -- [WATCH] 2 signals, strength 1.78
+## 394. Clear Secure, Inc. (YOU) -- [WATCH] 2 signals, strength 1.78
 - **Fundamentals**: Revenue growth 22.9% YoY; EPS growth 46.3% YoY; Quality checklist passed (D/E 0.00, ROE 100.2%, Net margin 16.2%)
 - **Technical**: Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +1.73 = EPS growth 46.3% YoY {+1.00} ;; Revenue growth 22.9% YoY {+0.46} ;; Quality checklist passed (D/E 0.00, ROE 100.2%, Net margin 16.2%) {+0.27} || Technical +0.06 = Outperforming S&P 500 by 0.8pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 401. Cognex Corporation (CGNX) -- [WATCH] 2 signals, strength 1.78
+## 395. Cognex Corporation (CGNX) -- [WATCH] 2 signals, strength 1.78
 - **Fundamentals**: Revenue growth 15.8% YoY; EPS growth 119.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.80, Net margin 21.5%); Analyst sentiment improving: 21 buy/strongBuy vs. 20 last month
 - **Technical**: Outperforming S&P 500 by 1.5pts (20d)
 - **Score breakdown**: Fundamentals +1.68 = EPS growth 119.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 3.80, Net margin 21.5%) {+0.45} ;; Revenue growth 15.8% YoY {+0.19} ;; Analyst sentiment improving: 21 buy/strongBuy vs. 20 last month {+0.04} || Technical +0.10 = Outperforming S&P 500 by 1.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 402. Waters Corporation (WAT) -- [WATCH] 2 signals, strength 1.78
+## 396. Waters Corporation (WAT) -- [WATCH] 2 signals, strength 1.78
 - **Fundamentals**: Revenue growth 80.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 80.7% YoY {+1.00} || Technical +0.78 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.5pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 403. Talen Energy Corporation (TLN) -- [WATCH] 2 signals, strength 1.78
+## 397. Talen Energy Corporation (TLN) -- [WATCH] 2 signals, strength 1.78
 - **Fundamentals**: Revenue growth 71.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 71.9% YoY {+1.00} || Technical +0.78 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.4pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -6.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 404. Chevron Corporation (CVX) -- [WATCH] 2 signals, strength 1.77
+## 398. Chevron Corporation (CVX) -- [WATCH] 2 signals, strength 1.77
 - **Fundamentals**: Revenue growth 20.8% YoY; EPS growth 93.0% YoY
 - **Technical**: Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +1.42 = EPS growth 93.0% YoY {+1.00} ;; Revenue growth 20.8% YoY {+0.42} || Technical +0.36 = Outperforming S&P 500 by 5.4pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 405. CorMedix Inc. (CRMD) -- [WATCH] 2 signals, strength 1.77
+## 399. CorMedix Inc. (CRMD) -- [WATCH] 2 signals, strength 1.77
 - **Fundamentals**: Revenue growth 92.5% YoY; Quality checklist passed (D/E 0.36, Current ratio 2.11, Net margin 15.5%)
 - **Technical**: Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 92.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.36, Current ratio 2.11, Net margin 15.5%) {+0.45} || Technical +0.32 = Outperforming S&P 500 by 4.9pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 406. Amcor plc (AMCR) -- [WATCH] 2 signals, strength 1.77
+## 400. Amcor plc (AMCR) -- [WATCH] 2 signals, strength 1.77
 - **Fundamentals**: Revenue growth 37.3% YoY; EPS growth 85.5% YoY
 - **Technical**: Outperforming S&P 500 by 2.6pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.3% YoY {+1.00} ;; EPS growth 85.5% YoY {+0.60} || Technical +0.17 = Outperforming S&P 500 by 2.6pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 407. Klarna Group plc (KLAR) -- [WATCH] 2 signals, strength 1.77
+## 401. Klarna Group plc (KLAR) -- [WATCH] 2 signals, strength 1.77
 - **Fundamentals**: Revenue growth 70.8% YoY
 - **Technical**: Outperforming S&P 500 by 11.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 70.8% YoY {+1.00} || Technical +0.77 = Outperforming S&P 500 by 11.5pts (20d) {+0.77}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 408. Enbridge Inc (ENB) -- [WATCH] 2 signals, strength 1.76
+## 402. Enbridge Inc (ENB) -- [WATCH] 2 signals, strength 1.76
 - **Fundamentals**: Revenue growth 40.0% YoY; EPS growth 11.5% YoY
 - **Technical**: Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.23 = Revenue growth 40.0% YoY {+1.00} ;; EPS growth 11.5% YoY {+0.23} || Technical +0.53 = Outperforming S&P 500 by 8.0pts (20d) {+0.53}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 409. Old Republic International Corporation (ORI) -- [WATCH] 2 signals, strength 1.76
+## 403. Old Republic International Corporation (ORI) -- [WATCH] 2 signals, strength 1.76
 - **Fundamentals**: EPS growth 33.5% YoY; Quality checklist passed (D/E 0.27, ROE 18.5%, Net margin 11.5%)
 - **Technical**: Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 33.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.27, ROE 18.5%, Net margin 11.5%) {+0.45} || Technical +0.31 = Outperforming S&P 500 by 4.7pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 410. DexCom, Inc. (DXCM) -- [WATCH] 2 signals, strength 1.76
+## 404. DexCom, Inc. (DXCM) -- [WATCH] 2 signals, strength 1.76
 - **Fundamentals**: Revenue growth 13.0% YoY; EPS growth 43.2% YoY; Quality checklist passed (D/E 0.47, Current ratio 1.88, ROE 36.5%, Net margin 19.4%)
 - **Technical**: Outperforming S&P 500 by 0.0pts (20d)
 - **Score breakdown**: Fundamentals +1.76 = EPS growth 43.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.47, Current ratio 1.88, ROE 36.5%, Net margin 19.4%) {+0.60} ;; Revenue growth 13.0% YoY {+0.16} || Technical +0.00 = Outperforming S&P 500 by 0.0pts (20d) {+0.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 411. Prestige Consumer Healthcare Inc. (PBH) -- [WATCH] 2 signals, strength 1.75
+## 405. Prestige Consumer Healthcare Inc. (PBH) -- [WATCH] 2 signals, strength 1.75
 - **Fundamentals**: Quality checklist passed (D/E 0.54, Current ratio 3.57, Net margin 13.3%)
 - **Technical**: Outperforming S&P 500 by 16.1pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.54, Current ratio 3.57, Net margin 13.3%) {+0.75} || Technical +1.00 = Outperforming S&P 500 by 16.1pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 412. Beyond Meat, Inc. (BYND) -- [WATCH] 2 signals, strength 1.75
+## 406. Beyond Meat, Inc. (BYND) -- [WATCH] 2 signals, strength 1.75
 - **Fundamentals**: Quality checklist passed (Current ratio 4.56, ROE 28.9%, Net margin 125.2%)
 - **Technical**: Outperforming S&P 500 by 20.2pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (Current ratio 4.56, ROE 28.9%, Net margin 125.2%) {+0.75} || Technical +1.00 = Outperforming S&P 500 by 20.2pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 413. Ingersoll Rand Inc. (IR) -- [WATCH] 2 signals, strength 1.75
+## 407. Ingersoll Rand Inc. (IR) -- [WATCH] 2 signals, strength 1.75
 - **Fundamentals**: EPS growth 164.8% YoY; Quality checklist passed (D/E 0.47, Current ratio 2.06, Net margin 17.2%)
 - **Technical**: Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 164.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.47, Current ratio 2.06, Net margin 17.2%) {+0.45} || Technical +0.30 = Outperforming S&P 500 by 4.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 414. Ziff Davis, Inc. (ZD) -- [WATCH] 2 signals, strength 1.75
+## 408. Ziff Davis, Inc. (ZD) -- [WATCH] 2 signals, strength 1.75
 - **Fundamentals**: EPS growth 558.8% YoY; Quality checklist passed (D/E 0.49, ROE 31.5%, Net margin 49.5%)
 - **Technical**: Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 558.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.49, ROE 31.5%, Net margin 49.5%) {+0.45} || Technical +0.30 = Outperforming S&P 500 by 4.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 415. Bristol-Myers Squibb Company (BMY) -- [WATCH] 2 signals, strength 1.75
+## 409. Bristol-Myers Squibb Company (BMY) -- [WATCH] 2 signals, strength 1.75
 - **Fundamentals**: EPS growth 52.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 52.4% YoY {+1.00} || Technical +0.75 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.7pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 416. Air Products and Chemicals, Inc. (APD) -- [WATCH] 2 signals, strength 1.74
+## 410. Air Products and Chemicals, Inc. (APD) -- [WATCH] 2 signals, strength 1.74
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.6pts (20d)
 - **Fundamentals**: EPS growth 11810.0% YoY
 - **Score breakdown**: Technical +0.74 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.6pts (20d) {+0.14} || Fundamentals +1.00 = EPS growth 11810.0% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 417. Northrop Grumman Corporation (NOC) -- [WATCH] 2 signals, strength 1.74
+## 411. Northrop Grumman Corporation (NOC) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: EPS growth 14.0% YoY; Quality checklist passed (D/E 0.94, ROE 25.7%, Net margin 10.4%)
 - **Technical**: Outperforming S&P 500 by 10.7pts (20d)
 - **Score breakdown**: Fundamentals +1.03 = Quality checklist passed (D/E 0.94, ROE 25.7%, Net margin 10.4%) {+0.75} ;; EPS growth 14.0% YoY {+0.28} || Technical +0.71 = Outperforming S&P 500 by 10.7pts (20d) {+0.71}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 418. Starbucks Corporation (SBUX) -- [WATCH] 2 signals, strength 1.74
+## 412. Starbucks Corporation (SBUX) -- [WATCH] 2 signals, strength 1.74
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.5pts (20d)
 - **Fundamentals**: EPS growth 35.6% YoY
 - **Score breakdown**: Technical +0.74 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.5pts (20d) {+0.14} || Fundamentals +1.00 = EPS growth 35.6% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 419. Greenfire Resources Ltd. (GFR) -- [WATCH] 2 signals, strength 1.74
+## 413. Greenfire Resources Ltd. (GFR) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: EPS growth 458.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 458.1% YoY {+1.00} || Technical +0.74 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.5pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 420. Occidental Petroleum Corporation (OXY) -- [WATCH] 2 signals, strength 1.74
+## 414. Occidental Petroleum Corporation (OXY) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: Revenue growth 16.6% YoY; EPS growth 288.4% YoY; Quality checklist passed (D/E 0.62, ROE 20.6%, Net margin 38.1%)
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.65 = EPS growth 288.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.62, ROE 20.6%, Net margin 38.1%) {+0.45} ;; Revenue growth 16.6% YoY {+0.20} || Technical +0.09 = Outperforming S&P 500 by 1.4pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 421. First Industrial Realty Trust, Inc. (FR) -- [WATCH] 2 signals, strength 1.74
+## 415. First Industrial Realty Trust, Inc. (FR) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: EPS growth 50.7% YoY; Quality checklist passed (D/E 0.96, Current ratio 1.74, Net margin 46.1%)
 - **Technical**: Outperforming S&P 500 by 4.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 50.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.96, Current ratio 1.74, Net margin 46.1%) {+0.45} || Technical +0.29 = Outperforming S&P 500 by 4.3pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 422. Ingram Micro Holding Corporation (INGM) -- [WATCH] 2 signals, strength 1.74
+## 416. Ingram Micro Holding Corporation (INGM) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: Revenue growth 14.8% YoY; EPS growth 60.6% YoY
 - **Technical**: Outperforming S&P 500 by 6.6pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = EPS growth 60.6% YoY {+1.00} ;; Revenue growth 14.8% YoY {+0.30} || Technical +0.44 = Outperforming S&P 500 by 6.6pts (20d) {+0.44}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 423. Cintas Corporation (CTAS) -- [WATCH] 2 signals, strength 1.74
+## 417. Cintas Corporation (CTAS) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: EPS growth 12.7% YoY; Quality checklist passed (D/E 0.47, ROE 42.1%, Net margin 17.8%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.47, ROE 42.1%, Net margin 17.8%) {+0.75} ;; EPS growth 12.7% YoY {+0.25} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.4pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 424. Alkermes plc (ALKS) -- [WATCH] 2 signals, strength 1.74
+## 418. Alkermes plc (ALKS) -- [WATCH] 2 signals, strength 1.74
 - **Fundamentals**: Revenue growth 15.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.0pts (20d)
 - **Score breakdown**: Fundamentals +0.51 = Revenue growth 15.3% YoY {+0.51} || Technical +1.23 = Outperforming S&P 500 by 13.0pts (20d) {+0.87} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 425. Hut 8 Corp. (HUT) -- [WATCH] 2 signals, strength 1.73
+## 419. Hut 8 Corp. (HUT) -- [WATCH] 2 signals, strength 1.73
 - **Fundamentals**: Revenue growth 120.2% YoY; Quality checklist passed (D/E 0.33, Current ratio 1.67, Net margin 112.2%)
 - **Technical**: Outperforming S&P 500 by 4.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 120.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.33, Current ratio 1.67, Net margin 112.2%) {+0.45} || Technical +0.28 = Outperforming S&P 500 by 4.3pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 426. Nu Holdings Ltd. Class A (NU) -- [WATCH] 2 signals, strength 1.73
+## 420. Nu Holdings Ltd. Class A (NU) -- [WATCH] 2 signals, strength 1.73
 - **Fundamentals**: Revenue growth 49.1% YoY; EPS growth 54.8% YoY; Analyst sentiment improving: 23 buy/strongBuy vs. 22 last month
 - **Technical**: Outperforming S&P 500 by 0.9pts (20d)
 - **Score breakdown**: Fundamentals +1.67 = Revenue growth 49.1% YoY {+1.00} ;; EPS growth 54.8% YoY {+0.60} ;; Analyst sentiment improving: 23 buy/strongBuy vs. 22 last month {+0.07} || Technical +0.06 = Outperforming S&P 500 by 0.9pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 427. First BanCorp. New (FBP) -- [WATCH] 2 signals, strength 1.73
+## 421. First BanCorp. New (FBP) -- [WATCH] 2 signals, strength 1.73
 - **Fundamentals**: Revenue growth 19.8% YoY; EPS growth 15.6% YoY; Quality checklist passed (D/E 0.12, ROE 18.9%, Net margin 31.7%)
 - **Technical**: RSI oversold (23.0)
 - **Score breakdown**: Fundamentals +1.33 = Quality checklist passed (D/E 0.12, ROE 18.9%, Net margin 31.7%) {+0.75} ;; Revenue growth 19.8% YoY {+0.40} ;; EPS growth 15.6% YoY {+0.19} || Technical +0.40 = RSI oversold (23.0) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 428. Broadridge Financial Solutions, Inc. (BR) -- [WATCH] 2 signals, strength 1.73
+## 422. Broadridge Financial Solutions, Inc. (BR) -- [WATCH] 2 signals, strength 1.73
 - **Fundamentals**: EPS growth 15.7% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +0.52 = EPS growth 15.7% YoY {+0.52} || Technical +1.20 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 5.9pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 429. The Hartford Insurance Group, Inc. (HIG) -- [WATCH] 2 signals, strength 1.72
+## 423. The Hartford Insurance Group, Inc. (HIG) -- [WATCH] 2 signals, strength 1.72
 - **Fundamentals**: EPS growth 34.9% YoY; Quality checklist passed (D/E 0.23, ROE 24.1%, Net margin 15.9%)
 - **Technical**: Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 34.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.23, ROE 24.1%, Net margin 15.9%) {+0.45} || Technical +0.27 = Outperforming S&P 500 by 4.1pts (20d) {+0.27}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 430. RingCentral, Inc. (RNG) -- [WATCH] 2 signals, strength 1.72
+## 424. RingCentral, Inc. (RNG) -- [WATCH] 2 signals, strength 1.72
 - **Fundamentals**: EPS growth 5247.8% YoY
 - **Technical**: Outperforming S&P 500 by 10.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 5247.8% YoY {+1.00} || Technical +0.72 = Outperforming S&P 500 by 10.8pts (20d) {+0.72}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 431. APA Corporation (APA) -- [WATCH] 2 signals, strength 1.72
+## 425. APA Corporation (APA) -- [WATCH] 2 signals, strength 1.72
 - **Fundamentals**: EPS growth 48.0% YoY; Quality checklist passed (D/E 0.74, ROE 32.4%, Net margin 22.9%)
 - **Technical**: Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 48.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.74, ROE 32.4%, Net margin 22.9%) {+0.45} || Technical +0.27 = Outperforming S&P 500 by 4.1pts (20d) {+0.27}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 432. Keurig Dr Pepper Inc. (KDP) -- [WATCH] 2 signals, strength 1.72
+## 426. Keurig Dr Pepper Inc. (KDP) -- [WATCH] 2 signals, strength 1.72
 - **Fundamentals**: Revenue growth 43.0% YoY; Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.12 = Revenue growth 43.0% YoY {+1.00} ;; Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month {+0.12} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 433. Fastly, Inc. (FSLY) -- [WATCH] 2 signals, strength 1.72
+## 427. Fastly, Inc. (FSLY) -- [WATCH] 2 signals, strength 1.72
 - **Fundamentals**: Revenue growth 21.5% YoY
 - **Technical**: Outperforming S&P 500 by 33.1pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = Revenue growth 21.5% YoY {+0.72} || Technical +1.00 = Outperforming S&P 500 by 33.1pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -8.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 434. Trinity Industries, Inc. (TRN) -- [WATCH] 2 signals, strength 1.71
+## 428. Trinity Industries, Inc. (TRN) -- [WATCH] 2 signals, strength 1.71
 - **Fundamentals**: EPS growth 248.5% YoY; Quality checklist passed (Current ratio 1.60, ROE 29.5%, Net margin 15.4%)
 - **Technical**: Outperforming S&P 500 by 4.0pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 248.5% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.60, ROE 29.5%, Net margin 15.4%) {+0.45} || Technical +0.26 = Outperforming S&P 500 by 4.0pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 435. Prudential Public Limited Company (PUK) -- [WATCH] 2 signals, strength 1.71
+## 429. Prudential Public Limited Company (PUK) -- [WATCH] 2 signals, strength 1.71
 - **Fundamentals**: EPS growth 10.3% YoY; Quality checklist passed (D/E 0.26, ROE 18.3%, Net margin 28.8%)
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +0.96 = Quality checklist passed (D/E 0.26, ROE 18.3%, Net margin 28.8%) {+0.75} ;; EPS growth 10.3% YoY {+0.21} || Technical +0.75 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 1.3pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 436. Dole plc (DOLE) -- [WATCH] 2 signals, strength 1.71
+## 430. Dole plc (DOLE) -- [WATCH] 2 signals, strength 1.71
 - **Fundamentals**: EPS growth 542.5% YoY
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 542.5% YoY {+1.00} || Technical +0.71 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 0.3pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 437. EPR Properties (EPR) -- [WATCH] 2 signals, strength 1.71
+## 431. EPR Properties (EPR) -- [WATCH] 2 signals, strength 1.71
 - **Fundamentals**: EPS growth 48.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 48.0% YoY {+1.00} || Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.8pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 438. Expand Energy Corporation (EXE) -- [WATCH] 2 signals, strength 1.71
+## 432. Expand Energy Corporation (EXE) -- [WATCH] 2 signals, strength 1.71
 - **Fundamentals**: Revenue growth 29.1% YoY; EPS growth 227.7% YoY
 - **Technical**: Outperforming S&P 500 by 1.9pts (20d)
 - **Score breakdown**: Fundamentals +1.58 = EPS growth 227.7% YoY {+1.00} ;; Revenue growth 29.1% YoY {+0.58} || Technical +0.13 = Outperforming S&P 500 by 1.9pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 439. Via Transportation, Inc. (VIA) -- [WATCH] 2 signals, strength 1.71
+## 433. Via Transportation, Inc. (VIA) -- [WATCH] 2 signals, strength 1.71
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.7pts (20d)
 - **Fundamentals**: Revenue growth 161.0% YoY
 - **Score breakdown**: Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.7pts (20d) {+0.11} || Fundamentals +1.00 = Revenue growth 161.0% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -15.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 440. Lamar Advertising Company (LAMR) -- [WATCH] 2 signals, strength 1.71
+## 434. Lamar Advertising Company (LAMR) -- [WATCH] 2 signals, strength 1.71
 - **Fundamentals**: EPS growth 33.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 33.4% YoY {+1.00} || Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.6pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 441. Kodiak Gas Services, Inc. (KGS) -- [WATCH] 2 signals, strength 1.70
+## 435. Kodiak Gas Services, Inc. (KGS) -- [WATCH] 2 signals, strength 1.70
 - **Fundamentals**: Revenue growth 14.5% YoY; EPS growth 107.3% YoY
 - **Technical**: Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +1.29 = EPS growth 107.3% YoY {+1.00} ;; Revenue growth 14.5% YoY {+0.29} || Technical +0.41 = Outperforming S&P 500 by 6.2pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 442. XMAX, Inc. (XMAX) -- [WATCH] 2 signals, strength 1.70
+## 436. XMAX, Inc. (XMAX) -- [WATCH] 2 signals, strength 1.70
 - **Fundamentals**: Quality checklist passed (D/E 0.20, Current ratio 4.92, ROE 31.6%, Net margin 172.9%)
 - **Technical**: Outperforming S&P 500 by 10.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.20, Current ratio 4.92, ROE 31.6%, Net margin 172.9%) {+1.00} || Technical +0.70 = Outperforming S&P 500 by 10.5pts (20d) {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 443. Chewy, Inc. (CHWY) -- [WATCH] 2 signals, strength 1.70
+## 437. Chewy, Inc. (CHWY) -- [WATCH] 2 signals, strength 1.70
 - **Fundamentals**: EPS growth 84.5% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 84.5% YoY {+1.00} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 1d (2026-12-09) -- gap risk on a swing hold
+- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-09) -- gap risk on a swing hold
 
-## 444. Omnicell, Inc. (OMCL) -- [WATCH] 2 signals, strength 1.70
+## 438. Omnicell, Inc. (OMCL) -- [WATCH] 2 signals, strength 1.70
 - **Fundamentals**: EPS growth 127.4% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 127.4% YoY {+1.00} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 445. Accenture plc Class A (ACN) -- [WATCH] 2 signals, strength 1.69
+## 439. Accenture plc Class A (ACN) -- [WATCH] 2 signals, strength 1.69
 - **Fundamentals**: EPS growth 11.6% YoY; Quality checklist passed (D/E 0.32, ROE 26.7%, Net margin 11.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +0.98 = Quality checklist passed (D/E 0.32, ROE 26.7%, Net margin 11.3%) {+0.75} ;; EPS growth 11.6% YoY {+0.23} || Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.8pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 446. Box, Inc. (BOX) -- [WATCH] 2 signals, strength 1.69
+## 440. Box, Inc. (BOX) -- [WATCH] 2 signals, strength 1.69
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 23.5pts (20d)
 - **Fundamentals**: Revenue growth 10.0% YoY
 - **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 23.5pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.33 = Revenue growth 10.0% YoY {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 447. CarGurus, Inc. (CARG) -- [WATCH] 2 signals, strength 1.69
+## 441. CarGurus, Inc. (CARG) -- [WATCH] 2 signals, strength 1.69
 - **Fundamentals**: EPS growth 35.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.81, ROE 62.4%, Net margin 19.1%)
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 35.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.81, ROE 62.4%, Net margin 19.1%) {+0.60} || Technical +0.09 = Outperforming S&P 500 by 1.4pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 448. EQT Corporation (EQT) -- [WATCH] 2 signals, strength 1.69
+## 442. EQT Corporation (EQT) -- [WATCH] 2 signals, strength 1.69
 - **Fundamentals**: Revenue growth 18.2% YoY; EPS growth 44.8% YoY
 - **Technical**: Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.36 = EPS growth 44.8% YoY {+1.00} ;; Revenue growth 18.2% YoY {+0.36} || Technical +0.32 = Outperforming S&P 500 by 4.9pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 449. Illumina, Inc. (ILMN) -- [WATCH] 2 signals, strength 1.69
+## 443. Illumina, Inc. (ILMN) -- [WATCH] 2 signals, strength 1.69
 - **Fundamentals**: EPS growth 30.5% YoY; Quality checklist passed (D/E 0.73, Current ratio 2.08, ROE 31.4%, Net margin 19.7%)
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 30.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.73, Current ratio 2.08, ROE 31.4%, Net margin 19.7%) {+0.60} || Technical +0.09 = Outperforming S&P 500 by 1.3pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 450. Toro Company (The) (TTC) -- [WATCH] 2 signals, strength 1.69
+## 444. Toro Company (The) (TTC) -- [WATCH] 2 signals, strength 1.69
 - **Fundamentals**: EPS growth 13.3% YoY; Quality checklist passed (D/E 0.63, Current ratio 1.87, ROE 26.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.8pts (20d)
 - **Score breakdown**: Fundamentals +1.02 = Quality checklist passed (D/E 0.63, Current ratio 1.87, ROE 26.1%) {+0.75} ;; EPS growth 13.3% YoY {+0.27} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.8pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 451. Ardelyx, Inc. (ARDX) -- [WATCH] 2 signals, strength 1.69
+## 445. Ardelyx, Inc. (ARDX) -- [WATCH] 2 signals, strength 1.69
 - **Fundamentals**: Revenue growth 17.6% YoY
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 7.5pts (20d)
 - **Score breakdown**: Fundamentals +0.59 = Revenue growth 17.6% YoY {+0.59} || Technical +1.10 = 20/50-day MA bullish crossover {+0.80} ;; Outperforming S&P 500 by 7.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -11.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 452. NetSTREIT Corp. (NTST) -- [WATCH] 2 signals, strength 1.68
+## 446. NetSTREIT Corp. (NTST) -- [WATCH] 2 signals, strength 1.68
 - **Fundamentals**: Revenue growth 27.1% YoY; EPS growth 15057.1% YoY
 - **Technical**: Outperforming S&P 500 by 2.1pts (20d)
 - **Score breakdown**: Fundamentals +1.54 = EPS growth 15057.1% YoY {+1.00} ;; Revenue growth 27.1% YoY {+0.54} || Technical +0.14 = Outperforming S&P 500 by 2.1pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 453. First American Corporation (New) (FAF) -- [WATCH] 2 signals, strength 1.68
+## 447. First American Corporation (New) (FAF) -- [WATCH] 2 signals, strength 1.68
 - **Fundamentals**: Revenue growth 14.1% YoY; EPS growth 52.5% YoY
-- **Technical**: RSI oversold (25.8)
-- **Score breakdown**: Fundamentals +1.28 = EPS growth 52.5% YoY {+1.00} ;; Revenue growth 14.1% YoY {+0.28} || Technical +0.40 = RSI oversold (25.8) {+0.40}
+- **Technical**: RSI oversold (27.3)
+- **Score breakdown**: Fundamentals +1.28 = EPS growth 52.5% YoY {+1.00} ;; Revenue growth 14.1% YoY {+0.28} || Technical +0.40 = RSI oversold (27.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 454. Banc of California, Inc. (BANC) -- [WATCH] 2 signals, strength 1.68
+## 448. Banc of California, Inc. (BANC) -- [WATCH] 2 signals, strength 1.68
 - **Fundamentals**: Revenue growth 26.6% YoY; EPS growth 19.7% YoY
 - **Technical**: RSI oversold (25.0)
 - **Score breakdown**: Fundamentals +1.28 = Revenue growth 26.6% YoY {+0.89} ;; EPS growth 19.7% YoY {+0.39} || Technical +0.40 = RSI oversold (25.0) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 455. Cars.com Inc. (CARS) -- [WATCH] 2 signals, strength 1.68
+## 449. Cars.com Inc. (CARS) -- [WATCH] 2 signals, strength 1.68
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.0pts (20d)
 - **Fundamentals**: EPS growth 63.5% YoY
 - **Score breakdown**: Technical +0.68 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.0pts (20d) {+0.08} || Fundamentals +1.00 = EPS growth 63.5% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 456. Phillips 66 (PSX) -- [WATCH] 2 signals, strength 1.68
+## 450. Phillips 66 (PSX) -- [WATCH] 2 signals, strength 1.68
 - **Fundamentals**: Revenue growth 27.5% YoY; EPS growth 748.6% YoY
 - **Technical**: Outperforming S&P 500 by 1.9pts (20d)
 - **Score breakdown**: Fundamentals +1.55 = EPS growth 748.6% YoY {+1.00} ;; Revenue growth 27.5% YoY {+0.55} || Technical +0.13 = Outperforming S&P 500 by 1.9pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 457. Columbia Banking System, Inc. (COLB) -- [WATCH] 2 signals, strength 1.68
+## 451. Columbia Banking System, Inc. (COLB) -- [WATCH] 2 signals, strength 1.68
 - **Fundamentals**: Revenue growth 230.1% YoY; EPS growth 13.9% YoY
 - **Technical**: RSI oversold (23.1)
 - **Score breakdown**: Fundamentals +1.28 = Revenue growth 230.1% YoY {+1.00} ;; EPS growth 13.9% YoY {+0.28} || Technical +0.40 = RSI oversold (23.1) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 458. Ultrapar Participacoes S.A. (New) American Depositary Shares (Each representing one Common Share) (UGP) -- [WATCH] 2 signals, strength 1.67
+## 452. Ultrapar Participacoes S.A. (New) American Depositary Shares (Each representing one Common Share) (UGP) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: Revenue growth 14.9% YoY; EPS growth 85.0% YoY
 - **Technical**: Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = EPS growth 85.0% YoY {+1.00} ;; Revenue growth 14.9% YoY {+0.30} || Technical +0.37 = Outperforming S&P 500 by 5.6pts (20d) {+0.37}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 459. Genco Shipping & Trading Limited (GNK) -- [WATCH] 2 signals, strength 1.67
+## 453. Genco Shipping & Trading Limited (GNK) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: Revenue growth 54.7% YoY; Quality checklist passed (D/E 0.21, Current ratio 2.39, Net margin 15.5%)
 - **Technical**: Outperforming S&P 500 by 3.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 54.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.21, Current ratio 2.39, Net margin 15.5%) {+0.45} || Technical +0.22 = Outperforming S&P 500 by 3.3pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 460. Avient Corporation (AVNT) -- [WATCH] 2 signals, strength 1.67
+## 454. Avient Corporation (AVNT) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: EPS growth 58.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 58.6% YoY {+1.00} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.7pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 461. CNX Resources Corporation (CNX) -- [WATCH] 2 signals, strength 1.67
+## 455. CNX Resources Corporation (CNX) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: EPS growth 328.0% YoY; Quality checklist passed (D/E 0.57, ROE 19.6%, Net margin 45.5%)
 - **Technical**: Outperforming S&P 500 by 3.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 328.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.57, ROE 19.6%, Net margin 45.5%) {+0.45} || Technical +0.22 = Outperforming S&P 500 by 3.3pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 462. Arch Capital Group Ltd. (ACGL) -- [WATCH] 2 signals, strength 1.67
+## 456. Arch Capital Group Ltd. (ACGL) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: EPS growth 14.5% YoY; Quality checklist passed (D/E 0.11, ROE 18.4%, Net margin 24.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.7pts (20d)
 - **Score breakdown**: Fundamentals +1.04 = Quality checklist passed (D/E 0.11, ROE 18.4%, Net margin 24.3%) {+0.75} ;; EPS growth 14.5% YoY {+0.29} || Technical +0.63 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.7pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 463. Cerebras Systems Inc. (CBRS) -- [WATCH] 2 signals, strength 1.67
+## 457. Cerebras Systems Inc. (CBRS) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: Revenue growth 174.6% YoY; Quality checklist passed (D/E 0.09, Current ratio 2.15, Net margin 46.6%)
 - **Technical**: Outperforming S&P 500 by 3.2pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 174.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.09, Current ratio 2.15, Net margin 46.6%) {+0.45} || Technical +0.22 = Outperforming S&P 500 by 3.2pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 464. NetApp, Inc. (NTAP) -- [WATCH] 2 signals, strength 1.67
+## 458. NetApp, Inc. (NTAP) -- [WATCH] 2 signals, strength 1.67
 - **Fundamentals**: Revenue growth 20.3% YoY; EPS growth 36.5% YoY
 - **Technical**: Outperforming S&P 500 by 3.9pts (20d)
 - **Score breakdown**: Fundamentals +1.41 = EPS growth 36.5% YoY {+1.00} ;; Revenue growth 20.3% YoY {+0.41} || Technical +0.26 = Outperforming S&P 500 by 3.9pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 465. Halliburton Company (HAL) -- [WATCH] 2 signals, strength 1.66
+## 459. Halliburton Company (HAL) -- [WATCH] 2 signals, strength 1.66
 - **Fundamentals**: EPS growth 58.0% YoY; Quality checklist passed (D/E 0.70, Current ratio 2.04, ROE 18.5%)
 - **Technical**: Outperforming S&P 500 by 3.2pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 58.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.70, Current ratio 2.04, ROE 18.5%) {+0.45} || Technical +0.21 = Outperforming S&P 500 by 3.2pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 466. Kimberly-Clark Corporation (KMB) -- [WATCH] 2 signals, strength 1.66
+## 460. Kimberly-Clark Corporation (KMB) -- [WATCH] 2 signals, strength 1.66
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.6pts (20d)
 - **Fundamentals**: EPS growth 67.7% YoY
 - **Score breakdown**: Technical +0.66 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.6pts (20d) {+0.06} || Fundamentals +1.00 = EPS growth 67.7% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 467. Seacoast Banking Corporation of Florida (SBCF) -- [WATCH] 2 signals, strength 1.66
+## 461. Seacoast Banking Corporation of Florida (SBCF) -- [WATCH] 2 signals, strength 1.66
 - **Fundamentals**: Revenue growth 95.3% YoY; EPS growth 13.0% YoY
 - **Technical**: RSI oversold (18.2)
 - **Score breakdown**: Fundamentals +1.26 = Revenue growth 95.3% YoY {+1.00} ;; EPS growth 13.0% YoY {+0.26} || Technical +0.40 = RSI oversold (18.2) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 468. Wendy's Company (The) (WEN) -- [WATCH] 2 signals, strength 1.66
+## 462. Wendy's Company (The) (WEN) -- [WATCH] 2 signals, strength 1.66
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.4pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 2 buy/strongBuy vs. 2 last month
 - **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 16.4pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.30 = Analyst sentiment improving: 2 buy/strongBuy vs. 2 last month {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 469. Bentley Systems, Incorporated (BSY) -- [WATCH] 2 signals, strength 1.66
+## 463. lululemon athletica inc. (LULU) -- [WATCH] 2 signals, strength 1.66
+- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.26, ROE 29.7%, Net margin 12.8%)
+- **Technical**: Volume spike (3.3x average)
+- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.00, Current ratio 2.26, ROE 29.7%, Net margin 12.8%) {+1.00} || Technical +0.66 = Volume spike (3.3x average) {+0.66}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-09) -- gap risk on a swing hold
+
+## 464. Bentley Systems, Incorporated (BSY) -- [WATCH] 2 signals, strength 1.66
 - **Fundamentals**: Revenue growth 12.9% YoY; EPS growth 24.0% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.06 = EPS growth 24.0% YoY {+0.80} ;; Revenue growth 12.9% YoY {+0.26} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 470. Academy Sports and Outdoors, Inc. (ASO) -- [WATCH] 2 signals, strength 1.65
-- **Fundamentals**: EPS growth 12.5% YoY; Quality checklist passed (D/E 0.22, Current ratio 1.89, ROE 18.4%)
-- **Technical**: Volume spike (3.3x average)
-- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.22, Current ratio 1.89, ROE 18.4%) {+0.75} ;; EPS growth 12.5% YoY {+0.25} || Technical +0.66 = Volume spike (3.3x average) {+0.66}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-08) -- gap risk on a swing hold
-
-## 471. Adaptive Biotechnologies Corporation (ADPT) -- [WATCH] 2 signals, strength 1.65
+## 465. Adaptive Biotechnologies Corporation (ADPT) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: Revenue growth 17.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.7pts (20d); 52-week high, but still 53.1% below all-time high ($67.74) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.60 = Revenue growth 17.9% YoY {+0.60} || Technical +1.06 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.7pts (20d) {+0.35} ;; 52-week high, but still 53.1% below all-time high ($67.74) -- possible overhead resistance {+0.11}
 - ⚠️ **CAUTION**: New 52-week high but on light volume (0.6x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -23.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 472. Kohl's Corporation (KSS) -- [WATCH] 2 signals, strength 1.65
+## 466. Kohl's Corporation (KSS) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: EPS growth 158.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 158.2% YoY {+1.00} || Technical +0.65 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.3pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 473. KT Corporation (KT) -- [WATCH] 2 signals, strength 1.65
+## 467. KT Corporation (KT) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: EPS growth 28.6% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.95 = EPS growth 28.6% YoY {+0.95} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 474. XPO, Inc. (XPO) -- [WATCH] 2 signals, strength 1.65
+## 468. XPO, Inc. (XPO) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: EPS growth 52.9% YoY
 - **Technical**: Outperforming S&P 500 by 9.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 52.9% YoY {+1.00} || Technical +0.65 = Outperforming S&P 500 by 9.8pts (20d) {+0.65}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 475. Frontdoor, Inc. (FTDR) -- [WATCH] 2 signals, strength 1.65
+## 469. Frontdoor, Inc. (FTDR) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: EPS growth 14.9% YoY; Quality checklist passed (Current ratio 1.55, ROE 106.1%, Net margin 13.0%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.05 = Quality checklist passed (Current ratio 1.55, ROE 106.1%, Net margin 13.0%) {+0.75} ;; EPS growth 14.9% YoY {+0.30} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 476. Western Alliance Bancorporation (WAL) -- [WATCH] 2 signals, strength 1.65
+## 470. Western Alliance Bancorporation (WAL) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: Revenue growth 69.9% YoY; EPS growth 12.4% YoY
 - **Technical**: RSI oversold (25.6)
 - **Score breakdown**: Fundamentals +1.25 = Revenue growth 69.9% YoY {+1.00} ;; EPS growth 12.4% YoY {+0.25} || Technical +0.40 = RSI oversold (25.6) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 477. Prudential Financial, Inc. (PRU) -- [WATCH] 2 signals, strength 1.65
+## 471. Prudential Financial, Inc. (PRU) -- [WATCH] 2 signals, strength 1.65
 - **Fundamentals**: EPS growth 50.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 50.7% YoY {+1.00} || Technical +0.65 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.2pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 478. Humana Inc. (HUM) -- [WATCH] 2 signals, strength 1.64
+## 472. Humana Inc. (HUM) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: Revenue growth 22.0% YoY; Analyst sentiment improving: 22 buy/strongBuy vs. 19 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.3pts (20d)
 - **Score breakdown**: Fundamentals +0.91 = Revenue growth 22.0% YoY {+0.73} ;; Analyst sentiment improving: 22 buy/strongBuy vs. 19 last month {+0.18} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.3pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 479. Columbia Sportswear Company (COLM) -- [WATCH] 2 signals, strength 1.64
+## 473. Columbia Sportswear Company (COLM) -- [WATCH] 2 signals, strength 1.64
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.1pts (20d)
 - **Fundamentals**: EPS growth 37.4% YoY
 - **Score breakdown**: Technical +0.64 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.1pts (20d) {+0.04} || Fundamentals +1.00 = EPS growth 37.4% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 480. Fulton Financial Corporation (FULT) -- [WATCH] 2 signals, strength 1.64
+## 474. Fulton Financial Corporation (FULT) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: Revenue growth 55.3% YoY; EPS growth 12.0% YoY
 - **Technical**: RSI oversold (17.8)
 - **Score breakdown**: Fundamentals +1.24 = Revenue growth 55.3% YoY {+1.00} ;; EPS growth 12.0% YoY {+0.24} || Technical +0.40 = RSI oversold (17.8) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 481. Star Fashion Culture Holdings Limited - Class A (STFS) -- [WATCH] 2 signals, strength 1.64
+## 475. Jack Henry & Associates, Inc. (JKHY) -- [WATCH] 2 signals, strength 1.64
+- **Fundamentals**: EPS growth 10.6% YoY; Quality checklist passed (D/E 0.02, ROE 24.5%, Net margin 20.0%)
+- **Technical**: Volume spike (3.4x average)
+- **Score breakdown**: Fundamentals +0.96 = Quality checklist passed (D/E 0.02, ROE 24.5%, Net margin 20.0%) {+0.75} ;; EPS growth 10.6% YoY {+0.21} || Technical +0.68 = Volume spike (3.4x average) {+0.68}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 476. Star Fashion Culture Holdings Limited - Class A (STFS) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: Revenue growth 59.4% YoY
 - **Technical**: Outperforming S&P 500 by 9.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 59.4% YoY {+1.00} || Technical +0.64 = Outperforming S&P 500 by 9.6pts (20d) {+0.64}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -11.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 482. Jack Henry & Associates, Inc. (JKHY) -- [WATCH] 2 signals, strength 1.64
-- **Fundamentals**: EPS growth 10.6% YoY; Quality checklist passed (D/E 0.02, ROE 24.5%, Net margin 20.0%)
-- **Technical**: Volume spike (3.4x average)
-- **Score breakdown**: Fundamentals +0.96 = Quality checklist passed (D/E 0.02, ROE 24.5%, Net margin 20.0%) {+0.75} ;; EPS growth 10.6% YoY {+0.21} || Technical +0.68 = Volume spike (3.4x average) {+0.68}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 483. CNO Financial Group, Inc. (CNO) -- [WATCH] 2 signals, strength 1.64
+## 477. CNO Financial Group, Inc. (CNO) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: EPS growth 53.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 53.2% YoY {+1.00} || Technical +0.64 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.0pts (20d) {+0.04}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 484. WisdomTree, Inc. (WT) -- [WATCH] 2 signals, strength 1.64
+## 478. WisdomTree, Inc. (WT) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: Revenue growth 45.2% YoY; Quality checklist passed (Current ratio 1.75, ROE 25.2%, Net margin 16.6%)
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 45.2% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.75, ROE 25.2%, Net margin 16.6%) {+0.45} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 485. RTX Corporation (RTX) -- [WATCH] 2 signals, strength 1.64
+## 479. RTX Corporation (RTX) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: Revenue growth 11.6% YoY; EPS growth 26.4% YoY
 - **Technical**: Outperforming S&P 500 by 7.9pts (20d)
 - **Score breakdown**: Fundamentals +1.11 = EPS growth 26.4% YoY {+0.88} ;; Revenue growth 11.6% YoY {+0.23} || Technical +0.52 = Outperforming S&P 500 by 7.9pts (20d) {+0.52}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 486. Venture Global, Inc. (VG) -- [WATCH] 2 signals, strength 1.64
+## 480. Venture Global, Inc. (VG) -- [WATCH] 2 signals, strength 1.64
 - **Fundamentals**: Revenue growth 69.4% YoY; EPS growth 125.3% YoY
 - **Technical**: Outperforming S&P 500 by 0.5pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 69.4% YoY {+1.00} ;; EPS growth 125.3% YoY {+0.60} || Technical +0.04 = Outperforming S&P 500 by 0.5pts (20d) {+0.04}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 487. Ovintiv Inc. (DE) (OVV) -- [WATCH] 2 signals, strength 1.63
+## 481. Ovintiv Inc. (DE) (OVV) -- [WATCH] 2 signals, strength 1.63
 - **Fundamentals**: Revenue growth 15.0% YoY; EPS growth 442.5% YoY
 - **Technical**: Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = EPS growth 442.5% YoY {+1.00} ;; Revenue growth 15.0% YoY {+0.30} || Technical +0.33 = Outperforming S&P 500 by 4.9pts (20d) {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 488. CSX Corporation (CSX) -- [WATCH] 2 signals, strength 1.63
+## 482. CSX Corporation (CSX) -- [WATCH] 2 signals, strength 1.63
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.6pts (20d)
 - **Fundamentals**: EPS growth 25.3% YoY
 - **Score breakdown**: Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.6pts (20d) {+0.19} || Fundamentals +0.84 = EPS growth 25.3% YoY {+0.84}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 489. Carvana Co. (CVNA) -- [WATCH] 2 signals, strength 1.63
+## 483. Carvana Co. (CVNA) -- [WATCH] 2 signals, strength 1.63
 - **Fundamentals**: Revenue growth 50.3% YoY; EPS growth 13.3% YoY
 - **Technical**: Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +1.27 = Revenue growth 50.3% YoY {+1.00} ;; EPS growth 13.3% YoY {+0.27} || Technical +0.36 = Outperforming S&P 500 by 5.4pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 490. Repay Holdings Corporation (RPAY) -- [WATCH] 2 signals, strength 1.63
+## 484. Repay Holdings Corporation (RPAY) -- [WATCH] 2 signals, strength 1.63
 - **Fundamentals**: Revenue growth 33.8% YoY
 - **Technical**: Volume spike (3.1x average)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.8% YoY {+1.00} || Technical +0.63 = Volume spike (3.1x average) {+0.62}
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.8% YoY {+1.00} || Technical +0.63 = Volume spike (3.1x average) {+0.63}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -41.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 491. Energy Transfer LP Common Units (ET) -- [WATCH] 2 signals, strength 1.62
+## 485. Energy Transfer LP Common Units (ET) -- [WATCH] 2 signals, strength 1.62
 - **Fundamentals**: Revenue growth 56.1% YoY; EPS growth 19.4% YoY
 - **Technical**: Outperforming S&P 500 by 3.6pts (20d)
 - **Score breakdown**: Fundamentals +1.39 = Revenue growth 56.1% YoY {+1.00} ;; EPS growth 19.4% YoY {+0.39} || Technical +0.24 = Outperforming S&P 500 by 3.6pts (20d) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 492. Fomento Economico Mexicano S.A.B. de C.V. (FMX) -- [WATCH] 2 signals, strength 1.62
+## 486. Fomento Economico Mexicano S.A.B. de C.V. (FMX) -- [WATCH] 2 signals, strength 1.62
 - **Fundamentals**: EPS growth 126.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 126.8% YoY {+1.00} || Technical +0.62 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.6pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 493. ResMed Inc. (RMD) -- [WATCH] 2 signals, strength 1.62
-- **Fundamentals**: EPS growth 12.4% YoY; Quality checklist passed (D/E 0.10, Current ratio 3.10, ROE 25.1%, Net margin 27.8%)
-- **Technical**: Outperforming S&P 500 by 5.6pts (20d)
-- **Score breakdown**: Fundamentals +1.25 = Quality checklist passed (D/E 0.10, Current ratio 3.10, ROE 25.1%, Net margin 27.8%) {+1.00} ;; EPS growth 12.4% YoY {+0.25} || Technical +0.37 = Outperforming S&P 500 by 5.6pts (20d) {+0.37}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 494. Cytokinetics, Incorporated (CYTK) -- [WATCH] 2 signals, strength 1.61
+## 487. Cytokinetics, Incorporated (CYTK) -- [WATCH] 2 signals, strength 1.62
 - **Fundamentals**: Revenue growth 29.9% YoY
 - **Technical**: Volume spike (3.1x average)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 29.9% YoY {+1.00} || Technical +0.62 = Volume spike (3.1x average) {+0.62}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -686.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 495. Arthur J. Gallagher & Co. (AJG) -- [WATCH] 2 signals, strength 1.61
+## 488. ResMed Inc. (RMD) -- [WATCH] 2 signals, strength 1.62
+- **Fundamentals**: EPS growth 12.4% YoY; Quality checklist passed (D/E 0.10, Current ratio 3.10, ROE 25.1%, Net margin 27.8%)
+- **Technical**: Outperforming S&P 500 by 5.6pts (20d)
+- **Score breakdown**: Fundamentals +1.25 = Quality checklist passed (D/E 0.10, Current ratio 3.10, ROE 25.1%, Net margin 27.8%) {+1.00} ;; EPS growth 12.4% YoY {+0.25} || Technical +0.37 = Outperforming S&P 500 by 5.6pts (20d) {+0.37}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 489. Arthur J. Gallagher & Co. (AJG) -- [WATCH] 2 signals, strength 1.61
 - **Fundamentals**: Revenue growth 21.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.2pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = Revenue growth 21.7% YoY {+0.72} || Technical +0.89 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.2pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 496. Linde plc (LIN) -- [WATCH] 2 signals, strength 1.61
+## 490. Linde plc (LIN) -- [WATCH] 2 signals, strength 1.61
 - **Fundamentals**: Quality checklist passed (D/E 0.71, ROE 18.1%, Net margin 19.3%); Analyst sentiment improving: 25 buy/strongBuy vs. 24 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +0.87 = Quality checklist passed (D/E 0.71, ROE 18.1%, Net margin 19.3%) {+0.75} ;; Analyst sentiment improving: 25 buy/strongBuy vs. 24 last month {+0.12} || Technical +0.74 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.5pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 497. Baytex Energy Corp (BTE) -- [WATCH] 2 signals, strength 1.61
+## 491. Baytex Energy Corp (BTE) -- [WATCH] 2 signals, strength 1.61
 - **Fundamentals**: EPS growth 36.4% YoY; Quality checklist passed (D/E 0.05, Current ratio 3.61, Net margin 18.3%); Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.52 = EPS growth 36.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.05, Current ratio 3.61, Net margin 18.3%) {+0.45} ;; Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month {+0.07} || Technical +0.09 = Outperforming S&P 500 by 1.3pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 498. Costco Wholesale Corporation (COST) -- [WATCH] 2 signals, strength 1.61
+## 492. Costco Wholesale Corporation (COST) -- [WATCH] 2 signals, strength 1.61
 - **Fundamentals**: Revenue growth 10.1% YoY; EPS growth 14.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.5pts (20d)
 - **Score breakdown**: Fundamentals +0.67 = EPS growth 14.0% YoY {+0.47} ;; Revenue growth 10.1% YoY {+0.20} || Technical +0.94 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.5pts (20d) {+0.34}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 2d (2026-12-10) -- gap risk on a swing hold
+- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 1d (2026-12-10) -- gap risk on a swing hold
 
-## 499. Cencora, Inc. (COR) -- [WATCH] 2 signals, strength 1.60
+## 493. Cencora, Inc. (COR) -- [WATCH] 2 signals, strength 1.60
 - **Fundamentals**: EPS growth 125.2% YoY
 - **Technical**: Outperforming S&P 500 by 9.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 125.2% YoY {+1.00} || Technical +0.60 = Outperforming S&P 500 by 9.1pts (20d) {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 500. Yelp Inc. (YELP) -- [WATCH] 2 signals, strength 1.60
+## 494. Yelp Inc. (YELP) -- [WATCH] 2 signals, strength 1.60
 - **Fundamentals**: Quality checklist passed (D/E 0.11, Current ratio 2.99, ROE 18.3%)
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.11, Current ratio 2.99, ROE 18.3%) {+0.75} || Technical +0.85 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 3.8pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 501. Tetra Tech, Inc. (TTEK) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: EPS growth 80.8% YoY
+## 495. Waste Connections, Inc. (WCN) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: EPS growth 85.4% YoY
 - **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 80.8% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 85.4% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 502. Portillo's Inc. (PTLO) -- [WATCH] 2 signals, strength 1.60
+## 496. Portillo's Inc. (PTLO) -- [WATCH] 2 signals, strength 1.60
 - **Technical**: Price above rising 50/200-day MAs
 - **Fundamentals**: Revenue growth 40.4% YoY
 - **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +1.00 = Revenue growth 40.4% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 503. BBB Foods Inc. (TBBB) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: Revenue growth 36.9% YoY
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 36.9% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 504. Stanley Black & Decker, Inc. (SWK) -- [WATCH] 2 signals, strength 1.60
-- **Technical**: Price above rising 50/200-day MAs
-- **Fundamentals**: EPS growth 93.5% YoY
-- **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +1.00 = EPS growth 93.5% YoY {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 505. TIC Solutions, Inc. (TIC) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: Revenue growth 72.9% YoY
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 72.9% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -5.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 506. Franklin Templeton, Inc. (BEN) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: EPS growth 106.1% YoY
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 106.1% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 507. Koninklijke Philips N.V. NY Registry Shares (PHG) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: EPS growth 522.0% YoY
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 522.0% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 508. V.F. Corporation (VFC) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: EPS growth 313.6% YoY
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 313.6% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 509. Xometry, Inc. (XMTR) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: Revenue growth 36.8% YoY
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 36.8% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 510. Best Buy Co., Inc. (BBY) -- [WATCH] 2 signals, strength 1.60
+## 497. Best Buy Co., Inc. (BBY) -- [WATCH] 2 signals, strength 1.60
 - **Fundamentals**: EPS growth 131.7% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 131.7% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 8 sell/strongSell vs. 2 last month
 
-## 511. Peloton Interactive, Inc. (PTON) -- [WATCH] 2 signals, strength 1.60
+## 498. BBB Foods Inc. (TBBB) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: Revenue growth 36.9% YoY
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 36.9% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 499. Stanley Black & Decker, Inc. (SWK) -- [WATCH] 2 signals, strength 1.60
+- **Technical**: Price above rising 50/200-day MAs
+- **Fundamentals**: EPS growth 93.5% YoY
+- **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +1.00 = EPS growth 93.5% YoY {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 500. Koninklijke Philips N.V. NY Registry Shares (PHG) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: EPS growth 522.0% YoY
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 522.0% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 501. Peloton Interactive, Inc. (PTON) -- [WATCH] 2 signals, strength 1.60
 - **Fundamentals**: EPS growth 466.9% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 466.9% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 512. Certara, Inc. (CERT) -- [WATCH] 2 signals, strength 1.60
+## 502. Franklin Templeton, Inc. (BEN) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: EPS growth 106.1% YoY
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 106.1% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 503. TIC Solutions, Inc. (TIC) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: Revenue growth 72.9% YoY
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 72.9% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -5.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 504. Certara, Inc. (CERT) -- [WATCH] 2 signals, strength 1.60
 - **Technical**: Price above rising 50/200-day MAs
 - **Fundamentals**: EPS growth 285.3% YoY
 - **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +1.00 = EPS growth 285.3% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -16.1% despite 285.3% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 513. Waste Connections, Inc. (WCN) -- [WATCH] 2 signals, strength 1.60
-- **Fundamentals**: EPS growth 85.4% YoY
+## 505. V.F. Corporation (VFC) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: EPS growth 313.6% YoY
 - **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 85.4% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 313.6% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 514. Rambus, Inc. (RMBS) -- [WATCH] 2 signals, strength 1.60
+## 506. Xometry, Inc. (XMTR) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: Revenue growth 36.8% YoY
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 36.8% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 507. Tetra Tech, Inc. (TTEK) -- [WATCH] 2 signals, strength 1.60
+- **Fundamentals**: EPS growth 80.8% YoY
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 80.8% YoY {+1.00} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 508. Rambus, Inc. (RMBS) -- [WATCH] 2 signals, strength 1.60
 - **Fundamentals**: Revenue growth 17.3% YoY; EPS growth 15.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 8.20, ROE 18.9%, Net margin 33.4%)
 - **Technical**: Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +1.53 = Quality checklist passed (D/E 0.00, Current ratio 8.20, ROE 18.9%, Net margin 33.4%) {+1.00} ;; Revenue growth 17.3% YoY {+0.35} ;; EPS growth 15.2% YoY {+0.18} || Technical +0.07 = Outperforming S&P 500 by 1.0pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 515. Packaging Corporation of America (PKG) -- [WATCH] 2 signals, strength 1.59
+## 509. Packaging Corporation of America (PKG) -- [WATCH] 2 signals, strength 1.59
 - **Fundamentals**: Revenue growth 12.0% YoY; Quality checklist passed (D/E 0.86, Current ratio 3.17, ROE 15.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.0pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = Quality checklist passed (D/E 0.86, Current ratio 3.17, ROE 15.6%) {+0.75} ;; Revenue growth 12.0% YoY {+0.24} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.0pts (20d) {+0.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 516. Boston Scientific Corporation (BSX) -- [WATCH] 2 signals, strength 1.58
+## 510. Boston Scientific Corporation (BSX) -- [WATCH] 2 signals, strength 1.58
 - **Fundamentals**: EPS growth 26.2% YoY; Quality checklist passed (D/E 0.47, Current ratio 1.62, Net margin 16.6%)
 - **Technical**: Outperforming S&P 500 by 3.9pts (20d)
 - **Score breakdown**: Fundamentals +1.32 = EPS growth 26.2% YoY {+0.88} ;; Quality checklist passed (D/E 0.47, Current ratio 1.62, Net margin 16.6%) {+0.45} || Technical +0.26 = Outperforming S&P 500 by 3.9pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 517. PROCEPT BioRobotics Corporation (PRCT) -- [WATCH] 2 signals, strength 1.58
+## 511. PROCEPT BioRobotics Corporation (PRCT) -- [WATCH] 2 signals, strength 1.58
 - **Fundamentals**: Revenue growth 17.5% YoY
 - **Technical**: Outperforming S&P 500 by 23.7pts (20d)
 - **Score breakdown**: Fundamentals +0.58 = Revenue growth 17.5% YoY {+0.58} || Technical +1.00 = Outperforming S&P 500 by 23.7pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -32.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 518. Domino's Pizza Inc (DPZ) -- [WATCH] 2 signals, strength 1.58
+## 512. Domino's Pizza Inc (DPZ) -- [WATCH] 2 signals, strength 1.58
 - **Fundamentals**: Quality checklist passed (Current ratio 1.65, ROE 31.9%, Net margin 12.0%)
 - **Technical**: Outperforming S&P 500 by 12.5pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (Current ratio 1.65, ROE 31.9%, Net margin 12.0%) {+0.75} || Technical +0.83 = Outperforming S&P 500 by 12.5pts (20d) {+0.83}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 519. The Baldwin Insurance Group, Inc. (BWIN) -- [WATCH] 2 signals, strength 1.58
+## 513. The Baldwin Insurance Group, Inc. (BWIN) -- [WATCH] 2 signals, strength 1.58
 - **Fundamentals**: Revenue growth 24.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.0pts (20d)
 - **Score breakdown**: Fundamentals +0.82 = Revenue growth 24.6% YoY {+0.82} || Technical +0.76 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.0pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -6.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 520. Global Payments Inc. (GPN) -- [WATCH] 2 signals, strength 1.58
+## 514. Global Payments Inc. (GPN) -- [WATCH] 2 signals, strength 1.58
 - **Fundamentals**: Revenue growth 29.3% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.98 = Revenue growth 29.3% YoY {+0.98} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -11.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 521. SFL Corporation Ltd (SFL) -- [WATCH] 2 signals, strength 1.58
+## 515. SFL Corporation Ltd (SFL) -- [WATCH] 2 signals, strength 1.58
 - **Fundamentals**: EPS growth 304.0% YoY
 - **Technical**: Outperforming S&P 500 by 8.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 304.0% YoY {+1.00} || Technical +0.58 = Outperforming S&P 500 by 8.6pts (20d) {+0.58}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 522. H&R Block, Inc. (HRB) -- [WATCH] 2 signals, strength 1.57
+## 516. H&R Block, Inc. (HRB) -- [WATCH] 2 signals, strength 1.57
 - **Fundamentals**: EPS growth 22.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = EPS growth 22.6% YoY {+0.75} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.6pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 523. Progressive Corporation (The) (PGR) -- [WATCH] 2 signals, strength 1.57
+## 517. Progressive Corporation (The) (PGR) -- [WATCH] 2 signals, strength 1.57
 - **Fundamentals**: Quality checklist passed (D/E 0.23, ROE 35.4%, Net margin 12.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.5pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.23, ROE 35.4%, Net margin 12.7%) {+0.75} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.5pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 524. Kimco Realty Corporation (HC) (KIM) -- [WATCH] 2 signals, strength 1.57
+## 518. Kimco Realty Corporation (HC) (KIM) -- [WATCH] 2 signals, strength 1.57
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.0pts (20d)
 - **Fundamentals**: EPS growth 25.6% YoY
 - **Score breakdown**: Technical +0.72 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.0pts (20d) {+0.12} || Fundamentals +0.85 = EPS growth 25.6% YoY {+0.85}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 525. EagleRock Land, LLC Class A shares representing limited liability company interests (EROK) -- [WATCH] 2 signals, strength 1.57
+## 519. EagleRock Land, LLC Class A shares representing limited liability company interests (EROK) -- [WATCH] 2 signals, strength 1.57
 - **Fundamentals**: Revenue growth 74.0% YoY
 - **Technical**: Outperforming S&P 500 by 8.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 74.0% YoY {+1.00} || Technical +0.57 = Outperforming S&P 500 by 8.5pts (20d) {+0.57}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 526. Church & Dwight Company, Inc. (CHD) -- [WATCH] 2 signals, strength 1.57
+## 520. Church & Dwight Company, Inc. (CHD) -- [WATCH] 2 signals, strength 1.57
 - **Fundamentals**: Quality checklist passed (D/E 0.55, ROE 18.2%, Net margin 12.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.55, ROE 18.2%, Net margin 12.4%) {+0.75} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.4pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 527. Vistra Corp. (VST) -- [WATCH] 2 signals, strength 1.56
+## 521. Vistra Corp. (VST) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: Revenue growth 22.8% YoY; EPS growth 140.4% YoY
 - **Technical**: Outperforming S&P 500 by 1.6pts (20d)
 - **Score breakdown**: Fundamentals +1.46 = EPS growth 140.4% YoY {+1.00} ;; Revenue growth 22.8% YoY {+0.46} || Technical +0.11 = Outperforming S&P 500 by 1.6pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 528. Waystar Holding Corp. (WAY) -- [WATCH] 2 signals, strength 1.56
+## 522. Waystar Holding Corp. (WAY) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: Revenue growth 21.4% YoY; EPS growth 11.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +0.95 = Revenue growth 21.4% YoY {+0.71} ;; EPS growth 11.9% YoY {+0.24} || Technical +0.61 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.3pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 529. American Tower Corporation (REIT) (AMT) -- [WATCH] 2 signals, strength 1.56
+## 523. American Tower Corporation (REIT) (AMT) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: EPS growth 13.2% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.6pts (20d)
 - **Score breakdown**: Fundamentals +0.44 = EPS growth 13.2% YoY {+0.44} || Technical +1.12 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 2.6pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 530. D/B/A Compass Diversified Holdings Shares of Beneficial Interest (CODI) -- [WATCH] 2 signals, strength 1.56
-- **Fundamentals**: Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.0pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month {+0.20} || Technical +1.36 = Outperforming S&P 500 by 19.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 531. Synchrony Financial (SYF) -- [WATCH] 2 signals, strength 1.56
+## 524. Synchrony Financial (SYF) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: Revenue growth 20.5% YoY; Quality checklist passed (D/E 0.91, ROE 20.0%, Net margin 14.1%)
 - **Technical**: RSI oversold (27.0)
 - **Score breakdown**: Fundamentals +1.16 = Quality checklist passed (D/E 0.91, ROE 20.0%, Net margin 14.1%) {+0.75} ;; Revenue growth 20.5% YoY {+0.41} || Technical +0.40 = RSI oversold (27.0) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 532. Target Hospitality Corp. (TH) -- [WATCH] 2 signals, strength 1.56
+## 525. Target Hospitality Corp. (TH) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: Revenue growth 19.9% YoY
 - **Technical**: Outperforming S&P 500 by 13.4pts (20d)
 - **Score breakdown**: Fundamentals +0.66 = Revenue growth 19.9% YoY {+0.66} || Technical +0.90 = Outperforming S&P 500 by 13.4pts (20d) {+0.90}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -12.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 533. Ryman Hospitality Properties, Inc. (REIT) (RHP) -- [WATCH] 2 signals, strength 1.56
+## 526. Ryman Hospitality Properties, Inc. (REIT) (RHP) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: Revenue growth 12.9% YoY; EPS growth 10.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.7pts (20d)
 - **Score breakdown**: Fundamentals +0.65 = Revenue growth 12.9% YoY {+0.43} ;; EPS growth 10.9% YoY {+0.22} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.7pts (20d) {+0.31}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 534. Workiva Inc. (WK) -- [WATCH] 2 signals, strength 1.56
+## 527. Workiva Inc. (WK) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: Revenue growth 18.8% YoY; EPS growth 622.5% YoY
 - **Technical**: Outperforming S&P 500 by 2.7pts (20d)
 - **Score breakdown**: Fundamentals +1.38 = EPS growth 622.5% YoY {+1.00} ;; Revenue growth 18.8% YoY {+0.38} || Technical +0.18 = Outperforming S&P 500 by 2.7pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 535. Waste Management, Inc. (WM) -- [WATCH] 2 signals, strength 1.56
+## 528. Waste Management, Inc. (WM) -- [WATCH] 2 signals, strength 1.56
 - **Fundamentals**: EPS growth 20.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.1pts (20d)
 - **Score breakdown**: Fundamentals +0.67 = EPS growth 20.1% YoY {+0.67} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.1pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 536. BrightSpire Capital, Inc. (BRSP) -- [WATCH] 2 signals, strength 1.55
+## 529. BrightSpire Capital, Inc. (BRSP) -- [WATCH] 2 signals, strength 1.55
 - **Fundamentals**: Revenue growth 22.1% YoY; EPS growth 4925.0% YoY
 - **Technical**: Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +1.44 = EPS growth 4925.0% YoY {+1.00} ;; Revenue growth 22.1% YoY {+0.44} || Technical +0.11 = Outperforming S&P 500 by 1.7pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 537. lululemon athletica inc. (LULU) -- [WATCH] 2 signals, strength 1.55
-- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.26, ROE 29.7%, Net margin 12.8%)
-- **Technical**: Volume spike (2.8x average)
-- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.00, Current ratio 2.26, ROE 29.7%, Net margin 12.8%) {+1.00} || Technical +0.55 = Volume spike (2.8x average) {+0.55}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled in 1d (2026-12-09) -- gap risk on a swing hold
-
-## 538. Camden Property Trust (CPT) -- [WATCH] 2 signals, strength 1.55
+## 530. Camden Property Trust (CPT) -- [WATCH] 2 signals, strength 1.55
 - **Fundamentals**: EPS growth 332.9% YoY; Quality checklist passed (D/E 0.89, ROE 26.7%, Net margin 71.9%)
 - **Technical**: Outperforming S&P 500 by 1.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 332.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.89, ROE 26.7%, Net margin 71.9%) {+0.45} || Technical +0.10 = Outperforming S&P 500 by 1.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 539. Halozyme Therapeutics, Inc. (HALO) -- [WATCH] 2 signals, strength 1.55
+## 531. Halozyme Therapeutics, Inc. (HALO) -- [WATCH] 2 signals, strength 1.55
 - **Fundamentals**: Revenue growth 45.0% YoY; Quality checklist passed (Current ratio 4.66, ROE 180.6%, Net margin 26.9%)
 - **Technical**: Outperforming S&P 500 by 1.5pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 45.0% YoY {+1.00} ;; Quality checklist passed (Current ratio 4.66, ROE 180.6%, Net margin 26.9%) {+0.45} || Technical +0.10 = Outperforming S&P 500 by 1.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 540. McKesson Corporation (MCK) -- [WATCH] 2 signals, strength 1.55
+## 532. McKesson Corporation (MCK) -- [WATCH] 2 signals, strength 1.55
 - **Fundamentals**: EPS growth 21.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +0.70 = EPS growth 21.0% YoY {+0.70} || Technical +0.85 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.2pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 541. Amphastar Pharmaceuticals, Inc. (AMPH) -- [WATCH] 2 signals, strength 1.54
+## 533. Amphastar Pharmaceuticals, Inc. (AMPH) -- [WATCH] 2 signals, strength 1.54
 - **Fundamentals**: Quality checklist passed (D/E 0.77, Current ratio 4.02, Net margin 13.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.77, Current ratio 4.02, Net margin 13.3%) {+0.75} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 542. Curbline Properties Corp. (CURB) -- [WATCH] 2 signals, strength 1.54
+## 534. Curbline Properties Corp. (CURB) -- [WATCH] 2 signals, strength 1.54
 - **Fundamentals**: Revenue growth 50.6% YoY; Quality checklist passed (D/E 0.22, Current ratio 2.51, Net margin 11.1%)
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Revenue growth 50.6% YoY {+1.00} ;; Quality checklist passed (D/E 0.22, Current ratio 2.51, Net margin 11.1%) {+0.45} || Technical +0.09 = Outperforming S&P 500 by 1.4pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 543. TXNM Energy, Inc. (TXNM) -- [WATCH] 2 signals, strength 1.54
+## 535. TXNM Energy, Inc. (TXNM) -- [WATCH] 2 signals, strength 1.54
 - **Fundamentals**: EPS growth 21.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.3pts (20d)
 - **Score breakdown**: Fundamentals +0.73 = EPS growth 21.9% YoY {+0.73} || Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.3pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 544. Vistance Networks, Inc. (VISN) -- [WATCH] 2 signals, strength 1.54
+## 536. Vistance Networks, Inc. (VISN) -- [WATCH] 2 signals, strength 1.54
 - **Fundamentals**: EPS growth 1063.8% YoY; Quality checklist passed (Current ratio 3.88, ROE 219.6%, Net margin 615.0%)
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 1063.8% YoY {+1.00} ;; Quality checklist passed (Current ratio 3.88, ROE 219.6%, Net margin 615.0%) {+0.45} || Technical +0.09 = Outperforming S&P 500 by 1.3pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 3 sell/strongSell vs. 0 last month
 
-## 545. Ecolab Inc. (ECL) -- [WATCH] 2 signals, strength 1.54
+## 537. Ecolab Inc. (ECL) -- [WATCH] 2 signals, strength 1.54
 - **Fundamentals**: Quality checklist passed (D/E 0.84, ROE 20.7%, Net margin 12.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.84, ROE 20.7%, Net margin 12.0%) {+0.75} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.7pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 546. CareTrust REIT, Inc. (CTRE) -- [WATCH] 2 signals, strength 1.54
+## 538. CareTrust REIT, Inc. (CTRE) -- [WATCH] 2 signals, strength 1.54
 - **Fundamentals**: Revenue growth 43.6% YoY; EPS growth 17.6% YoY
 - **Technical**: Outperforming S&P 500 by 2.7pts (20d)
 - **Score breakdown**: Fundamentals +1.35 = Revenue growth 43.6% YoY {+1.00} ;; EPS growth 17.6% YoY {+0.35} || Technical +0.18 = Outperforming S&P 500 by 2.7pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 547. Watsco, Inc. (WSO) -- [WATCH] 2 signals, strength 1.53
+## 539. Watsco, Inc. (WSO) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Quality checklist passed (D/E 0.01, Current ratio 4.12, ROE 16.2%); Analyst sentiment improving: 6 buy/strongBuy vs. 2 last month
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = Analyst sentiment improving: 6 buy/strongBuy vs. 2 last month {+1.00} ;; Quality checklist passed (D/E 0.01, Current ratio 4.12, ROE 16.2%) {+0.45} || Technical +0.08 = Outperforming S&P 500 by 1.3pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 548. Dominion Energy, Inc. (D) -- [WATCH] 2 signals, strength 1.53
+## 540. Dominion Energy, Inc. (D) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Revenue growth 23.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +0.77 = Revenue growth 23.2% YoY {+0.77} || Technical +0.76 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.1pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 549. Ethos Technologies Inc. (LIFE) -- [WATCH] 2 signals, strength 1.53
+## 541. Ethos Technologies Inc. (LIFE) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Revenue growth 190.9% YoY
 - **Technical**: Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 190.9% YoY {+1.00} || Technical +0.53 = Outperforming S&P 500 by 8.0pts (20d) {+0.53}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -401.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 550. Sony Group Corporation American Depositary Shares (SONY) -- [WATCH] 2 signals, strength 1.53
+## 542. Sony Group Corporation American Depositary Shares (SONY) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: EPS growth 28.0% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.93 = EPS growth 28.0% YoY {+0.93} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 551. Sprout Social, Inc (SPT) -- [WATCH] 2 signals, strength 1.53
+## 543. Sprout Social, Inc (SPT) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Revenue growth 10.7% YoY
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.8pts (20d)
 - **Score breakdown**: Fundamentals +0.36 = Revenue growth 10.7% YoY {+0.36} || Technical +1.18 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 4.8pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -5.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 552. Wabash National Corporation (WNC) -- [WATCH] 2 signals, strength 1.53
+## 544. Wabash National Corporation (WNC) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: EPS growth 31.1% YoY
 - **Technical**: Outperforming S&P 500 by 8.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 31.1% YoY {+1.00} || Technical +0.53 = Outperforming S&P 500 by 8.0pts (20d) {+0.53}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -9.1% despite 31.1% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 553. Trex Company, Inc. (TREX) -- [WATCH] 2 signals, strength 1.53
+## 545. Trex Company, Inc. (TREX) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Quality checklist passed (D/E 0.13, ROE 17.6%, Net margin 13.9%); Analyst sentiment improving: 18 buy/strongBuy vs. 17 last month
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.93 = Quality checklist passed (D/E 0.13, ROE 17.6%, Net margin 13.9%) {+0.75} ;; Analyst sentiment improving: 18 buy/strongBuy vs. 17 last month {+0.18} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 554. Westinghouse Air Brake Technologies Corporation (WAB) -- [WATCH] 2 signals, strength 1.53
+## 546. Westinghouse Air Brake Technologies Corporation (WAB) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Revenue growth 13.2% YoY; EPS growth 17.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.4pts (20d)
 - **Score breakdown**: Fundamentals +0.83 = EPS growth 17.0% YoY {+0.57} ;; Revenue growth 13.2% YoY {+0.27} || Technical +0.70 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.4pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 555. Ultragenyx Pharmaceutical Inc. (RARE) -- [WATCH] 2 signals, strength 1.53
+## 547. Ultragenyx Pharmaceutical Inc. (RARE) -- [WATCH] 2 signals, strength 1.53
 - **Fundamentals**: Revenue growth 15.8% YoY
 - **Technical**: Outperforming S&P 500 by 17.2pts (20d)
 - **Score breakdown**: Fundamentals +0.53 = Revenue growth 15.8% YoY {+0.53} || Technical +1.00 = Outperforming S&P 500 by 17.2pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -71.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 556. Backblaze, Inc. (BLZE) -- [WATCH] 2 signals, strength 1.52
+## 548. Backblaze, Inc. (BLZE) -- [WATCH] 2 signals, strength 1.52
 - **Fundamentals**: Revenue growth 16.9% YoY
 - **Technical**: Outperforming S&P 500 by 14.4pts (20d)
 - **Score breakdown**: Fundamentals +0.56 = Revenue growth 16.9% YoY {+0.56} || Technical +0.96 = Outperforming S&P 500 by 14.4pts (20d) {+0.96}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -11.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 557. Kimbell Royalty Partners Common Units Representing Limited Partner Interests (KRP) -- [WATCH] 2 signals, strength 1.52
+## 549. Kimbell Royalty Partners Common Units Representing Limited Partner Interests (KRP) -- [WATCH] 2 signals, strength 1.52
 - **Fundamentals**: EPS growth 350.4% YoY; Quality checklist passed (D/E 0.64, Current ratio 8.64, Net margin 24.4%)
 - **Technical**: Outperforming S&P 500 by 1.1pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 350.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.64, Current ratio 8.64, Net margin 24.4%) {+0.45} || Technical +0.07 = Outperforming S&P 500 by 1.1pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 558. Full Truck Alliance Co. Ltd. American Depositary Shares (each representing 20 Class A (YMM) -- [WATCH] 2 signals, strength 1.52
+## 550. Full Truck Alliance Co. Ltd. American Depositary Shares (each representing 20 Class A (YMM) -- [WATCH] 2 signals, strength 1.52
 - **Fundamentals**: EPS growth 17.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 8.09, Net margin 35.9%)
 - **Technical**: Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +1.11 = Quality checklist passed (D/E 0.00, Current ratio 8.09, Net margin 35.9%) {+0.75} ;; EPS growth 17.8% YoY {+0.36} || Technical +0.41 = Outperforming S&P 500 by 6.2pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 559. Hinge Health, Inc. (HNGE) -- [WATCH] 2 signals, strength 1.52
+## 551. Hinge Health, Inc. (HNGE) -- [WATCH] 2 signals, strength 1.52
 - **Fundamentals**: Quality checklist passed (D/E 0.00, ROE 50.5%, Net margin 21.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, ROE 50.5%, Net margin 21.0%) {+0.75} || Technical +0.77 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.1pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 560. Williams-Sonoma, Inc. (WSM) -- [WATCH] 2 signals, strength 1.52
+## 552. Williams-Sonoma, Inc. (WSM) -- [WATCH] 2 signals, strength 1.52
 - **Fundamentals**: EPS growth 14.7% YoY; Quality checklist passed (D/E 0.00, ROE 58.9%, Net margin 15.0%); Analyst sentiment improving: 15 buy/strongBuy vs. 14 last month
 - **Technical**: RSI oversold (16.3)
 - **Score breakdown**: Fundamentals +1.12 = Quality checklist passed (D/E 0.00, ROE 58.9%, Net margin 15.0%) {+0.75} ;; EPS growth 14.7% YoY {+0.29} ;; Analyst sentiment improving: 15 buy/strongBuy vs. 14 last month {+0.07} || Technical +0.40 = RSI oversold (16.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 561. Unity Software Inc. (U) -- [WATCH] 2 signals, strength 1.51
+## 553. Unity Software Inc. (U) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: Revenue growth 20.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.5pts (20d)
 - **Score breakdown**: Fundamentals +0.70 = Revenue growth 20.9% YoY {+0.70} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.5pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -15.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 562. Tencent Music Entertainment Group American Depositary Shares, each representing two Class A (TME) -- [WATCH] 2 signals, strength 1.51
+## 554. Tencent Music Entertainment Group American Depositary Shares, each representing two Class A (TME) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: Quality checklist passed (D/E 0.05, Current ratio 2.22, Net margin 25.9%)
 - **Technical**: Outperforming S&P 500 by 11.4pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.05, Current ratio 2.22, Net margin 25.9%) {+0.75} || Technical +0.76 = Outperforming S&P 500 by 11.4pts (20d) {+0.76}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 563. TPG Inc. (TPG) -- [WATCH] 2 signals, strength 1.51
+## 555. TPG Inc. (TPG) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: Revenue growth 21.4% YoY; EPS growth 70.3% YoY
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.43 = EPS growth 70.3% YoY {+1.00} ;; Revenue growth 21.4% YoY {+0.43} || Technical +0.08 = Outperforming S&P 500 by 1.3pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 564. Paychex, Inc. (PAYX) -- [WATCH] 2 signals, strength 1.51
+## 556. Paychex, Inc. (PAYX) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: Revenue growth 14.0% YoY; EPS growth 12.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.7pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = Revenue growth 14.0% YoY {+0.47} ;; EPS growth 12.9% YoY {+0.26} || Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.7pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 565. Twenty One Capital, Inc. (XXI) -- [WATCH] 2 signals, strength 1.51
+## 557. Twenty One Capital, Inc. (XXI) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: EPS growth 1672.5% YoY
 - **Technical**: Volume spike (2.6x average)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 1672.5% YoY {+1.00} || Technical +0.51 = Volume spike (2.6x average) {+0.51}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 566. Liberty All-Star Equity Fund (USA) -- [WATCH] 2 signals, strength 1.51
+## 558. Solaris Energy Infrastructure, Inc. (SEI) -- [WATCH] 2 signals, strength 1.51
+- **Fundamentals**: Revenue growth 73.8% YoY
+- **Technical**: Outperforming S&P 500 by 7.6pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 73.8% YoY {+1.00} || Technical +0.51 = Outperforming S&P 500 by 7.6pts (20d) {+0.51}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 559. Liberty All-Star Equity Fund (USA) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: EPS growth 324.2% YoY; Quality checklist passed (D/E 0.00, ROE 22.0%, Net margin 1539.8%)
 - **Technical**: Outperforming S&P 500 by 0.9pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 324.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, ROE 22.0%, Net margin 1539.8%) {+0.45} || Technical +0.06 = Outperforming S&P 500 by 0.9pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 567. Nuveen Municipal Credit Opportunities Fund (NMCO) -- [WATCH] 2 signals, strength 1.51
+## 560. Nuveen Municipal Credit Opportunities Fund (NMCO) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: EPS growth 74.1% YoY
 - **Technical**: Volume spike (2.5x average)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 74.1% YoY {+1.00} || Technical +0.51 = Volume spike (2.5x average) {+0.51}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -45.6% despite 74.1% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 568. TechnipFMC plc Ordinary Share (FTI) -- [WATCH] 2 signals, strength 1.51
+## 561. TechnipFMC plc Ordinary Share (FTI) -- [WATCH] 2 signals, strength 1.51
 - **Fundamentals**: EPS growth 42.4% YoY; Quality checklist passed (D/E 0.16, ROE 38.6%, Net margin 12.0%)
 - **Technical**: Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 42.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.16, ROE 38.6%, Net margin 12.0%) {+0.45} || Technical +0.06 = Outperforming S&P 500 by 0.8pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 569. ManpowerGroup (MAN) -- [WATCH] 2 signals, strength 1.50
+## 562. ManpowerGroup (MAN) -- [WATCH] 2 signals, strength 1.50
 - **Fundamentals**: EPS growth 84.7% YoY
 - **Technical**: Outperforming S&P 500 by 7.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 84.7% YoY {+1.00} || Technical +0.50 = Outperforming S&P 500 by 7.6pts (20d) {+0.50}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 570. SOPHiA GENETICS SA (SOPH) -- [WATCH] 2 signals, strength 1.50
+## 563. SOPHiA GENETICS SA (SOPH) -- [WATCH] 2 signals, strength 1.50
 - **Fundamentals**: Revenue growth 24.1% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.80 = Revenue growth 24.1% YoY {+0.80} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -89.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 571. Solaris Energy Infrastructure, Inc. (SEI) -- [WATCH] 2 signals, strength 1.50
-- **Fundamentals**: Revenue growth 73.8% YoY
-- **Technical**: Outperforming S&P 500 by 7.5pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 73.8% YoY {+1.00} || Technical +0.50 = Outperforming S&P 500 by 7.5pts (20d) {+0.50}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 572. Evergy, Inc. (EVRG) -- [WATCH] 2 signals, strength 1.49
+## 564. Evergy, Inc. (EVRG) -- [WATCH] 2 signals, strength 1.49
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.8pts (20d)
 - **Fundamentals**: EPS growth 23.5% YoY
 - **Score breakdown**: Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.8pts (20d) {+0.11} || Fundamentals +0.78 = EPS growth 23.5% YoY {+0.78}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 573. Mohawk Industries, Inc. (MHK) -- [WATCH] 2 signals, strength 1.49
+## 565. Mohawk Industries, Inc. (MHK) -- [WATCH] 2 signals, strength 1.49
 - **Technical**: Price above rising 50/200-day MAs
 - **Fundamentals**: EPS growth 26.7% YoY
 - **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +0.89 = EPS growth 26.7% YoY {+0.89}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 574. ZTO Express (Cayman) Inc. American Depositary Shares, each representing one Class A ordinary share. (ZTO) -- [WATCH] 2 signals, strength 1.48
+## 566. ZTO Express (Cayman) Inc. American Depositary Shares, each representing one Class A ordinary share. (ZTO) -- [WATCH] 2 signals, strength 1.48
 - **Fundamentals**: Revenue growth 19.4% YoY; EPS growth 21.0% YoY; Quality checklist passed (D/E 0.17, ROE 16.1%, Net margin 18.2%)
 - **Technical**: Outperforming S&P 500 by 1.2pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = Quality checklist passed (D/E 0.17, ROE 16.1%, Net margin 18.2%) {+0.75} ;; EPS growth 21.0% YoY {+0.42} ;; Revenue growth 19.4% YoY {+0.23} || Technical +0.08 = Outperforming S&P 500 by 1.2pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 575. GXO Logistics, Inc. (GXO) -- [WATCH] 2 signals, strength 1.48
+## 567. GXO Logistics, Inc. (GXO) -- [WATCH] 2 signals, strength 1.48
 - **Fundamentals**: EPS growth 54.0% YoY
 - **Technical**: Outperforming S&P 500 by 7.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 54.0% YoY {+1.00} || Technical +0.48 = Outperforming S&P 500 by 7.2pts (20d) {+0.48}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 576. Avita Medical, Inc. (RCEL) -- [WATCH] 2 signals, strength 1.48
+## 568. Avita Medical, Inc. (RCEL) -- [WATCH] 2 signals, strength 1.48
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.8pts (20d)
 - **Fundamentals**: Revenue growth 17.0% YoY; Analyst sentiment improving: 8 buy/strongBuy vs. 8 last month
 - **Score breakdown**: Technical +0.79 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.8pts (20d) {+0.19} || Fundamentals +0.69 = Revenue growth 17.0% YoY {+0.57} ;; Analyst sentiment improving: 8 buy/strongBuy vs. 8 last month {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -42.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 577. Interactive Brokers Group, Inc. (IBKR) -- [WATCH] 2 signals, strength 1.48
+## 569. Interactive Brokers Group, Inc. (IBKR) -- [WATCH] 2 signals, strength 1.48
 - **Fundamentals**: Revenue growth 15.9% YoY; EPS growth 25.7% YoY
 - **Technical**: Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.18 = EPS growth 25.7% YoY {+0.86} ;; Revenue growth 15.9% YoY {+0.32} || Technical +0.30 = Outperforming S&P 500 by 4.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 578. J.B. Hunt Transport Services, Inc. (JBHT) -- [WATCH] 2 signals, strength 1.47
+## 570. J.B. Hunt Transport Services, Inc. (JBHT) -- [WATCH] 2 signals, strength 1.47
 - **Fundamentals**: Revenue growth 10.6% YoY; EPS growth 23.1% YoY
 - **Technical**: Outperforming S&P 500 by 7.4pts (20d)
 - **Score breakdown**: Fundamentals +0.98 = EPS growth 23.1% YoY {+0.77} ;; Revenue growth 10.6% YoY {+0.21} || Technical +0.49 = Outperforming S&P 500 by 7.4pts (20d) {+0.49}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 579. Amplify Energy Corp. (AMPY) -- [WATCH] 2 signals, strength 1.47
+## 571. Amplify Energy Corp. (AMPY) -- [WATCH] 2 signals, strength 1.47
 - **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.25, Net margin 12.5%)
 - **Technical**: RSI oversold (25.6); Outperforming S&P 500 by 7.2pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 2.25, Net margin 12.5%) {+0.75} || Technical +0.72 = Outperforming S&P 500 by 7.2pts (20d) {+0.48} ;; RSI oversold (25.6) {+0.24}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 580. Realty Income Corporation (O) -- [WATCH] 2 signals, strength 1.47
+## 572. Realty Income Corporation (O) -- [WATCH] 2 signals, strength 1.47
 - **Fundamentals**: Revenue growth 10.8% YoY; EPS growth 35.3% YoY
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +1.22 = EPS growth 35.3% YoY {+1.00} ;; Revenue growth 10.8% YoY {+0.22} || Technical +0.25 = Outperforming S&P 500 by 3.8pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 581. STAAR Surgical Company (STAA) -- [WATCH] 2 signals, strength 1.47
+## 573. STAAR Surgical Company (STAA) -- [WATCH] 2 signals, strength 1.47
 - **Fundamentals**: Revenue growth 42.4% YoY
 - **Technical**: Outperforming S&P 500 by 7.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 42.4% YoY {+1.00} || Technical +0.47 = Outperforming S&P 500 by 7.0pts (20d) {+0.47}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 582. NPK International Inc. (NPKI) -- [WATCH] 2 signals, strength 1.46
+## 574. NPK International Inc. (NPKI) -- [WATCH] 2 signals, strength 1.46
 - **Fundamentals**: Revenue growth 18.8% YoY; EPS growth 31.3% YoY
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.38 = EPS growth 31.3% YoY {+1.00} ;; Revenue growth 18.8% YoY {+0.38} || Technical +0.09 = Outperforming S&P 500 by 1.3pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 583. Thermo Fisher Scientific Inc (TMO) -- [WATCH] 2 signals, strength 1.46
+## 575. Thermo Fisher Scientific Inc (TMO) -- [WATCH] 2 signals, strength 1.46
 - **Fundamentals**: Quality checklist passed (D/E 0.74, Current ratio 1.89, Net margin 14.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.7pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.74, Current ratio 1.89, Net margin 14.9%) {+0.75} || Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.7pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 584. Atmus Filtration Technologies Inc. (ATMU) -- [WATCH] 2 signals, strength 1.45
+## 576. Atmus Filtration Technologies Inc. (ATMU) -- [WATCH] 2 signals, strength 1.45
 - **Fundamentals**: Revenue growth 13.8% YoY; EPS growth 12.4% YoY; Quality checklist passed (Current ratio 2.42, ROE 50.7%, Net margin 11.3%)
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.17 = Quality checklist passed (Current ratio 2.42, ROE 50.7%, Net margin 11.3%) {+0.75} ;; Revenue growth 13.8% YoY {+0.28} ;; EPS growth 12.4% YoY {+0.15} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 585. Chipotle Mexican Grill, Inc. (CMG) -- [WATCH] 2 signals, strength 1.45
+## 577. Chipotle Mexican Grill, Inc. (CMG) -- [WATCH] 2 signals, strength 1.45
 - **Fundamentals**: Quality checklist passed (D/E 0.00, ROE 55.7%, Net margin 10.8%)
 - **Technical**: Outperforming S&P 500 by 10.5pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, ROE 55.7%, Net margin 10.8%) {+0.75} || Technical +0.70 = Outperforming S&P 500 by 10.5pts (20d) {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 586. Weatherford International Corp (WFRD) -- [WATCH] 2 signals, strength 1.45
+## 578. Weatherford International Corp (WFRD) -- [WATCH] 2 signals, strength 1.45
 - **Fundamentals**: Quality checklist passed (D/E 0.87, Current ratio 2.19, ROE 22.5%)
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.87, Current ratio 2.19, ROE 22.5%) {+0.75} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 587. Procore Technologies, Inc. (PCOR) -- [WATCH] 2 signals, strength 1.45
+## 579. Procore Technologies, Inc. (PCOR) -- [WATCH] 2 signals, strength 1.45
 - **Fundamentals**: Revenue growth 16.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.5pts (20d)
 - **Score breakdown**: Fundamentals +0.55 = Revenue growth 16.5% YoY {+0.55} || Technical +0.90 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 588. Essential Properties Realty Trust, Inc. (EPRT) -- [WATCH] 2 signals, strength 1.45
+## 580. Essential Properties Realty Trust, Inc. (EPRT) -- [WATCH] 2 signals, strength 1.45
 - **Fundamentals**: Revenue growth 20.4% YoY; Quality checklist passed (D/E 0.60, Current ratio 2.36, Net margin 41.0%)
 - **Technical**: Outperforming S&P 500 by 4.3pts (20d)
 - **Score breakdown**: Fundamentals +1.16 = Quality checklist passed (D/E 0.60, Current ratio 2.36, Net margin 41.0%) {+0.75} ;; Revenue growth 20.4% YoY {+0.41} || Technical +0.29 = Outperforming S&P 500 by 4.3pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 589. Blackstone Inc. (BX) -- [WATCH] 2 signals, strength 1.44
+## 581. Blackstone Inc. (BX) -- [WATCH] 2 signals, strength 1.44
 - **Fundamentals**: Revenue growth 22.1% YoY; EPS growth 28.7% YoY
 - **Technical**: Outperforming S&P 500 by 0.7pts (20d)
 - **Score breakdown**: Fundamentals +1.40 = EPS growth 28.7% YoY {+0.96} ;; Revenue growth 22.1% YoY {+0.44} || Technical +0.05 = Outperforming S&P 500 by 0.7pts (20d) {+0.05}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 590. Essent Group Ltd. (ESNT) -- [WATCH] 2 signals, strength 1.44
+## 582. Essent Group Ltd. (ESNT) -- [WATCH] 2 signals, strength 1.44
 - **Fundamentals**: Quality checklist passed (D/E 0.09, Current ratio 2.77, Net margin 49.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.09, Current ratio 2.77, Net margin 49.1%) {+0.75} || Technical +0.69 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.2pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 591. Cardinal Health, Inc. (CAH) -- [WATCH] 2 signals, strength 1.44
+## 583. Cardinal Health, Inc. (CAH) -- [WATCH] 2 signals, strength 1.44
 - **Fundamentals**: Revenue growth 10.0% YoY; EPS growth 16.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.0pts (20d)
 - **Score breakdown**: Fundamentals +0.76 = EPS growth 16.8% YoY {+0.56} ;; Revenue growth 10.0% YoY {+0.20} || Technical +0.68 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.0pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 592. Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share) (FMS) -- [WATCH] 2 signals, strength 1.43
+## 584. Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share) (FMS) -- [WATCH] 2 signals, strength 1.43
 - **Fundamentals**: EPS growth 22.0% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.73 = EPS growth 22.0% YoY {+0.73} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 593. DBA Sempra (SRE) -- [WATCH] 2 signals, strength 1.43
+## 585. DBA Sempra (SRE) -- [WATCH] 2 signals, strength 1.43
 - **Fundamentals**: EPS growth 40.7% YoY
 - **Technical**: Outperforming S&P 500 by 6.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 40.7% YoY {+1.00} || Technical +0.43 = Outperforming S&P 500 by 6.4pts (20d) {+0.43}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 594. Agenus Inc. (AGEN) -- [WATCH] 2 signals, strength 1.43
+## 586. Agenus Inc. (AGEN) -- [WATCH] 2 signals, strength 1.43
 - **Fundamentals**: Revenue growth 25.4% YoY; Quality checklist passed (D/E 0.41, ROE 76.6%, Net margin 22.1%)
 - **Technical**: Outperforming S&P 500 by 1.9pts (20d)
 - **Score breakdown**: Fundamentals +1.30 = Revenue growth 25.4% YoY {+0.85} ;; Quality checklist passed (D/E 0.41, ROE 76.6%, Net margin 22.1%) {+0.45} || Technical +0.13 = Outperforming S&P 500 by 1.9pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 595. Axis Capital Holdings Limited (AXS) -- [WATCH] 2 signals, strength 1.42
+## 587. Axis Capital Holdings Limited (AXS) -- [WATCH] 2 signals, strength 1.42
 - **Fundamentals**: Quality checklist passed (D/E 0.21, ROE 15.8%, Net margin 14.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.21, ROE 15.8%, Net margin 14.6%) {+0.75} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.8pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 596. Inter & Co. Inc. (INTR) -- [WATCH] 2 signals, strength 1.42
+## 588. Inter & Co. Inc. (INTR) -- [WATCH] 2 signals, strength 1.42
 - **Fundamentals**: EPS growth 32.1% YoY
 - **Technical**: Outperforming S&P 500 by 6.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 32.1% YoY {+1.00} || Technical +0.42 = Outperforming S&P 500 by 6.3pts (20d) {+0.42}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 597. Graco Inc. (GGG) -- [WATCH] 2 signals, strength 1.42
+## 589. Graco Inc. (GGG) -- [WATCH] 2 signals, strength 1.42
 - **Fundamentals**: Quality checklist passed (D/E 0.01, Current ratio 3.15, ROE 19.9%, Net margin 22.4%)
 - **Technical**: Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.01, Current ratio 3.15, ROE 19.9%, Net margin 22.4%) {+1.00} || Technical +0.42 = Outperforming S&P 500 by 6.2pts (20d) {+0.42}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 598. Snowflake Inc. (SNOW) -- [WATCH] 2 signals, strength 1.41
+## 590. Snowflake Inc. (SNOW) -- [WATCH] 2 signals, strength 1.41
 - **Fundamentals**: Revenue growth 35.8% YoY
 - **Technical**: Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.8% YoY {+1.00} || Technical +0.41 = Outperforming S&P 500 by 6.2pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -17.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 599. MGM Resorts International (MGM) -- [WATCH] 2 signals, strength 1.41
+## 591. MGM Resorts International (MGM) -- [WATCH] 2 signals, strength 1.41
 - **Technical**: Outperforming S&P 500 by 6.2pts (20d)
 - **Fundamentals**: EPS growth 1430.6% YoY
 - **Score breakdown**: Technical +0.41 = Outperforming S&P 500 by 6.2pts (20d) {+0.41} || Fundamentals +1.00 = EPS growth 1430.6% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 600. The Hershey Company (HSY) -- [WATCH] 2 signals, strength 1.41
+## 592. The Hershey Company (HSY) -- [WATCH] 2 signals, strength 1.41
 - **Fundamentals**: EPS growth 21.5% YoY
 - **Technical**: Outperforming S&P 500 by 10.5pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = EPS growth 21.5% YoY {+0.72} || Technical +0.70 = Outperforming S&P 500 by 10.5pts (20d) {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 601. Varonis Systems, Inc. (VRNS) -- [WATCH] 2 signals, strength 1.41
+## 593. Varonis Systems, Inc. (VRNS) -- [WATCH] 2 signals, strength 1.41
 - **Fundamentals**: Revenue growth 17.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +0.59 = Revenue growth 17.6% YoY {+0.59} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.6pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -21.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 602. Granite Ridge Resources, Inc. (GRNT) -- [WATCH] 2 signals, strength 1.41
+## 594. Granite Ridge Resources, Inc. (GRNT) -- [WATCH] 2 signals, strength 1.41
 - **Fundamentals**: Revenue growth 24.2% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.81 = Revenue growth 24.2% YoY {+0.81} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -9.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 603. Ridgepost Capital, Inc. (RPC) -- [WATCH] 2 signals, strength 1.41
+## 595. Ridgepost Capital, Inc. (RPC) -- [WATCH] 2 signals, strength 1.41
 - **Fundamentals**: EPS growth 133.6% YoY
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 133.6% YoY {+1.00} || Technical +0.41 = Outperforming S&P 500 by 6.1pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 604. Tanger Inc. (SKT) -- [WATCH] 2 signals, strength 1.41
+## 596. Tanger Inc. (SKT) -- [WATCH] 2 signals, strength 1.41
 - **Fundamentals**: Revenue growth 11.2% YoY; EPS growth 17.5% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.81 = EPS growth 17.5% YoY {+0.58} ;; Revenue growth 11.2% YoY {+0.22} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 605. MDA Space Ltd. (MDA) -- [WATCH] 2 signals, strength 1.40
+## 597. MDA Space Ltd. (MDA) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 32.4% YoY
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 32.4% YoY {+1.00} || Technical +0.40 = Outperforming S&P 500 by 6.1pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 606. Aquestive Therapeutics, Inc. (AQST) -- [WATCH] 2 signals, strength 1.40
+## 598. Aquestive Therapeutics, Inc. (AQST) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 12.5% YoY
 - **Technical**: Outperforming S&P 500 by 14.8pts (20d)
 - **Score breakdown**: Fundamentals +0.42 = Revenue growth 12.5% YoY {+0.42} || Technical +0.99 = Outperforming S&P 500 by 14.8pts (20d) {+0.99}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -162.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 607. ADMA Biologics Inc (ADMA) -- [WATCH] 2 signals, strength 1.40
+## 599. ADMA Biologics Inc (ADMA) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Quality checklist passed (D/E 0.15, Current ratio 6.71, ROE 42.6%, Net margin 35.1%)
 - **Technical**: Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.15, Current ratio 6.71, ROE 42.6%, Net margin 35.1%) {+1.00} || Technical +0.40 = Outperforming S&P 500 by 6.0pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 608. Trustmark Corporation (TRMK) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 75.5% YoY
-- **Technical**: RSI oversold (19.0)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 75.5% YoY {+1.00} || Technical +0.40 = RSI oversold (19.0) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 3 sell/strongSell vs. 0 last month
-
-## 609. Pershing Square Inc. (PS) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 61.5% YoY
-- **Technical**: RSI oversold (29.3)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 61.5% YoY {+1.00} || Technical +0.40 = RSI oversold (29.3) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -21.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 610. Prosperity Bancshares, Inc. (PB) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 32.4% YoY
-- **Technical**: RSI oversold (22.1)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 32.4% YoY {+1.00} || Technical +0.40 = RSI oversold (22.1) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 611. Webull Corporation - Class A (BULL) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 48.8% YoY
-- **Technical**: RSI oversold (26.2)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.8% YoY {+1.00} || Technical +0.40 = RSI oversold (26.2) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 612. Commerce Bancshares, Inc. (CBSH) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 41.3% YoY
-- **Technical**: RSI oversold (15.4)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 41.3% YoY {+1.00} || Technical +0.40 = RSI oversold (15.4) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 613. Huntington Bancshares Incorporated (HBAN) -- [WATCH] 2 signals, strength 1.40
+## 600. Huntington Bancshares Incorporated (HBAN) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 59.0% YoY
 - **Technical**: RSI oversold (28.3)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 59.0% YoY {+1.00} || Technical +0.40 = RSI oversold (28.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 614. Clover Health Investments, Corp. (CLOV) -- [WATCH] 2 signals, strength 1.40
+## 601. Beacon Financial Corporation (BBT) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: EPS growth 192.0% YoY
+- **Technical**: RSI oversold (28.6)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 192.0% YoY {+1.00} || Technical +0.40 = RSI oversold (28.6) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 602. Clover Health Investments, Corp. (CLOV) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 54.5% YoY
 - **Technical**: RSI oversold (27.8)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 54.5% YoY {+1.00} || Technical +0.40 = RSI oversold (27.8) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 615. Home BancShares, Inc. (HOMB) -- [WATCH] 2 signals, strength 1.40
+## 603. Home BancShares, Inc. (HOMB) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 51.1% YoY
 - **Technical**: RSI oversold (18.4)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 51.1% YoY {+1.00} || Technical +0.40 = RSI oversold (18.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 616. Blue Owl Technology Finance Corp. (OTF) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 33.7% YoY
-- **Technical**: RSI oversold (29.5)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.7% YoY {+1.00} || Technical +0.40 = RSI oversold (29.5) {+0.40}
+## 604. National Bank Holdings Corporation (NBHC) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 99.2% YoY
+- **Technical**: RSI oversold (17.8)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 99.2% YoY {+1.00} || Technical +0.40 = RSI oversold (17.8) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 617. First Financial Bancorp. (FFBC) -- [WATCH] 2 signals, strength 1.40
+## 605. OceanFirst Financial Corp. (OCFC) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 48.4% YoY
+- **Technical**: RSI oversold (24.0)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.4% YoY {+1.00} || Technical +0.40 = RSI oversold (24.0) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 606. Prosperity Bancshares, Inc. (PB) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 32.4% YoY
+- **Technical**: RSI oversold (22.1)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 32.4% YoY {+1.00} || Technical +0.40 = RSI oversold (22.1) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 607. C3.ai, Inc. (AI) -- [WATCH] 2 signals, strength 1.40
+- **Technical**: RSI oversold (25.0)
+- **Fundamentals**: Earnings beat by 22.6% (5d ago)
+- **Score breakdown**: Technical +0.40 = RSI oversold (25.0) {+0.40} || Fundamentals +1.00 = Earnings beat by 22.6% (5d ago) {+1.00}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -202.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 608. Capitol Federal Financial, Inc. (CFFN) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: EPS growth 38.3% YoY
+- **Technical**: RSI oversold (24.5)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 38.3% YoY {+1.00} || Technical +0.40 = RSI oversold (24.5) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 609. First Financial Bancorp. (FFBC) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 66.6% YoY
 - **Technical**: RSI oversold (20.8)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 66.6% YoY {+1.00} || Technical +0.40 = RSI oversold (20.8) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 618. Comstock Resources, Inc. (CRK) -- [WATCH] 2 signals, strength 1.40
+## 610. Commerce Bancshares, Inc. (CBSH) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 41.3% YoY
+- **Technical**: RSI oversold (15.4)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 41.3% YoY {+1.00} || Technical +0.40 = RSI oversold (15.4) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 611. Comstock Resources, Inc. (CRK) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: EPS growth 675.8% YoY
 - **Technical**: RSI oversold (29.7)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 675.8% YoY {+1.00} || Technical +0.40 = RSI oversold (29.7) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 9 sell/strongSell vs. 8 last month
 
-## 619. Caleres, Inc. (CAL) -- [WATCH] 2 signals, strength 1.40
+## 612. Strategy Inc (MSTR) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: EPS growth 416.8% YoY
+- **Technical**: RSI oversold (25.9)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 416.8% YoY {+1.00} || Technical +0.40 = RSI oversold (25.9) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -2760.3% despite 416.8% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
+
+## 613. Trustmark Corporation (TRMK) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 75.5% YoY
+- **Technical**: RSI oversold (19.0)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 75.5% YoY {+1.00} || Technical +0.40 = RSI oversold (19.0) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 3 sell/strongSell vs. 0 last month
+
+## 614. Blue Owl Technology Finance Corp. (OTF) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 33.7% YoY
+- **Technical**: RSI oversold (29.5)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.7% YoY {+1.00} || Technical +0.40 = RSI oversold (29.5) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 615. ImmunityBio, Inc. (IBRX) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 121.2% YoY
+- **Technical**: RSI oversold (28.1)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 121.2% YoY {+1.00} || Technical +0.40 = RSI oversold (28.1) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -607.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 616. Simmons First National Corporation (SFNC) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 49.9% YoY
+- **Technical**: RSI oversold (8.3)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 49.9% YoY {+1.00} || Technical +0.40 = RSI oversold (8.3) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 617. Pershing Square Inc. (PS) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 61.5% YoY
+- **Technical**: RSI oversold (29.3)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 61.5% YoY {+1.00} || Technical +0.40 = RSI oversold (29.3) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -21.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 618. Caleres, Inc. (CAL) -- [WATCH] 2 signals, strength 1.40
 - **Technical**: RSI oversold (21.9)
 - **Fundamentals**: EPS growth 210.4% YoY
 - **Score breakdown**: Technical +0.40 = RSI oversold (21.9) {+0.40} || Fundamentals +1.00 = EPS growth 210.4% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 620. Hancock Whitney Corporation (HWC) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 49.4% YoY
-- **Technical**: RSI oversold (16.2)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 49.4% YoY {+1.00} || Technical +0.40 = RSI oversold (16.2) {+0.40}
+## 619. Dow Inc. (DOW) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: EPS growth 624.5% YoY
+- **Technical**: RSI oversold (29.5)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 624.5% YoY {+1.00} || Technical +0.40 = RSI oversold (29.5) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
+
+## 620. Turkcell Iletisim Hizmetleri AS (TKC) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: EPS growth 33.1% YoY
+- **Technical**: RSI oversold (13.6)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 33.1% YoY {+1.00} || Technical +0.40 = RSI oversold (13.6) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
 ## 621. First Horizon Corporation (FHN) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 64.2% YoY
@@ -3918,1222 +3901,1122 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 46.2% YoY {+1.00} || Technical +0.40 = RSI oversold (22.0) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 623. Dow Inc. (DOW) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: EPS growth 624.5% YoY
-- **Technical**: RSI oversold (29.5)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 624.5% YoY {+1.00} || Technical +0.40 = RSI oversold (29.5) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 624. OceanFirst Financial Corp. (OCFC) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 48.4% YoY
-- **Technical**: RSI oversold (24.0)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.4% YoY {+1.00} || Technical +0.40 = RSI oversold (24.0) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 625. Beacon Financial Corporation (BBT) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: EPS growth 192.0% YoY
-- **Technical**: RSI oversold (28.6)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 192.0% YoY {+1.00} || Technical +0.40 = RSI oversold (28.6) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 626. Bank OZK (OZK) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 67.4% YoY
-- **Technical**: RSI oversold (21.4)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 67.4% YoY {+1.00} || Technical +0.40 = RSI oversold (21.4) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 627. Capitol Federal Financial, Inc. (CFFN) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: EPS growth 38.3% YoY
-- **Technical**: RSI oversold (24.5)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 38.3% YoY {+1.00} || Technical +0.40 = RSI oversold (24.5) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 628. C3.ai, Inc. (AI) -- [WATCH] 2 signals, strength 1.40
-- **Technical**: RSI oversold (25.0)
-- **Fundamentals**: Earnings beat by 22.6% (5d ago)
-- **News (context, not scored)**: [MarketWatch Top Stories] Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.
-- **Score breakdown**: Technical +0.40 = RSI oversold (25.0) {+0.40} || Fundamentals +1.00 = Earnings beat by 22.6% (5d ago) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -202.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- ⚠️ **NEWS CAUTION**: [MarketWatch Top Stories] Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice. (+1 more source(s))
-
-## 629. Grifols, S.A. - American Depositary Shares (GRFS) -- [WATCH] 2 signals, strength 1.40
+## 623. Grifols, S.A. - American Depositary Shares (GRFS) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: EPS growth 30.1% YoY
 - **Technical**: RSI oversold (25.6)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 30.1% YoY {+1.00} || Technical +0.40 = RSI oversold (25.6) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 630. Turkcell Iletisim Hizmetleri AS (TKC) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: EPS growth 33.1% YoY
-- **Technical**: RSI oversold (13.6)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 33.1% YoY {+1.00} || Technical +0.40 = RSI oversold (13.6) {+0.40}
+## 624. Bank OZK (OZK) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 67.4% YoY
+- **Technical**: RSI oversold (21.4)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 67.4% YoY {+1.00} || Technical +0.40 = RSI oversold (21.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 631. ImmunityBio, Inc. (IBRX) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 121.2% YoY
-- **Technical**: RSI oversold (28.1)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 121.2% YoY {+1.00} || Technical +0.40 = RSI oversold (28.1) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -607.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 632. Simmons First National Corporation (SFNC) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 49.9% YoY
-- **Technical**: RSI oversold (8.3)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 49.9% YoY {+1.00} || Technical +0.40 = RSI oversold (8.3) {+0.40}
+## 625. Webull Corporation - Class A (BULL) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 48.8% YoY
+- **Technical**: RSI oversold (26.2)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 48.8% YoY {+1.00} || Technical +0.40 = RSI oversold (26.2) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 633. BitMine Immersion Technologies, Inc. (BMNR) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 1022.3% YoY
-- **Technical**: RSI oversold (28.9)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 1022.3% YoY {+1.00} || Technical +0.40 = RSI oversold (28.9) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -14306.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 634. National Bank Holdings Corporation (NBHC) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: Revenue growth 99.2% YoY
-- **Technical**: RSI oversold (17.8)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 99.2% YoY {+1.00} || Technical +0.40 = RSI oversold (17.8) {+0.40}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 635. Strive, Inc. (ASST) -- [WATCH] 2 signals, strength 1.40
+## 626. Strive, Inc. (ASST) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 359.8% YoY
 - **Technical**: RSI oversold (20.9)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 359.8% YoY {+1.00} || Technical +0.40 = RSI oversold (20.9) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -2235.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 636. Strategy Inc (MSTR) -- [WATCH] 2 signals, strength 1.40
-- **Fundamentals**: EPS growth 416.8% YoY
-- **Technical**: RSI oversold (25.9)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 416.8% YoY {+1.00} || Technical +0.40 = RSI oversold (25.9) {+0.40}
+## 627. Hancock Whitney Corporation (HWC) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 49.4% YoY
+- **Technical**: RSI oversold (16.2)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 49.4% YoY {+1.00} || Technical +0.40 = RSI oversold (16.2) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -2760.3% despite 416.8% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
+- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 637. Zebra Technologies Corporation (ZBRA) -- [WATCH] 2 signals, strength 1.40
+## 628. BitMine Immersion Technologies, Inc. (BMNR) -- [WATCH] 2 signals, strength 1.40
+- **Fundamentals**: Revenue growth 1022.3% YoY
+- **Technical**: RSI oversold (29.0)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 1022.3% YoY {+1.00} || Technical +0.40 = RSI oversold (29.0) {+0.40}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -14306.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+
+## 629. Zebra Technologies Corporation (ZBRA) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 16.9% YoY; EPS growth 24.9% YoY
 - **Technical**: Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +1.17 = EPS growth 24.9% YoY {+0.83} ;; Revenue growth 16.9% YoY {+0.34} || Technical +0.23 = Outperforming S&P 500 by 3.5pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 638. Terex Corporation (TEX) -- [WATCH] 2 signals, strength 1.40
+## 630. Terex Corporation (TEX) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 40.1% YoY
 - **Technical**: Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 40.1% YoY {+1.00} || Technical +0.40 = Outperforming S&P 500 by 6.0pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 639. Frontier Group Holdings, Inc. (ULCC) -- [WATCH] 2 signals, strength 1.40
+## 631. Frontier Group Holdings, Inc. (ULCC) -- [WATCH] 2 signals, strength 1.40
 - **Technical**: Price above rising 50/200-day MAs
 - **Fundamentals**: Revenue growth 24.0% YoY
 - **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +0.80 = Revenue growth 24.0% YoY {+0.80}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -8.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 640. Bending Spoons S.p.A. (BSP) -- [WATCH] 2 signals, strength 1.40
+## 632. Bending Spoons S.p.A. (BSP) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 125.1% YoY
 - **Technical**: Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 125.1% YoY {+1.00} || Technical +0.40 = Outperforming S&P 500 by 6.0pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 641. Ellington Financial Inc. (EFC) -- [WATCH] 2 signals, strength 1.40
+## 633. Ellington Financial Inc. (EFC) -- [WATCH] 2 signals, strength 1.40
 - **Fundamentals**: Revenue growth 37.8% YoY; EPS growth 15.3% YoY
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.31 = Revenue growth 37.8% YoY {+1.00} ;; EPS growth 15.3% YoY {+0.31} || Technical +0.09 = Outperforming S&P 500 by 1.4pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 642. Vertex, Inc. (VERX) -- [WATCH] 2 signals, strength 1.39
+## 634. Vertex, Inc. (VERX) -- [WATCH] 2 signals, strength 1.39
 - **Fundamentals**: Revenue growth 10.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.3pts (20d)
 - **Score breakdown**: Fundamentals +0.35 = Revenue growth 10.4% YoY {+0.35} || Technical +1.05 = Outperforming S&P 500 by 10.3pts (20d) {+0.69} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -5.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 643. Cactus, Inc. (WHD) -- [WATCH] 2 signals, strength 1.39
+## 635. Cactus, Inc. (WHD) -- [WATCH] 2 signals, strength 1.39
 - **Fundamentals**: Revenue growth 40.4% YoY
 - **Technical**: Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 40.4% YoY {+1.00} || Technical +0.39 = Outperforming S&P 500 by 5.9pts (20d) {+0.39}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 644. Performance Food Group Company (PFGC) -- [WATCH] 2 signals, strength 1.39
+## 636. Performance Food Group Company (PFGC) -- [WATCH] 2 signals, strength 1.39
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.5pts (20d)
 - **Fundamentals**: EPS growth 20.8% YoY
 - **Score breakdown**: Technical +0.70 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.5pts (20d) {+0.10} || Fundamentals +0.69 = EPS growth 20.8% YoY {+0.69}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 645. Coursera, Inc. (COUR) -- [WATCH] 2 signals, strength 1.39
+## 637. Coursera, Inc. (COUR) -- [WATCH] 2 signals, strength 1.39
 - **Fundamentals**: Revenue growth 44.4% YoY
 - **Technical**: Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 44.4% YoY {+1.00} || Technical +0.39 = Outperforming S&P 500 by 5.9pts (20d) {+0.39}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -14.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 646. Hims & Hers Health, Inc. (HIMS) -- [WATCH] 2 signals, strength 1.39
+## 638. Hims & Hers Health, Inc. (HIMS) -- [WATCH] 2 signals, strength 1.39
 - **Fundamentals**: Revenue growth 29.8% YoY
 - **Technical**: RSI oversold (24.2)
 - **Score breakdown**: Fundamentals +0.99 = Revenue growth 29.8% YoY {+0.99} || Technical +0.40 = RSI oversold (24.2) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -6.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 647. Old Dominion Freight Line, Inc. (ODFL) -- [WATCH] 2 signals, strength 1.39
+## 639. Old Dominion Freight Line, Inc. (ODFL) -- [WATCH] 2 signals, strength 1.39
 - **Fundamentals**: EPS growth 11.9% YoY; Quality checklist passed (D/E 0.01, ROE 25.9%, Net margin 20.1%)
 - **Technical**: Outperforming S&P 500 by 6.0pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = Quality checklist passed (D/E 0.01, ROE 25.9%, Net margin 20.1%) {+0.75} ;; EPS growth 11.9% YoY {+0.24} || Technical +0.40 = Outperforming S&P 500 by 6.0pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 648. Legence Corp. (LGN) -- [WATCH] 2 signals, strength 1.39
+## 640. Legence Corp. (LGN) -- [WATCH] 2 signals, strength 1.39
 - **Fundamentals**: Revenue growth 27.7% YoY
 - **Technical**: Outperforming S&P 500 by 6.9pts (20d)
 - **Score breakdown**: Fundamentals +0.92 = Revenue growth 27.7% YoY {+0.92} || Technical +0.46 = Outperforming S&P 500 by 6.9pts (20d) {+0.46}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 649. Agios Pharmaceuticals, Inc. (AGIO) -- [WATCH] 2 signals, strength 1.38
+## 641. Agios Pharmaceuticals, Inc. (AGIO) -- [WATCH] 2 signals, strength 1.38
 - **Fundamentals**: Revenue growth 214.4% YoY
 - **Technical**: Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 214.4% YoY {+1.00} || Technical +0.38 = Outperforming S&P 500 by 5.7pts (20d) {+0.38}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -264.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 650. Algonquin Power & Utilities Corp. (AQN) -- [WATCH] 2 signals, strength 1.38
+## 642. Algonquin Power & Utilities Corp. (AQN) -- [WATCH] 2 signals, strength 1.38
 - **Technical**: Outperforming S&P 500 by 5.7pts (20d)
 - **Fundamentals**: EPS growth 53.7% YoY
 - **Score breakdown**: Technical +0.38 = Outperforming S&P 500 by 5.7pts (20d) {+0.38} || Fundamentals +1.00 = EPS growth 53.7% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 651. Dollar General Corporation (DG) -- [WATCH] 2 signals, strength 1.37
+## 643. Dollar General Corporation (DG) -- [WATCH] 2 signals, strength 1.37
 - **Fundamentals**: EPS growth 36.5% YoY; Analyst sentiment improving: 22 buy/strongBuy vs. 20 last month
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = EPS growth 36.5% YoY {+1.00} ;; Analyst sentiment improving: 22 buy/strongBuy vs. 20 last month {+0.12} || Technical +0.25 = Outperforming S&P 500 by 3.8pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 652. Embraer S.A. (EMBJ) -- [WATCH] 2 signals, strength 1.37
+## 644. Embraer S.A. (EMBJ) -- [WATCH] 2 signals, strength 1.37
 - **Fundamentals**: EPS growth 20.1% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.67 = EPS growth 20.1% YoY {+0.67} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 653. Fortive Corporation (FTV) -- [WATCH] 2 signals, strength 1.37
+## 645. Fortive Corporation (FTV) -- [WATCH] 2 signals, strength 1.37
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.6pts (20d)
 - **Fundamentals**: EPS growth 20.0% YoY
 - **Score breakdown**: Technical +0.70 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.6pts (20d) {+0.10} || Fundamentals +0.67 = EPS growth 20.0% YoY {+0.67}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 654. Enterprise Products Partners L.P. (EPD) -- [WATCH] 2 signals, strength 1.37
+## 646. Enterprise Products Partners L.P. (EPD) -- [WATCH] 2 signals, strength 1.37
 - **Fundamentals**: Revenue growth 21.5% YoY; EPS growth 14.2% YoY
 - **Technical**: Outperforming S&P 500 by 5.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 21.5% YoY {+0.72} ;; EPS growth 14.2% YoY {+0.28} || Technical +0.37 = Outperforming S&P 500 by 5.5pts (20d) {+0.37}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 655. Bloomin' Brands, Inc. (BLMN) -- [WATCH] 2 signals, strength 1.36
+## 647. Bloomin' Brands, Inc. (BLMN) -- [WATCH] 2 signals, strength 1.36
 - **Fundamentals**: Revenue growth 12.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.5pts (20d)
 - **Score breakdown**: Fundamentals +0.42 = Revenue growth 12.5% YoY {+0.42} || Technical +0.94 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.5pts (20d) {+0.34}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 656. Ball Corporation (BALL) -- [WATCH] 2 signals, strength 1.36
+## 648. Ball Corporation (BALL) -- [WATCH] 2 signals, strength 1.36
 - **Fundamentals**: Revenue growth 19.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.9pts (20d)
 - **Score breakdown**: Fundamentals +0.64 = Revenue growth 19.2% YoY {+0.64} || Technical +0.72 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.9pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 657. Graphic Packaging Holding Company (GPK) -- [WATCH] 2 signals, strength 1.36
-- **Fundamentals**: Analyst sentiment improving: 5 buy/strongBuy vs. 2 last month
-- **Technical**: Outperforming S&P 500 by 5.3pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Analyst sentiment improving: 5 buy/strongBuy vs. 2 last month {+1.00} || Technical +0.36 = Outperforming S&P 500 by 5.3pts (20d) {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 658. Harmonic Inc. (HLIT) -- [WATCH] 2 signals, strength 1.36
+## 649. Harmonic Inc. (HLIT) -- [WATCH] 2 signals, strength 1.36
 - **Fundamentals**: EPS growth 458.0% YoY
 - **Technical**: Outperforming S&P 500 by 5.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 458.0% YoY {+1.00} || Technical +0.36 = Outperforming S&P 500 by 5.3pts (20d) {+0.36}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -7.0% despite 458.0% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 659. NerdWallet, Inc. (NRDS) -- [WATCH] 2 signals, strength 1.35
+## 650. NerdWallet, Inc. (NRDS) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: Revenue growth 11.3% YoY; Quality checklist passed (D/E 0.02, Current ratio 3.45, ROE 15.6%)
 - **Technical**: Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +0.98 = Quality checklist passed (D/E 0.02, Current ratio 3.45, ROE 15.6%) {+0.75} ;; Revenue growth 11.3% YoY {+0.23} || Technical +0.38 = Outperforming S&P 500 by 5.7pts (20d) {+0.38}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 
-## 660. Fiserv, Inc. (FISV) -- [WATCH] 2 signals, strength 1.35
+## 651. Fiserv, Inc. (FISV) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: EPS growth 17.5% YoY; Analyst sentiment improving: 14 buy/strongBuy vs. 11 last month
 - **Technical**: RSI oversold (27.9)
 - **Score breakdown**: Fundamentals +0.95 = Analyst sentiment improving: 14 buy/strongBuy vs. 11 last month {+0.60} ;; EPS growth 17.5% YoY {+0.35} || Technical +0.40 = RSI oversold (27.9) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -18.9% despite 17.5% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 661. Sally Beauty Holdings, Inc. (Name to be changed from Sally Holdings, Inc.) (SBH) -- [WATCH] 2 signals, strength 1.35
-- **Fundamentals**: Quality checklist passed (D/E 0.89, Current ratio 2.37, ROE 23.4%)
+## 652. Levi Strauss & Co (LEVI) -- [WATCH] 2 signals, strength 1.35
+- **Fundamentals**: Quality checklist passed (D/E 0.46, Current ratio 1.55, ROE 25.7%)
 - **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.89, Current ratio 2.37, ROE 23.4%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.46, Current ratio 1.55, ROE 25.7%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 662. Pediatrix Medical Group, Inc. (MD) -- [WATCH] 2 signals, strength 1.35
+## 653. Pediatrix Medical Group, Inc. (MD) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: Quality checklist passed (D/E 0.69, Current ratio 1.66, ROE 17.3%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.69, Current ratio 1.66, ROE 17.3%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 7 sell/strongSell vs. 0 last month
 
-## 663. PayPal Holdings, Inc. (PYPL) -- [WATCH] 2 signals, strength 1.35
+## 654. Edgewise Therapeutics, Inc. (EWTX) -- [WATCH] 2 signals, strength 1.35
+- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 19.85, ROE 130.4%)
+- **Technical**: Price above rising 50/200-day MAs
+- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 19.85, ROE 130.4%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 655. PayPal Holdings, Inc. (PYPL) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: Quality checklist passed (D/E 0.56, ROE 23.8%, Net margin 13.8%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.56, ROE 23.8%, Net margin 13.8%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 6 sell/strongSell vs. 5 last month
 
-## 664. Edgewise Therapeutics, Inc. (EWTX) -- [WATCH] 2 signals, strength 1.35
-- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 19.85, ROE 130.4%)
+## 656. Sally Beauty Holdings, Inc. (Name to be changed from Sally Holdings, Inc.) (SBH) -- [WATCH] 2 signals, strength 1.35
+- **Fundamentals**: Quality checklist passed (D/E 0.89, Current ratio 2.37, ROE 23.4%)
 - **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 19.85, ROE 130.4%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
+- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.89, Current ratio 2.37, ROE 23.4%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 665. Levi Strauss & Co (LEVI) -- [WATCH] 2 signals, strength 1.35
-- **Fundamentals**: Quality checklist passed (D/E 0.46, Current ratio 1.55, ROE 25.7%)
-- **Technical**: Price above rising 50/200-day MAs
-- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.46, Current ratio 1.55, ROE 25.7%) {+0.75} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 666. StandardAero, Inc. (SARO) -- [WATCH] 2 signals, strength 1.35
+## 657. StandardAero, Inc. (SARO) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: EPS growth 90.8% YoY
 - **Technical**: Outperforming S&P 500 by 5.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 90.8% YoY {+1.00} || Technical +0.35 = Outperforming S&P 500 by 5.2pts (20d) {+0.35}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 667. Jazz Pharmaceuticals plc (JAZZ) -- [WATCH] 2 signals, strength 1.35
+## 658. Jazz Pharmaceuticals plc (JAZZ) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: Revenue growth 13.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.4pts (20d)
 - **Score breakdown**: Fundamentals +0.45 = Revenue growth 13.5% YoY {+0.45} || Technical +0.90 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.4pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 668. Coca-Cola Company (The) (KO) -- [WATCH] 2 signals, strength 1.35
+## 659. Coca-Cola Company (The) (KO) -- [WATCH] 2 signals, strength 1.35
 - **Fundamentals**: EPS growth 12.3% YoY; Analyst sentiment improving: 29 buy/strongBuy vs. 28 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +0.53 = EPS growth 12.3% YoY {+0.41} ;; Analyst sentiment improving: 29 buy/strongBuy vs. 28 last month {+0.12} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.4pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 669. Concentra Group Holdings Parent, Inc. (CON) -- [WATCH] 2 signals, strength 1.34
+## 660. Concentra Group Holdings Parent, Inc. (CON) -- [WATCH] 2 signals, strength 1.34
 - **Fundamentals**: Revenue growth 14.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.9pts (20d)
 - **Score breakdown**: Fundamentals +0.47 = Revenue growth 14.0% YoY {+0.47} || Technical +0.88 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.9pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 670. Equinor ASA (EQNR) -- [WATCH] 2 signals, strength 1.34
+## 661. Equinor ASA (EQNR) -- [WATCH] 2 signals, strength 1.34
 - **Fundamentals**: Revenue growth 12.6% YoY; EPS growth 128.2% YoY
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.25 = EPS growth 128.2% YoY {+1.00} ;; Revenue growth 12.6% YoY {+0.25} || Technical +0.09 = Outperforming S&P 500 by 1.3pts (20d) {+0.09}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 671. National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares (NGG) -- [WATCH] 2 signals, strength 1.34
+## 662. National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares (NGG) -- [WATCH] 2 signals, strength 1.34
 - **Fundamentals**: EPS growth 36.3% YoY; Analyst sentiment improving: 14 buy/strongBuy vs. 13 last month
 - **Technical**: Outperforming S&P 500 by 3.3pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = EPS growth 36.3% YoY {+1.00} ;; Analyst sentiment improving: 14 buy/strongBuy vs. 13 last month {+0.12} || Technical +0.22 = Outperforming S&P 500 by 3.3pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 672. ADTRAN Holdings, Inc. (ADTN) -- [WATCH] 2 signals, strength 1.34
+## 663. ADTRAN Holdings, Inc. (ADTN) -- [WATCH] 2 signals, strength 1.34
 - **Fundamentals**: Revenue growth 10.1% YoY
 - **Technical**: Outperforming S&P 500 by 35.0pts (20d)
 - **Score breakdown**: Fundamentals +0.34 = Revenue growth 10.1% YoY {+0.34} || Technical +1.00 = Outperforming S&P 500 by 35.0pts (20d) {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 
-## 673. Haemonetics Corporation (HAE) -- [WATCH] 2 signals, strength 1.34
+## 664. Haemonetics Corporation (HAE) -- [WATCH] 2 signals, strength 1.34
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.7pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 13 buy/strongBuy vs. 12 last month
 - **Score breakdown**: Technical +1.14 = Outperforming S&P 500 by 11.7pts (20d) {+0.78} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.20 = Analyst sentiment improving: 13 buy/strongBuy vs. 12 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 674. Unilever PLC American Depositary Shares (each representing One Ordinary Share) (UL) -- [WATCH] 2 signals, strength 1.34
+## 665. Unilever PLC American Depositary Shares (each representing One Ordinary Share) (UL) -- [WATCH] 2 signals, strength 1.34
 - **Fundamentals**: EPS growth 68.4% YoY
 - **Technical**: Outperforming S&P 500 by 5.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 68.4% YoY {+1.00} || Technical +0.34 = Outperforming S&P 500 by 5.0pts (20d) {+0.34}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 675. Expedia Group, Inc. (EXPE) -- [WATCH] 2 signals, strength 1.33
+## 666. Expedia Group, Inc. (EXPE) -- [WATCH] 2 signals, strength 1.33
 - **Fundamentals**: Revenue growth 12.9% YoY; EPS growth 64.0% YoY
 - **Technical**: Outperforming S&P 500 by 1.1pts (20d)
 - **Score breakdown**: Fundamentals +1.26 = EPS growth 64.0% YoY {+1.00} ;; Revenue growth 12.9% YoY {+0.26} || Technical +0.07 = Outperforming S&P 500 by 1.1pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 
-## 676. Merit Medical Systems, Inc. (MMSI) -- [WATCH] 2 signals, strength 1.33
+## 667. Merit Medical Systems, Inc. (MMSI) -- [WATCH] 2 signals, strength 1.33
 - **Fundamentals**: EPS growth 36.3% YoY
 - **Technical**: Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 36.3% YoY {+1.00} || Technical +0.33 = Outperforming S&P 500 by 4.9pts (20d) {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 677. PAR Technology Corporation (PAR) -- [WATCH] 2 signals, strength 1.33
+## 668. PAR Technology Corporation (PAR) -- [WATCH] 2 signals, strength 1.33
 - **Fundamentals**: Revenue growth 16.8% YoY
 - **Technical**: Outperforming S&P 500 by 11.5pts (20d)
 - **Score breakdown**: Fundamentals +0.56 = Revenue growth 16.8% YoY {+0.56} || Technical +0.76 = Outperforming S&P 500 by 11.5pts (20d) {+0.76}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -12.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 678. United Rentals, Inc. (URI) -- [WATCH] 2 signals, strength 1.32
+## 669. United Rentals, Inc. (URI) -- [WATCH] 2 signals, strength 1.32
 - **Fundamentals**: EPS growth 17.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +0.57 = EPS growth 17.1% YoY {+0.57} || Technical +0.75 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.8pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 679. RXO, Inc. (RXO) -- [WATCH] 2 signals, strength 1.32
+## 670. RXO, Inc. (RXO) -- [WATCH] 2 signals, strength 1.32
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.4pts (20d)
 - **Fundamentals**: Revenue growth 10.1% YoY
 - **Score breakdown**: Technical +0.98 = Outperforming S&P 500 by 9.4pts (20d) {+0.62} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.34 = Revenue growth 10.1% YoY {+0.34}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 680. Devon Energy Corporation (DVN) -- [WATCH] 2 signals, strength 1.31
+## 671. Devon Energy Corporation (DVN) -- [WATCH] 2 signals, strength 1.31
 - **Fundamentals**: Revenue growth 27.1% YoY
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +0.90 = Revenue growth 27.1% YoY {+0.90} || Technical +0.41 = Outperforming S&P 500 by 6.1pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 681. Encompass Health Corporation (EHC) -- [WATCH] 2 signals, strength 1.31
+## 672. Encompass Health Corporation (EHC) -- [WATCH] 2 signals, strength 1.31
 - **Fundamentals**: EPS growth 21.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.1pts (20d)
 - **Score breakdown**: Fundamentals +0.70 = EPS growth 21.1% YoY {+0.70} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.1pts (20d) {+0.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 682. AstraZeneca PLC (AZN) -- [WATCH] 2 signals, strength 1.31
+## 673. AstraZeneca PLC (AZN) -- [WATCH] 2 signals, strength 1.31
 - **Fundamentals**: EPS growth 17.4% YoY; Quality checklist passed (D/E 0.61, ROE 22.3%, Net margin 17.7%)
 - **Technical**: Outperforming S&P 500 by 3.1pts (20d)
 - **Score breakdown**: Fundamentals +1.10 = Quality checklist passed (D/E 0.61, ROE 22.3%, Net margin 17.7%) {+0.75} ;; EPS growth 17.4% YoY {+0.35} || Technical +0.21 = Outperforming S&P 500 by 3.1pts (20d) {+0.21}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 
-## 683. Agility Robotics, Inc. (AGLT) -- [WATCH] 2 signals, strength 1.30
+## 674. Agility Robotics, Inc. (AGLT) -- [WATCH] 2 signals, strength 1.30
 - **Fundamentals**: Revenue growth 72.5% YoY
 - **Technical**: Outperforming S&P 500 by 4.6pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 72.5% YoY {+1.00} || Technical +0.30 = Outperforming S&P 500 by 4.6pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -357.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 684. Royalty Pharma plc - Class A (RPRX) -- [WATCH] 2 signals, strength 1.30
+## 675. Royalty Pharma plc - Class A (RPRX) -- [WATCH] 2 signals, strength 1.30
 - **Fundamentals**: Revenue growth 11.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.1pts (20d)
 - **Score breakdown**: Fundamentals +0.38 = Revenue growth 11.4% YoY {+0.38} || Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.1pts (20d) {+0.32}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 685. Compass, Inc. (COMP) -- [WATCH] 2 signals, strength 1.30
+## 676. Compass, Inc. (COMP) -- [WATCH] 2 signals, strength 1.30
 - **Fundamentals**: Revenue growth 89.8% YoY
 - **Technical**: Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 89.8% YoY {+1.00} || Technical +0.30 = Outperforming S&P 500 by 4.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 686. UDR, Inc. (UDR) -- [WATCH] 2 signals, strength 1.30
+## 677. UDR, Inc. (UDR) -- [WATCH] 2 signals, strength 1.30
 - **Fundamentals**: EPS growth 371.8% YoY
 - **Technical**: Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 371.8% YoY {+1.00} || Technical +0.30 = Outperforming S&P 500 by 4.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 687. Gentex Corporation (GNTX) -- [WATCH] 2 signals, strength 1.30
+## 678. Gentex Corporation (GNTX) -- [WATCH] 2 signals, strength 1.30
 - **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.91, ROE 15.8%, Net margin 15.2%)
 - **Technical**: Outperforming S&P 500 by 4.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.00, Current ratio 2.91, ROE 15.8%, Net margin 15.2%) {+1.00} || Technical +0.30 = Outperforming S&P 500 by 4.4pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 688. UMH Properties, Inc. (UMH) -- [WATCH] 2 signals, strength 1.29
+## 679. UMH Properties, Inc. (UMH) -- [WATCH] 2 signals, strength 1.29
 - **Fundamentals**: Revenue growth 10.2% YoY; EPS growth 49.7% YoY
 - **Technical**: Outperforming S&P 500 by 1.3pts (20d)
 - **Score breakdown**: Fundamentals +1.20 = EPS growth 49.7% YoY {+1.00} ;; Revenue growth 10.2% YoY {+0.20} || Technical +0.08 = Outperforming S&P 500 by 1.3pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 689. Pentair plc. Ordinary Share (PNR) -- [WATCH] 2 signals, strength 1.29
+## 680. Pentair plc. Ordinary Share (PNR) -- [WATCH] 2 signals, strength 1.29
 - **Fundamentals**: Quality checklist passed (D/E 0.42, Current ratio 1.61, ROE 16.0%, Net margin 15.4%); Analyst sentiment improving: 12 buy/strongBuy vs. 11 last month
 - **Technical**: Outperforming S&P 500 by 2.5pts (20d)
 - **Score breakdown**: Fundamentals +1.12 = Quality checklist passed (D/E 0.42, Current ratio 1.61, ROE 16.0%, Net margin 15.4%) {+1.00} ;; Analyst sentiment improving: 12 buy/strongBuy vs. 11 last month {+0.12} || Technical +0.17 = Outperforming S&P 500 by 2.5pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 690. Diversified Energy Company (DEC) -- [WATCH] 2 signals, strength 1.28
+## 681. Diversified Energy Company (DEC) -- [WATCH] 2 signals, strength 1.28
 - **Fundamentals**: Revenue growth 60.6% YoY
 - **Technical**: Outperforming S&P 500 by 4.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 60.6% YoY {+1.00} || Technical +0.28 = Outperforming S&P 500 by 4.3pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -11.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 691. TIM S.A. American Depositary Shares (Each representing 5 (TIMB) -- [WATCH] 2 signals, strength 1.28
+## 682. TIM S.A. American Depositary Shares (Each representing 5 (TIMB) -- [WATCH] 2 signals, strength 1.28
 - **Fundamentals**: Quality checklist passed (D/E 0.69, ROE 16.7%, Net margin 14.8%); Analyst sentiment improving: 12 buy/strongBuy vs. 10 last month
 - **Technical**: Outperforming S&P 500 by 6.2pts (20d)
 - **Score breakdown**: Fundamentals +0.87 = Quality checklist passed (D/E 0.69, ROE 16.7%, Net margin 14.8%) {+0.75} ;; Analyst sentiment improving: 12 buy/strongBuy vs. 10 last month {+0.12} || Technical +0.41 = Outperforming S&P 500 by 6.2pts (20d) {+0.41}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 692. Xencor, Inc. (XNCR) -- [WATCH] 2 signals, strength 1.28
+## 683. Xencor, Inc. (XNCR) -- [WATCH] 2 signals, strength 1.28
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.6pts (20d)
 - **Fundamentals**: Revenue growth 19.8% YoY
 - **Score breakdown**: Technical +0.62 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.6pts (20d) {+0.02} || Fundamentals +0.66 = Revenue growth 19.8% YoY {+0.66}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -58.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 693. Vor Biopharma Inc. (VOR) -- [WATCH] 2 signals, strength 1.28
-- **Fundamentals**: Analyst sentiment improving: 12 buy/strongBuy vs. 11 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.8pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 12 buy/strongBuy vs. 11 last month {+0.20} || Technical +1.08 = Outperforming S&P 500 by 10.8pts (20d) {+0.72} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 694. Constellation Brands, Inc. (STZ) -- [WATCH] 2 signals, strength 1.28
+## 684. Constellation Brands, Inc. (STZ) -- [WATCH] 2 signals, strength 1.28
 - **Fundamentals**: EPS growth 62.7% YoY
 - **Technical**: Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 62.7% YoY {+1.00} || Technical +0.28 = Outperforming S&P 500 by 4.1pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 695. Calix, Inc (CALX) -- [WATCH] 2 signals, strength 1.28
+## 685. Calix, Inc (CALX) -- [WATCH] 2 signals, strength 1.28
 - **Fundamentals**: Revenue growth 22.9% YoY
 - **Technical**: Outperforming S&P 500 by 7.7pts (20d)
 - **Score breakdown**: Fundamentals +0.76 = Revenue growth 22.9% YoY {+0.76} || Technical +0.51 = Outperforming S&P 500 by 7.7pts (20d) {+0.51}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 696. Similarweb Ltd. (SMWB) -- [WATCH] 2 signals, strength 1.27
+## 686. Similarweb Ltd. (SMWB) -- [WATCH] 2 signals, strength 1.27
 - **Fundamentals**: Revenue growth 11.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.3pts (20d)
 - **Score breakdown**: Fundamentals +0.38 = Revenue growth 11.4% YoY {+0.38} || Technical +0.89 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.3pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 697. American Homes 4 Rent (AMH) -- [WATCH] 2 signals, strength 1.27
+## 687. American Homes 4 Rent (AMH) -- [WATCH] 2 signals, strength 1.27
 - **Fundamentals**: EPS growth 13.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.6pts (20d)
 - **Score breakdown**: Fundamentals +0.45 = EPS growth 13.3% YoY {+0.45} || Technical +0.82 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.6pts (20d) {+0.22}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 698. RPC, Inc. (RES) -- [WATCH] 2 signals, strength 1.26
+## 688. RPC, Inc. (RES) -- [WATCH] 2 signals, strength 1.26
 - **Fundamentals**: Revenue growth 17.8% YoY
 - **Technical**: Outperforming S&P 500 by 10.1pts (20d)
 - **Score breakdown**: Fundamentals +0.59 = Revenue growth 17.8% YoY {+0.59} || Technical +0.67 = Outperforming S&P 500 by 10.1pts (20d) {+0.67}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 699. Edison International (EIX) -- [WATCH] 2 signals, strength 1.26
+## 689. Edison International (EIX) -- [WATCH] 2 signals, strength 1.26
 - **Fundamentals**: EPS growth 19.4% YoY
 - **Technical**: Outperforming S&P 500 by 9.3pts (20d)
 - **Score breakdown**: Fundamentals +0.65 = EPS growth 19.4% YoY {+0.65} || Technical +0.62 = Outperforming S&P 500 by 9.3pts (20d) {+0.62}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 700. Prime Medicine, Inc. (PRME) -- [WATCH] 2 signals, strength 1.26
+## 690. Prime Medicine, Inc. (PRME) -- [WATCH] 2 signals, strength 1.26
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.4pts (20d)
 - **Fundamentals**: Revenue growth 18.1% YoY
 - **Score breakdown**: Technical +0.66 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.4pts (20d) {+0.06} || Fundamentals +0.60 = Revenue growth 18.1% YoY {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -2497.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 701. EPAM Systems, Inc. (EPAM) -- [WATCH] 2 signals, strength 1.26
+## 691. EPAM Systems, Inc. (EPAM) -- [WATCH] 2 signals, strength 1.26
 - **Fundamentals**: EPS growth 22.1% YoY
 - **Technical**: Outperforming S&P 500 by 7.9pts (20d)
 - **Score breakdown**: Fundamentals +0.74 = EPS growth 22.1% YoY {+0.74} || Technical +0.52 = Outperforming S&P 500 by 7.9pts (20d) {+0.52}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 702. Aon plc Class A (AON) -- [WATCH] 2 signals, strength 1.26
+## 692. Aon plc Class A (AON) -- [WATCH] 2 signals, strength 1.26
 - **Fundamentals**: EPS growth 46.2% YoY
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 46.2% YoY {+1.00} || Technical +0.26 = Outperforming S&P 500 by 3.8pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 703. INVESCO MORTGAGE CAPITAL INC (IVR) -- [WATCH] 2 signals, strength 1.25
+## 693. INVESCO MORTGAGE CAPITAL INC (IVR) -- [WATCH] 2 signals, strength 1.25
 - **Fundamentals**: Revenue growth 42.1% YoY
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 42.1% YoY {+1.00} || Technical +0.25 = Outperforming S&P 500 by 3.8pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -8.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 704. Crown Holdings, Inc. (CCK) -- [WATCH] 2 signals, strength 1.24
+## 694. Crown Holdings, Inc. (CCK) -- [WATCH] 2 signals, strength 1.24
 - **Fundamentals**: Revenue growth 13.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.9pts (20d)
 - **Score breakdown**: Fundamentals +0.45 = Revenue growth 13.4% YoY {+0.45} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.9pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 705. Garrett Motion Inc. (GTX) -- [WATCH] 2 signals, strength 1.24
+## 695. Garrett Motion Inc. (GTX) -- [WATCH] 2 signals, strength 1.24
 - **Fundamentals**: EPS growth 24.5% YoY
 - **Technical**: Outperforming S&P 500 by 6.4pts (20d)
 - **Score breakdown**: Fundamentals +0.82 = EPS growth 24.5% YoY {+0.82} || Technical +0.42 = Outperforming S&P 500 by 6.4pts (20d) {+0.42}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 706. Lennox International, Inc. (LII) -- [WATCH] 2 signals, strength 1.24
+## 696. Lennox International, Inc. (LII) -- [WATCH] 2 signals, strength 1.24
 - **Fundamentals**: Quality checklist passed (Current ratio 1.60, ROE 61.7%, Net margin 14.1%)
 - **Technical**: Outperforming S&P 500 by 7.3pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (Current ratio 1.60, ROE 61.7%, Net margin 14.1%) {+0.75} || Technical +0.49 = Outperforming S&P 500 by 7.3pts (20d) {+0.49}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 707. Neptune Insurance Holdings Inc. (NP) -- [WATCH] 2 signals, strength 1.23
+## 697. Neptune Insurance Holdings Inc. (NP) -- [WATCH] 2 signals, strength 1.23
 - **Fundamentals**: Revenue growth 38.2% YoY
 - **Technical**: Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 38.2% YoY {+1.00} || Technical +0.23 = Outperforming S&P 500 by 3.5pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 708. Pacific Gas & Electric Co. (PCG) -- [WATCH] 2 signals, strength 1.23
+## 698. Pacific Gas & Electric Co. (PCG) -- [WATCH] 2 signals, strength 1.23
 - **Fundamentals**: EPS growth 11.7% YoY
 - **Technical**: Outperforming S&P 500 by 12.6pts (20d)
 - **Score breakdown**: Fundamentals +0.39 = EPS growth 11.7% YoY {+0.39} || Technical +0.84 = Outperforming S&P 500 by 12.6pts (20d) {+0.84}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 709. Brixmor Property Group Inc. (BRX) -- [WATCH] 2 signals, strength 1.22
+## 699. Brixmor Property Group Inc. (BRX) -- [WATCH] 2 signals, strength 1.22
 - **Fundamentals**: EPS growth 27.9% YoY
 - **Technical**: Outperforming S&P 500 by 4.4pts (20d)
 - **Score breakdown**: Fundamentals +0.93 = EPS growth 27.9% YoY {+0.93} || Technical +0.29 = Outperforming S&P 500 by 4.4pts (20d) {+0.29}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 710. DigitalOcean Holdings, Inc. (DOCN) -- [WATCH] 2 signals, strength 1.22
+## 700. DigitalOcean Holdings, Inc. (DOCN) -- [WATCH] 2 signals, strength 1.22
 - **Fundamentals**: Revenue growth 27.6% YoY
 - **Technical**: Outperforming S&P 500 by 4.5pts (20d)
 - **Score breakdown**: Fundamentals +0.92 = Revenue growth 27.6% YoY {+0.92} || Technical +0.30 = Outperforming S&P 500 by 4.5pts (20d) {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 711. Xcel Energy Inc. (XEL) -- [WATCH] 2 signals, strength 1.22
+## 701. Xcel Energy Inc. (XEL) -- [WATCH] 2 signals, strength 1.22
 - **Technical**: Outperforming S&P 500 by 3.3pts (20d)
 - **Fundamentals**: EPS growth 30.9% YoY
 - **Score breakdown**: Technical +0.22 = Outperforming S&P 500 by 3.3pts (20d) {+0.22} || Fundamentals +1.00 = EPS growth 30.9% YoY {+1.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 712. CVB Financial Corporation (CVBF) -- [WATCH] 2 signals, strength 1.20
+## 702. CVB Financial Corporation (CVBF) -- [WATCH] 2 signals, strength 1.20
 - **Fundamentals**: Revenue growth 24.0% YoY
 - **Technical**: RSI oversold (26.7)
 - **Score breakdown**: Fundamentals +0.80 = Revenue growth 24.0% YoY {+0.80} || Technical +0.40 = RSI oversold (26.7) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 713. HawkEye 360, Inc. (HAWK) -- [WATCH] 2 signals, strength 1.20
+## 703. HawkEye 360, Inc. (HAWK) -- [WATCH] 2 signals, strength 1.20
 - **Technical**: Outperforming S&P 500 by 29.9pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month
 - **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 29.9pts (20d) {+1.00} || Fundamentals +0.20 = Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 714. Telus Corporation (TU) -- [WATCH] 2 signals, strength 1.20
+## 704. Telus Corporation (TU) -- [WATCH] 2 signals, strength 1.20
 - **Technical**: Outperforming S&P 500 by 16.9pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 4 buy/strongBuy vs. 2 last month
 - **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 16.9pts (20d) {+1.00} || Fundamentals +0.20 = Analyst sentiment improving: 4 buy/strongBuy vs. 2 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 715. Generac Holdlings Inc. (GNRC) -- [WATCH] 2 signals, strength 1.20
-- **Fundamentals**: Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month
-- **Technical**: Outperforming S&P 500 by 16.4pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month {+0.20} || Technical +1.00 = Outperforming S&P 500 by 16.4pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 716. Solstice Advanced Materials Inc. (SOLS) -- [WATCH] 2 signals, strength 1.20
-- **Fundamentals**: Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month
-- **Technical**: Outperforming S&P 500 by 15.6pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month {+0.20} || Technical +1.00 = Outperforming S&P 500 by 15.6pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 717. Churchill Downs, Incorporated (CHDN) -- [WATCH] 2 signals, strength 1.20
+## 705. Churchill Downs, Incorporated (CHDN) -- [WATCH] 2 signals, strength 1.20
 - **Fundamentals**: EPS growth 17.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +0.59 = EPS growth 17.7% YoY {+0.59} || Technical +0.61 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.3pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 718. GE Aerospace (GE) -- [WATCH] 2 signals, strength 1.20
+## 706. GE Aerospace (GE) -- [WATCH] 2 signals, strength 1.20
 - **Fundamentals**: Revenue growth 19.6% YoY; EPS growth 15.4% YoY
 - **Technical**: Outperforming S&P 500 by 3.5pts (20d)
 - **Score breakdown**: Fundamentals +0.96 = Revenue growth 19.6% YoY {+0.65} ;; EPS growth 15.4% YoY {+0.31} || Technical +0.23 = Outperforming S&P 500 by 3.5pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 719. SAB Biotherapeutics, Inc. (SABS) -- [WATCH] 2 signals, strength 1.19
+## 707. SAB Biotherapeutics, Inc. (SABS) -- [WATCH] 2 signals, strength 1.19
 - **Fundamentals**: Quality checklist passed (D/E 0.02, Current ratio 9.46, ROE 15.2%)
 - **Technical**: Outperforming S&P 500 by 6.7pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.02, Current ratio 9.46, ROE 15.2%) {+0.75} || Technical +0.44 = Outperforming S&P 500 by 6.7pts (20d) {+0.44}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -1795.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 720. Pitney Bowes Inc. (PBI) -- [WATCH] 2 signals, strength 1.19
+## 708. Pitney Bowes Inc. (PBI) -- [WATCH] 2 signals, strength 1.19
 - **Fundamentals**: EPS growth 184.7% YoY
 - **Technical**: Outperforming S&P 500 by 2.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 184.7% YoY {+1.00} || Technical +0.19 = Outperforming S&P 500 by 2.9pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 721. Independence Realty Trust, Inc. (IRT) -- [WATCH] 2 signals, strength 1.19
+## 709. Independence Realty Trust, Inc. (IRT) -- [WATCH] 2 signals, strength 1.19
 - **Fundamentals**: EPS growth 172.7% YoY
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 172.7% YoY {+1.00} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 722. The Trade Desk, Inc. (TTD) -- [WATCH] 2 signals, strength 1.19
+## 710. The Trade Desk, Inc. (TTD) -- [WATCH] 2 signals, strength 1.19
 - **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 1.61, Net margin 11.0%)
 - **Technical**: Outperforming S&P 500 by 6.6pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 1.61, Net margin 11.0%) {+0.75} || Technical +0.44 = Outperforming S&P 500 by 6.6pts (20d) {+0.44}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 723. NextEra Energy, Inc. (NEE) -- [WATCH] 2 signals, strength 1.19
+## 711. NextEra Energy, Inc. (NEE) -- [WATCH] 2 signals, strength 1.19
 - **Fundamentals**: EPS growth 76.4% YoY
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 76.4% YoY {+1.00} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 724. Crane NXT, Co. (CXT) -- [WATCH] 2 signals, strength 1.18
+## 712. Crane NXT, Co. (CXT) -- [WATCH] 2 signals, strength 1.18
 - **Fundamentals**: Revenue growth 17.5% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.58 = Revenue growth 17.5% YoY {+0.58} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 725. Sun Communities, Inc. (SUI) -- [WATCH] 2 signals, strength 1.18
+## 713. Sun Communities, Inc. (SUI) -- [WATCH] 2 signals, strength 1.18
 - **Fundamentals**: EPS growth 959.3% YoY
 - **Technical**: Outperforming S&P 500 by 2.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 959.3% YoY {+1.00} || Technical +0.18 = Outperforming S&P 500 by 2.7pts (20d) {+0.18}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -36.2% despite 959.3% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 726. Marsh (MRSH) -- [WATCH] 2 signals, strength 1.18
+## 714. Marsh (MRSH) -- [WATCH] 2 signals, strength 1.18
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.3pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month
 - **Score breakdown**: Technical +0.98 = Outperforming S&P 500 by 9.3pts (20d) {+0.62} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.20 = Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 727. IDEX Corporation (IEX) -- [WATCH] 2 signals, strength 1.18
+## 715. IDEX Corporation (IEX) -- [WATCH] 2 signals, strength 1.18
 - **Fundamentals**: EPS growth 14.0% YoY; Quality checklist passed (D/E 0.45, Current ratio 2.86, Net margin 14.7%)
 - **Technical**: Outperforming S&P 500 by 2.3pts (20d)
 - **Score breakdown**: Fundamentals +1.03 = Quality checklist passed (D/E 0.45, Current ratio 2.86, Net margin 14.7%) {+0.75} ;; EPS growth 14.0% YoY {+0.28} || Technical +0.15 = Outperforming S&P 500 by 2.3pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 728. Option Care Health, Inc. (OPCH) -- [WATCH] 2 signals, strength 1.18
+## 716. Option Care Health, Inc. (OPCH) -- [WATCH] 2 signals, strength 1.18
 - **Fundamentals**: EPS growth 10.1% YoY; Quality checklist passed (D/E 0.88, Current ratio 1.53, ROE 16.4%)
 - **Technical**: Outperforming S&P 500 by 3.4pts (20d)
 - **Score breakdown**: Fundamentals +0.95 = Quality checklist passed (D/E 0.88, Current ratio 1.53, ROE 16.4%) {+0.75} ;; EPS growth 10.1% YoY {+0.20} || Technical +0.23 = Outperforming S&P 500 by 3.4pts (20d) {+0.23}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 729. OneMain Holdings, Inc. (OMF) -- [WATCH] 2 signals, strength 1.18
+## 717. OneMain Holdings, Inc. (OMF) -- [WATCH] 2 signals, strength 1.18
 - **Fundamentals**: EPS growth 11.5% YoY; Quality checklist passed (Current ratio 7.19, ROE 22.6%, Net margin 11.8%)
 - **Technical**: Outperforming S&P 500 by 3.0pts (20d)
 - **Score breakdown**: Fundamentals +0.98 = Quality checklist passed (Current ratio 7.19, ROE 22.6%, Net margin 11.8%) {+0.75} ;; EPS growth 11.5% YoY {+0.23} || Technical +0.20 = Outperforming S&P 500 by 3.0pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 730. Parker-Hannifin Corporation (PH) -- [WATCH] 2 signals, strength 1.18
+## 718. Parker-Hannifin Corporation (PH) -- [WATCH] 2 signals, strength 1.18
 - **Fundamentals**: Revenue growth 11.9% YoY; Quality checklist passed (D/E 0.55, ROE 24.7%, Net margin 16.6%)
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = Quality checklist passed (D/E 0.55, ROE 24.7%, Net margin 16.6%) {+0.75} ;; Revenue growth 11.9% YoY {+0.24} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 731. Syndax Pharmaceuticals, Inc. (SNDX) -- [WATCH] 2 signals, strength 1.17
+## 719. Syndax Pharmaceuticals, Inc. (SNDX) -- [WATCH] 2 signals, strength 1.17
 - **Fundamentals**: Revenue growth 159.7% YoY
 - **Technical**: Outperforming S&P 500 by 2.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 159.7% YoY {+1.00} || Technical +0.17 = Outperforming S&P 500 by 2.5pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -72.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 732. Stifel Financial Corporation (SF) -- [WATCH] 2 signals, strength 1.17
+## 720. Stifel Financial Corporation (SF) -- [WATCH] 2 signals, strength 1.17
 - **Fundamentals**: EPS growth 23.0% YoY
 - **Technical**: RSI oversold (27.9)
 - **Score breakdown**: Fundamentals +0.77 = EPS growth 23.0% YoY {+0.77} || Technical +0.40 = RSI oversold (27.9) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 733. Crescent Energy Company (CRGY) -- [WATCH] 2 signals, strength 1.16
+## 721. Crescent Energy Company (CRGY) -- [WATCH] 2 signals, strength 1.16
 - **Fundamentals**: Revenue growth 33.5% YoY
 - **Technical**: Outperforming S&P 500 by 2.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.5% YoY {+1.00} || Technical +0.16 = Outperforming S&P 500 by 2.5pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 734. Pinterest, Inc. (PINS) -- [WATCH] 2 signals, strength 1.16
+## 722. Pinterest, Inc. (PINS) -- [WATCH] 2 signals, strength 1.16
 - **Fundamentals**: Revenue growth 15.4% YoY
 - **Technical**: Outperforming S&P 500 by 9.7pts (20d)
 - **Score breakdown**: Fundamentals +0.51 = Revenue growth 15.4% YoY {+0.51} || Technical +0.65 = Outperforming S&P 500 by 9.7pts (20d) {+0.65}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 735. Tyler Technologies, Inc. (TYL) -- [WATCH] 2 signals, strength 1.15
+## 723. Tyler Technologies, Inc. (TYL) -- [WATCH] 2 signals, strength 1.15
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.0pts (20d)
 - **Fundamentals**: EPS growth 10.6% YoY
 - **Score breakdown**: Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.0pts (20d) {+0.20} || Fundamentals +0.35 = EPS growth 10.6% YoY {+0.35}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 736. MSC Industrial Direct Company, Inc. (MSM) -- [WATCH] 2 signals, strength 1.15
+## 724. MSC Industrial Direct Company, Inc. (MSM) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: EPS growth 11.5% YoY; Quality checklist passed (D/E 0.33, Current ratio 1.78, ROE 15.9%)
 - **Technical**: Outperforming S&P 500 by 2.6pts (20d)
 - **Score breakdown**: Fundamentals +0.98 = Quality checklist passed (D/E 0.33, Current ratio 1.78, ROE 15.9%) {+0.75} ;; EPS growth 11.5% YoY {+0.23} || Technical +0.17 = Outperforming S&P 500 by 2.6pts (20d) {+0.17}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 737. AMC Entertainment Holdings, Inc. (AMC) -- [WATCH] 2 signals, strength 1.15
+## 725. AMC Entertainment Holdings, Inc. (AMC) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: Revenue growth 15.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.5pts (20d)
 - **Score breakdown**: Fundamentals +0.53 = Revenue growth 15.9% YoY {+0.53} || Technical +0.62 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.5pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 738. Yum China Holdings, Inc. (YUMC) -- [WATCH] 2 signals, strength 1.15
+## 726. Yum China Holdings, Inc. (YUMC) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: EPS growth 18.7% YoY
 - **Technical**: Outperforming S&P 500 by 7.9pts (20d)
 - **Score breakdown**: Fundamentals +0.62 = EPS growth 18.7% YoY {+0.62} || Technical +0.53 = Outperforming S&P 500 by 7.9pts (20d) {+0.53}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 739. Build-A-Bear Workshop, Inc. (BBW) -- [WATCH] 2 signals, strength 1.15
-- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 1.54, ROE 33.1%)
+## 727. Build-A-Bear Workshop, Inc. (BBW) -- [WATCH] 2 signals, strength 1.15
+- **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 1.54, ROE 29.6%)
 - **Technical**: RSI oversold (29.7)
-- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 1.54, ROE 33.1%) {+0.75} || Technical +0.40 = RSI oversold (29.7) {+0.40}
+- **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 1.54, ROE 29.6%) {+0.75} || Technical +0.40 = RSI oversold (29.7) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 740. Noah Holdings Limited American Depositary Shares (NOAH) -- [WATCH] 2 signals, strength 1.15
+## 728. Noah Holdings Limited American Depositary Shares (NOAH) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 4.46, Net margin 18.8%)
 - **Technical**: RSI oversold (25.4)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 4.46, Net margin 18.8%) {+0.75} || Technical +0.40 = RSI oversold (25.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 741. Upwork Inc. (UPWK) -- [WATCH] 2 signals, strength 1.15
+## 729. Upwork Inc. (UPWK) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: Quality checklist passed (D/E 0.57, ROE 16.9%, Net margin 13.5%)
 - **Technical**: RSI oversold (26.3)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.57, ROE 16.9%, Net margin 13.5%) {+0.75} || Technical +0.40 = RSI oversold (26.3) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 742. MINISO Group Holding Limited American Depositary Shares, each representing four (MNSO) -- [WATCH] 2 signals, strength 1.15
+## 730. MINISO Group Holding Limited American Depositary Shares, each representing four (MNSO) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: Revenue growth 22.5% YoY
 - **Technical**: RSI oversold (24.4)
 - **Score breakdown**: Fundamentals +0.75 = Revenue growth 22.5% YoY {+0.75} || Technical +0.40 = RSI oversold (24.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 743. Norwegian Cruise Line Holdings Ltd. (NCLH) -- [WATCH] 2 signals, strength 1.15
+## 731. Norwegian Cruise Line Holdings Ltd. (NCLH) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: EPS growth 37.3% YoY
 - **Technical**: Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 37.3% YoY {+1.00} || Technical +0.15 = Outperforming S&P 500 by 2.2pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 
-## 744. Western Midstream Partners, LP Common Units Representing Limited Partner Interests (WES) -- [WATCH] 2 signals, strength 1.15
+## 732. Western Midstream Partners, LP Common Units Representing Limited Partner Interests (WES) -- [WATCH] 2 signals, strength 1.15
 - **Fundamentals**: Revenue growth 22.3% YoY
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +0.74 = Revenue growth 22.3% YoY {+0.74} || Technical +0.40 = Outperforming S&P 500 by 6.1pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 745. Royal Caribbean Cruises Ltd. (RCL) -- [WATCH] 2 signals, strength 1.14
+## 733. Royal Caribbean Cruises Ltd. (RCL) -- [WATCH] 2 signals, strength 1.14
 - **Fundamentals**: EPS growth 14.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +0.48 = EPS growth 14.3% YoY {+0.48} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.7pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 746. Erasca, Inc. (ERAS) -- [WATCH] 2 signals, strength 1.14
+## 734. Erasca, Inc. (ERAS) -- [WATCH] 2 signals, strength 1.14
 - **Technical**: Outperforming S&P 500 by 14.1pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 14 buy/strongBuy vs. 13 last month
 - **Score breakdown**: Technical +0.94 = Outperforming S&P 500 by 14.1pts (20d) {+0.94} || Fundamentals +0.20 = Analyst sentiment improving: 14 buy/strongBuy vs. 13 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 747. Rollins, Inc. (ROL) -- [WATCH] 2 signals, strength 1.14
+## 735. Rollins, Inc. (ROL) -- [WATCH] 2 signals, strength 1.14
 - **Fundamentals**: Quality checklist passed (D/E 0.44, ROE 37.7%, Net margin 13.2%); Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month
 - **Technical**: Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = Quality checklist passed (D/E 0.44, ROE 37.7%, Net margin 13.2%) {+0.75} ;; Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month {+0.24} || Technical +0.15 = Outperforming S&P 500 by 2.2pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 748. Phillips Edison & Company, Inc. (PECO) -- [WATCH] 2 signals, strength 1.14
+## 736. Phillips Edison & Company, Inc. (PECO) -- [WATCH] 2 signals, strength 1.14
 - **Fundamentals**: EPS growth 119.9% YoY
 - **Technical**: Outperforming S&P 500 by 2.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 119.9% YoY {+1.00} || Technical +0.14 = Outperforming S&P 500 by 2.1pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 749. Stevanato Group S.p.A. (STVN) -- [WATCH] 2 signals, strength 1.14
+## 737. Stevanato Group S.p.A. (STVN) -- [WATCH] 2 signals, strength 1.14
 - **Fundamentals**: Quality checklist passed (D/E 0.32, Current ratio 1.76, Net margin 11.2%)
 - **Technical**: Outperforming S&P 500 by 5.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.32, Current ratio 1.76, Net margin 11.2%) {+0.75} || Technical +0.39 = Outperforming S&P 500 by 5.8pts (20d) {+0.39}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 750. Zoetis Inc. (ZTS) -- [WATCH] 2 signals, strength 1.14
+## 738. Zoetis Inc. (ZTS) -- [WATCH] 2 signals, strength 1.14
 - **Fundamentals**: Quality checklist passed (Current ratio 3.12, ROE 76.4%, Net margin 26.1%)
 - **Technical**: Outperforming S&P 500 by 5.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (Current ratio 3.12, ROE 76.4%, Net margin 26.1%) {+0.75} || Technical +0.39 = Outperforming S&P 500 by 5.8pts (20d) {+0.39}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 751. Brookfield Corporation Ltd. Class A Limited Voting Shares (BN) -- [WATCH] 2 signals, strength 1.13
+## 739. Brookfield Corporation Ltd. Class A Limited Voting Shares (BN) -- [WATCH] 2 signals, strength 1.13
 - **Fundamentals**: EPS growth 184.2% YoY
 - **Technical**: Outperforming S&P 500 by 2.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 184.2% YoY {+1.00} || Technical +0.13 = Outperforming S&P 500 by 2.0pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 752. Manulife Financial Corporation (MFC) -- [WATCH] 2 signals, strength 1.13
+## 740. Manulife Financial Corporation (MFC) -- [WATCH] 2 signals, strength 1.13
 - **Fundamentals**: EPS growth 11.9% YoY
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +0.40 = EPS growth 11.9% YoY {+0.40} || Technical +0.73 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 0.8pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 753. CCC Intelligent Solutions Holdings Inc. (CCC) -- [WATCH] 2 signals, strength 1.13
+## 741. CCC Intelligent Solutions Holdings Inc. (CCC) -- [WATCH] 2 signals, strength 1.13
 - **Fundamentals**: Revenue growth 11.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.0pts (20d)
 - **Score breakdown**: Fundamentals +0.37 = Revenue growth 11.1% YoY {+0.37} || Technical +0.76 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.0pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 754. W. P. Carey Inc. REIT (WPC) -- [WATCH] 2 signals, strength 1.13
+## 742. W. P. Carey Inc. REIT (WPC) -- [WATCH] 2 signals, strength 1.13
 - **Fundamentals**: EPS growth 74.8% YoY
 - **Technical**: Outperforming S&P 500 by 1.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 74.8% YoY {+1.00} || Technical +0.13 = Outperforming S&P 500 by 1.9pts (20d) {+0.13}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 755. Prologis, Inc. (PLD) -- [WATCH] 2 signals, strength 1.12
+## 743. Prologis, Inc. (PLD) -- [WATCH] 2 signals, strength 1.12
 - **Fundamentals**: EPS growth 32.1% YoY
 - **Technical**: Outperforming S&P 500 by 1.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 32.1% YoY {+1.00} || Technical +0.12 = Outperforming S&P 500 by 1.9pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 756. WESCO International, Inc. (WCC) -- [WATCH] 2 signals, strength 1.12
+## 744. WESCO International, Inc. (WCC) -- [WATCH] 2 signals, strength 1.12
 - **Fundamentals**: Revenue growth 13.5% YoY; EPS growth 21.2% YoY
 - **Technical**: Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +0.98 = EPS growth 21.2% YoY {+0.71} ;; Revenue growth 13.5% YoY {+0.27} || Technical +0.15 = Outperforming S&P 500 by 2.2pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 757. Alamar Biosciences, Inc. (ALMR) -- [WATCH] 2 signals, strength 1.12
+## 745. Alamar Biosciences, Inc. (ALMR) -- [WATCH] 2 signals, strength 1.12
 - **Fundamentals**: Revenue growth 82.1% YoY
 - **Technical**: Outperforming S&P 500 by 1.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 82.1% YoY {+1.00} || Technical +0.12 = Outperforming S&P 500 by 1.8pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -53.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 758. Altria Group, Inc. (MO) -- [WATCH] 2 signals, strength 1.12
+## 746. Altria Group, Inc. (MO) -- [WATCH] 2 signals, strength 1.12
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.9pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 11 buy/strongBuy vs. 11 last month
 - **Score breakdown**: Technical +0.92 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.9pts (20d) {+0.32} || Fundamentals +0.20 = Analyst sentiment improving: 11 buy/strongBuy vs. 11 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 759. RB Global, Inc. (RBA) -- [WATCH] 2 signals, strength 1.12
+## 747. RB Global, Inc. (RBA) -- [WATCH] 2 signals, strength 1.12
 - **Fundamentals**: Revenue growth 11.1% YoY; EPS growth 21.0% YoY
 - **Technical**: Outperforming S&P 500 by 2.9pts (20d)
 - **Score breakdown**: Fundamentals +0.92 = EPS growth 21.0% YoY {+0.70} ;; Revenue growth 11.1% YoY {+0.22} || Technical +0.20 = Outperforming S&P 500 by 2.9pts (20d) {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 760. Leonardo DRS, Inc. (DRS) -- [WATCH] 2 signals, strength 1.11
+## 748. Leonardo DRS, Inc. (DRS) -- [WATCH] 2 signals, strength 1.11
 - **Fundamentals**: EPS growth 38.0% YoY
 - **Technical**: Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 38.0% YoY {+1.00} || Technical +0.11 = Outperforming S&P 500 by 1.7pts (20d) {+0.12}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 761. Natera, Inc. (NTRA) -- [WATCH] 2 signals, strength 1.11
+## 749. Natera, Inc. (NTRA) -- [WATCH] 2 signals, strength 1.11
 - **Fundamentals**: Revenue growth 37.4% YoY
 - **Technical**: Outperforming S&P 500 by 1.7pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 37.4% YoY {+1.00} || Technical +0.11 = Outperforming S&P 500 by 1.7pts (20d) {+0.11}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -5.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 762. Choice Hotels International, Inc. (CHH) -- [WATCH] 2 signals, strength 1.11
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.8pts (20d)
-- **Fundamentals**: Analyst sentiment improving: 3 buy/strongBuy vs. 2 last month
-- **Score breakdown**: Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.8pts (20d) {+0.31} || Fundamentals +0.20 = Analyst sentiment improving: 3 buy/strongBuy vs. 2 last month {+0.20}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 763. Diamondback Energy, Inc. (FANG) -- [WATCH] 2 signals, strength 1.11
+## 750. Diamondback Energy, Inc. (FANG) -- [WATCH] 2 signals, strength 1.11
 - **Fundamentals**: Revenue growth 21.1% YoY
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +0.70 = Revenue growth 21.1% YoY {+0.70} || Technical +0.40 = Outperforming S&P 500 by 6.1pts (20d) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 764. Vontier Corporation (VNT) -- [WATCH] 2 signals, strength 1.11
+## 751. Vontier Corporation (VNT) -- [WATCH] 2 signals, strength 1.11
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.7pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month
 - **Score breakdown**: Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.7pts (20d) {+0.31} || Fundamentals +0.20 = Analyst sentiment improving: 10 buy/strongBuy vs. 9 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 765. Thomson Reuters Corp (TRI) -- [WATCH] 2 signals, strength 1.11
-- **Fundamentals**: Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.7pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month {+0.20} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.7pts (20d) {+0.31}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 766. Republic Services, Inc. (RSG) -- [WATCH] 2 signals, strength 1.10
+## 752. Republic Services, Inc. (RSG) -- [WATCH] 2 signals, strength 1.10
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.1pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 20 buy/strongBuy vs. 18 last month
 - **Score breakdown**: Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.1pts (20d) {+0.20} || Fundamentals +0.30 = Analyst sentiment improving: 20 buy/strongBuy vs. 18 last month {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 767. Securitize Corp. (SECZ) -- [WATCH] 2 signals, strength 1.10
+## 753. Securitize Corp. (SECZ) -- [WATCH] 2 signals, strength 1.10
 - **Fundamentals**: Analyst sentiment improving: 13 buy/strongBuy vs. 10 last month
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.40 = Analyst sentiment improving: 13 buy/strongBuy vs. 10 last month {+0.40} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 768. CVS Health Corporation (CVS) -- [WATCH] 2 signals, strength 1.10
+## 754. CVS Health Corporation (CVS) -- [WATCH] 2 signals, strength 1.10
 - **Fundamentals**: EPS growth 2150.2% YoY
 - **Technical**: Outperforming S&P 500 by 1.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 2150.2% YoY {+1.00} || Technical +0.10 = Outperforming S&P 500 by 1.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 769. SI-BONE, Inc. (SIBN) -- [WATCH] 2 signals, strength 1.10
+## 755. SI-BONE, Inc. (SIBN) -- [WATCH] 2 signals, strength 1.10
 - **Fundamentals**: Revenue growth 14.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +0.47 = Revenue growth 14.0% YoY {+0.47} || Technical +0.63 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.8pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -6.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 770. DNOW Inc. (DNOW) -- [WATCH] 2 signals, strength 1.10
+## 756. DNOW Inc. (DNOW) -- [WATCH] 2 signals, strength 1.10
 - **Fundamentals**: Revenue growth 96.8% YoY
 - **Technical**: Outperforming S&P 500 by 1.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 96.8% YoY {+1.00} || Technical +0.10 = Outperforming S&P 500 by 1.5pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 771. PepsiCo, Inc. (PEP) -- [WATCH] 2 signals, strength 1.10
+## 757. PepsiCo, Inc. (PEP) -- [WATCH] 2 signals, strength 1.10
 - **Fundamentals**: EPS growth 51.3% YoY
 - **Technical**: Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 51.3% YoY {+1.00} || Technical +0.10 = Outperforming S&P 500 by 1.4pts (20d) {+0.10}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 2 sell/strongSell vs. 1 last month
 
-## 772. Csquare, Inc. (CSQR) -- [WATCH] 2 signals, strength 1.09
+## 758. Csquare, Inc. (CSQR) -- [WATCH] 2 signals, strength 1.09
 - **Fundamentals**: Revenue growth 16.2% YoY; Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month
 - **Technical**: Outperforming S&P 500 by 5.5pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = Revenue growth 16.2% YoY {+0.54} ;; Analyst sentiment improving: 14 buy/strongBuy vs. 12 last month {+0.18} || Technical +0.37 = Outperforming S&P 500 by 5.5pts (20d) {+0.37}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -15.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 773. MiniMed Group, Inc. (MMED) -- [WATCH] 2 signals, strength 1.08
-- **Fundamentals**: Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month
-- **Technical**: Outperforming S&P 500 by 13.3pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 17 buy/strongBuy vs. 16 last month {+0.20} || Technical +0.88 = Outperforming S&P 500 by 13.3pts (20d) {+0.88}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -8.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-
-## 774. AtriCure, Inc. (ATRC) -- [WATCH] 2 signals, strength 1.08
+## 759. AtriCure, Inc. (ATRC) -- [WATCH] 2 signals, strength 1.08
 - **Fundamentals**: Revenue growth 13.8% YoY
 - **Technical**: Outperforming S&P 500 by 9.4pts (20d)
 - **Score breakdown**: Fundamentals +0.46 = Revenue growth 13.8% YoY {+0.46} || Technical +0.62 = Outperforming S&P 500 by 9.4pts (20d) {+0.62}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 775. Regency Centers Corporation (REG) -- [WATCH] 2 signals, strength 1.08
+## 760. Regency Centers Corporation (REG) -- [WATCH] 2 signals, strength 1.08
 - **Fundamentals**: EPS growth 26.8% YoY
 - **Technical**: Outperforming S&P 500 by 2.8pts (20d)
 - **Score breakdown**: Fundamentals +0.89 = EPS growth 26.8% YoY {+0.89} || Technical +0.19 = Outperforming S&P 500 by 2.8pts (20d) {+0.19}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 776. CBRE Group Inc (CBRE) -- [WATCH] 2 signals, strength 1.08
+## 761. CBRE Group Inc (CBRE) -- [WATCH] 2 signals, strength 1.08
 - **Fundamentals**: Revenue growth 14.2% YoY; EPS growth 15.4% YoY
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +0.80 = EPS growth 15.4% YoY {+0.51} ;; Revenue growth 14.2% YoY {+0.28} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 777. Disc Medicine, Inc. (IRON) -- [WATCH] 2 signals, strength 1.07
+## 762. Disc Medicine, Inc. (IRON) -- [WATCH] 2 signals, strength 1.07
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.8pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month
 - **Score breakdown**: Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.8pts (20d) {+0.27} || Fundamentals +0.20 = Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 778. MeiraGTx Holdings plc (MGTX) -- [WATCH] 2 signals, strength 1.07
+## 763. MeiraGTx Holdings plc (MGTX) -- [WATCH] 2 signals, strength 1.07
 - **Fundamentals**: Revenue growth 1365.9% YoY
 - **Technical**: Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 1365.9% YoY {+1.00} || Technical +0.07 = Outperforming S&P 500 by 1.0pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 779. Lionsgate Studios Corp (LION) -- [WATCH] 2 signals, strength 1.07
+## 764. Lionsgate Studios Corp (LION) -- [WATCH] 2 signals, strength 1.07
 - **Technical**: Price above rising 50/200-day MAs
 - **Fundamentals**: Revenue growth 14.0% YoY
 - **Score breakdown**: Technical +0.60 = Price above rising 50/200-day MAs {+0.60} || Fundamentals +0.47 = Revenue growth 14.0% YoY {+0.47}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 780. Lazard, Inc. (LAZ) -- [WATCH] 2 signals, strength 1.06
+## 765. Lazard, Inc. (LAZ) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: Analyst sentiment improving: 8 buy/strongBuy vs. 7 last month
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 4.1pts (20d)
 - **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 8 buy/strongBuy vs. 7 last month {+0.20} || Technical +0.86 = MACD bullish crossover {+0.70} ;; Outperforming S&P 500 by 4.1pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 781. Knife Riv Holding Co. (KNF) -- [WATCH] 2 signals, strength 1.06
+## 766. Knife Riv Holding Co. (KNF) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: Revenue growth 10.9% YoY
 - **Technical**: MACD bullish crossover
 - **Score breakdown**: Fundamentals +0.36 = Revenue growth 10.9% YoY {+0.36} || Technical +0.70 = MACD bullish crossover {+0.70}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 782. Kroger Company (The) (KR) -- [WATCH] 2 signals, strength 1.06
+## 767. Kroger Company (The) (KR) -- [WATCH] 2 signals, strength 1.06
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.5pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 22 buy/strongBuy vs. 21 last month
 - **Score breakdown**: Technical +0.86 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.5pts (20d) {+0.26} || Fundamentals +0.20 = Analyst sentiment improving: 22 buy/strongBuy vs. 21 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 783. The Bank of New York Mellon Corporation (BNY) -- [WATCH] 2 signals, strength 1.06
+## 768. The Bank of New York Mellon Corporation (BNY) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: EPS growth 29.8% YoY
 - **Technical**: Outperforming S&P 500 by 1.0pts (20d)
 - **Score breakdown**: Fundamentals +0.99 = EPS growth 29.8% YoY {+0.99} || Technical +0.07 = Outperforming S&P 500 by 1.0pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 784. Dover Corporation (DOV) -- [WATCH] 2 signals, strength 1.06
+## 769. Dover Corporation (DOV) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: Quality checklist passed (D/E 0.45, Current ratio 1.79, ROE 15.4%, Net margin 13.6%)
 - **Technical**: Outperforming S&P 500 by 0.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.45, Current ratio 1.79, ROE 15.4%, Net margin 13.6%) {+1.00} || Technical +0.06 = Outperforming S&P 500 by 0.9pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 785. MannKind Corporation (MNKD) -- [WATCH] 2 signals, strength 1.06
+## 770. MannKind Corporation (MNKD) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: Revenue growth 31.7% YoY
 - **Technical**: Outperforming S&P 500 by 0.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 31.7% YoY {+1.00} || Technical +0.06 = Outperforming S&P 500 by 0.9pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -17.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 786. Rocket Lab Corporation (RKLB) -- [WATCH] 2 signals, strength 1.06
+## 771. Rocket Lab Corporation (RKLB) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: Revenue growth 59.0% YoY
 - **Technical**: Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 59.0% YoY {+1.00} || Technical +0.06 = Outperforming S&P 500 by 0.8pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -25.7% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 787. Kite Realty Group Trust (KRG) -- [WATCH] 2 signals, strength 1.06
+## 772. Kite Realty Group Trust (KRG) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: EPS growth 156.1% YoY
 - **Technical**: Outperforming S&P 500 by 0.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 156.1% YoY {+1.00} || Technical +0.06 = Outperforming S&P 500 by 0.8pts (20d) {+0.06}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 
-## 788. Revolve Group, Inc. (RVLV) -- [WATCH] 2 signals, strength 1.06
+## 773. Ameren Corporation (AEE) -- [WATCH] 2 signals, strength 1.06
+- **Fundamentals**: EPS growth 10.7% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.5pts (20d)
+- **Score breakdown**: Fundamentals +0.36 = EPS growth 10.7% YoY {+0.36} || Technical +0.70 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.5pts (20d) {+0.10}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+
+## 774. Revolve Group, Inc. (RVLV) -- [WATCH] 2 signals, strength 1.06
 - **Fundamentals**: Revenue growth 14.7% YoY; EPS growth 18.8% YoY
 - **Technical**: Outperforming S&P 500 by 2.0pts (20d)
 - **Score breakdown**: Fundamentals +0.92 = EPS growth 18.8% YoY {+0.63} ;; Revenue growth 14.7% YoY {+0.29} || Technical +0.14 = Outperforming S&P 500 by 2.0pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 789. Snap Inc. (SNAP) -- [WATCH] 2 signals, strength 1.05
+## 775. Snap Inc. (SNAP) -- [WATCH] 2 signals, strength 1.05
 - **Fundamentals**: Revenue growth 13.8% YoY
 - **Technical**: Outperforming S&P 500 by 8.9pts (20d)
 - **Score breakdown**: Fundamentals +0.46 = Revenue growth 13.8% YoY {+0.46} || Technical +0.59 = Outperforming S&P 500 by 8.9pts (20d) {+0.59}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 790. Mercury Systems Inc (MRCY) -- [WATCH] 2 signals, strength 1.05
+## 776. Mercury Systems Inc (MRCY) -- [WATCH] 2 signals, strength 1.05
 - **Fundamentals**: Analyst sentiment improving: 17 buy/strongBuy vs. 15 last month
 - **Technical**: Outperforming S&P 500 by 12.7pts (20d)
 - **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 17 buy/strongBuy vs. 15 last month {+0.20} || Technical +0.85 = Outperforming S&P 500 by 12.7pts (20d) {+0.85}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 791. Revvity, Inc. (RVTY) -- [WATCH] 2 signals, strength 1.05
+## 777. Revvity, Inc. (RVTY) -- [WATCH] 2 signals, strength 1.05
 - **Fundamentals**: EPS growth 13.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 0.2pts (20d)
 - **Score breakdown**: Fundamentals +0.44 = EPS growth 13.1% YoY {+0.44} || Technical +0.61 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.2pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 792. Avista Corporation (AVA) -- [WATCH] 2 signals, strength 1.04
+## 778. Avista Corporation (AVA) -- [WATCH] 2 signals, strength 1.04
 - **Fundamentals**: EPS growth 26.9% YoY
 - **Technical**: Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +0.90 = EPS growth 26.9% YoY {+0.90} || Technical +0.15 = Outperforming S&P 500 by 2.2pts (20d) {+0.15}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 793. The Magnum Ice Cream Company N.V. (MICC) -- [WATCH] 2 signals, strength 1.04
-- **Fundamentals**: Analyst sentiment improving: 11 buy/strongBuy vs. 11 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.0pts (20d)
-- **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 11 buy/strongBuy vs. 11 last month {+0.20} || Technical +0.84 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.0pts (20d) {+0.24}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 794. Central Bancompany, Inc. (CBC) -- [WATCH] 2 signals, strength 1.04
+## 779. Central Bancompany, Inc. (CBC) -- [WATCH] 2 signals, strength 1.04
 - **Fundamentals**: EPS growth 19.2% YoY
 - **Technical**: RSI oversold (25.9)
 - **Score breakdown**: Fundamentals +0.64 = EPS growth 19.2% YoY {+0.64} || Technical +0.40 = RSI oversold (25.9) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 795. Genius Sports Limited (GENI) -- [WATCH] 2 signals, strength 1.04
+## 780. Genius Sports Limited (GENI) -- [WATCH] 2 signals, strength 1.04
 - **Fundamentals**: Revenue growth 47.9% YoY
 - **Technical**: Outperforming S&P 500 by 0.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 47.9% YoY {+1.00} || Technical +0.04 = Outperforming S&P 500 by 0.5pts (20d) {+0.04}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -18.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 796. Trane Technologies plc (TT) -- [WATCH] 2 signals, strength 1.04
+## 781. Trane Technologies plc (TT) -- [WATCH] 2 signals, strength 1.04
 - **Fundamentals**: Revenue growth 10.3% YoY; Quality checklist passed (D/E 0.54, ROE 36.1%, Net margin 13.6%)
 - **Technical**: Outperforming S&P 500 by 1.2pts (20d)
 - **Score breakdown**: Fundamentals +0.96 = Quality checklist passed (D/E 0.54, ROE 36.1%, Net margin 13.6%) {+0.75} ;; Revenue growth 10.3% YoY {+0.21} || Technical +0.08 = Outperforming S&P 500 by 1.2pts (20d) {+0.08}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 797. Stewart Information Services Corporation (STC) -- [WATCH] 2 signals, strength 1.03
+## 782. Stewart Information Services Corporation (STC) -- [WATCH] 2 signals, strength 1.03
 - **Fundamentals**: Revenue growth 20.3% YoY; EPS growth 10.9% YoY
 - **Technical**: Outperforming S&P 500 by 2.1pts (20d)
 - **Score breakdown**: Fundamentals +0.90 = Revenue growth 20.3% YoY {+0.68} ;; EPS growth 10.9% YoY {+0.22} || Technical +0.14 = Outperforming S&P 500 by 2.1pts (20d) {+0.14}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 798. Ameren Corporation (AEE) -- [WATCH] 2 signals, strength 1.03
-- **Fundamentals**: EPS growth 10.7% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.8pts (20d)
-- **Score breakdown**: Fundamentals +0.36 = EPS growth 10.7% YoY {+0.36} || Technical +0.67 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.8pts (20d) {+0.07}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-
-## 799. WhiteFiber, Inc. (WYFI) -- [WATCH] 2 signals, strength 1.03
+## 783. WhiteFiber, Inc. (WYFI) -- [WATCH] 2 signals, strength 1.03
 - **Fundamentals**: Revenue growth 39.4% YoY
 - **Technical**: Outperforming S&P 500 by 0.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 39.4% YoY {+1.00} || Technical +0.03 = Outperforming S&P 500 by 0.4pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -132.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 800. FedEx Corporation (FDX) -- [WATCH] 2 signals, strength 1.03
+## 784. FedEx Corporation (FDX) -- [WATCH] 2 signals, strength 1.03
 - **Fundamentals**: EPS growth 97.2% YoY
 - **Technical**: Outperforming S&P 500 by 0.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 97.2% YoY {+1.00} || Technical +0.03 = Outperforming S&P 500 by 0.4pts (20d) {+0.03}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 801. DPC Holdings PLC (DPC) -- [WATCH] 2 signals, strength 1.02
+## 785. DPC Holdings PLC (DPC) -- [WATCH] 2 signals, strength 1.02
 - **Fundamentals**: Revenue growth 26.1% YoY
 - **Technical**: Outperforming S&P 500 by 2.3pts (20d)
 - **Score breakdown**: Fundamentals +0.87 = Revenue growth 26.1% YoY {+0.87} || Technical +0.16 = Outperforming S&P 500 by 2.3pts (20d) {+0.16}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -26.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 802. Central Garden & Pet Company (CENTA) -- [WATCH] 2 signals, strength 1.02
+## 786. Central Garden & Pet Company (CENTA) -- [WATCH] 2 signals, strength 1.02
 - **Fundamentals**: EPS growth 18.7% YoY
 - **Technical**: RSI oversold (16.4)
 - **Score breakdown**: Fundamentals +0.62 = EPS growth 18.7% YoY {+0.62} || Technical +0.40 = RSI oversold (16.4) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 803. Gartner, Inc. (IT) -- [WATCH] 2 signals, strength 1.02
+## 787. Gartner, Inc. (IT) -- [WATCH] 2 signals, strength 1.02
 - **Fundamentals**: EPS growth 23.0% YoY
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +0.77 = EPS growth 23.0% YoY {+0.77} || Technical +0.26 = Outperforming S&P 500 by 3.8pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 9 sell/strongSell vs. 2 last month
 
-## 804. MP Materials Corp. (MP) -- [WATCH] 2 signals, strength 1.02
+## 788. MP Materials Corp. (MP) -- [WATCH] 2 signals, strength 1.02
 - **Fundamentals**: Revenue growth 111.7% YoY
 - **Technical**: Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 111.7% YoY {+1.00} || Technical +0.02 = Outperforming S&P 500 by 0.3pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -8.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 805. Element Solutions Inc. (ESI) -- [WATCH] 2 signals, strength 1.02
+## 789. Element Solutions Inc. (ESI) -- [WATCH] 2 signals, strength 1.02
 - **Fundamentals**: Revenue growth 39.6% YoY
 - **Technical**: Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 39.6% YoY {+1.00} || Technical +0.02 = Outperforming S&P 500 by 0.3pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 806. MercadoLibre, Inc. (MELI) -- [WATCH] 2 signals, strength 1.02
+## 790. MercadoLibre, Inc. (MELI) -- [WATCH] 2 signals, strength 1.02
 - **Fundamentals**: Revenue growth 47.1% YoY
 - **Technical**: Outperforming S&P 500 by 0.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 47.1% YoY {+1.00} || Technical +0.02 = Outperforming S&P 500 by 0.3pts (20d) {+0.02}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 807. GeoVax Labs, Inc. (GOVX) -- [WATCH] 2 signals, strength 1.01
+## 791. GeoVax Labs, Inc. (GOVX) -- [WATCH] 2 signals, strength 1.01
 - **Fundamentals**: Revenue growth 212.6% YoY
 - **Technical**: Outperforming S&P 500 by 0.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 212.6% YoY {+1.00} || Technical +0.01 = Outperforming S&P 500 by 0.2pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -403.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 808. Zimmer Biomet Holdings, Inc. (ZBH) -- [WATCH] 2 signals, strength 1.01
+## 792. Zimmer Biomet Holdings, Inc. (ZBH) -- [WATCH] 2 signals, strength 1.01
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.8pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 12 buy/strongBuy vs. 10 last month
 - **Score breakdown**: Technical +0.71 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 2.8pts (20d) {+0.11} || Fundamentals +0.30 = Analyst sentiment improving: 12 buy/strongBuy vs. 10 last month {+0.30}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 809. Cohu, Inc. (COHU) -- [WATCH] 2 signals, strength 1.01
+## 793. Cohu, Inc. (COHU) -- [WATCH] 2 signals, strength 1.01
 - **Fundamentals**: Revenue growth 34.0% YoY
 - **Technical**: Outperforming S&P 500 by 0.2pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 34.0% YoY {+1.00} || Technical +0.01 = Outperforming S&P 500 by 0.2pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 810. Gilead Sciences, Inc. (GILD) -- [WATCH] 2 signals, strength 1.01
+## 794. Gilead Sciences, Inc. (GILD) -- [WATCH] 2 signals, strength 1.01
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.2pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 31 buy/strongBuy vs. 30 last month
 - **Score breakdown**: Technical +0.81 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.2pts (20d) {+0.21} || Fundamentals +0.20 = Analyst sentiment improving: 31 buy/strongBuy vs. 30 last month {+0.20}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -12.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
-## 811. Power Solutions International, Inc. (PSIX) -- [WATCH] 2 signals, strength 1.01
+## 795. Power Solutions International, Inc. (PSIX) -- [WATCH] 2 signals, strength 1.01
 - **Fundamentals**: Quality checklist passed (D/E 0.56, Current ratio 3.15, ROE 35.1%, Net margin 10.4%)
 - **Technical**: Outperforming S&P 500 by 0.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.56, Current ratio 3.15, ROE 35.1%, Net margin 10.4%) {+1.00} || Technical +0.01 = Outperforming S&P 500 by 0.1pts (20d) {+0.01}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 812. SiteOne Landscape Supply, Inc. (SITE) -- [WATCH] 2 signals, strength 1.01
+## 796. SiteOne Landscape Supply, Inc. (SITE) -- [WATCH] 2 signals, strength 1.01
 - **Fundamentals**: EPS growth 22.4% YoY
 - **Technical**: Outperforming S&P 500 by 3.9pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = EPS growth 22.4% YoY {+0.75} || Technical +0.26 = Outperforming S&P 500 by 3.9pts (20d) {+0.26}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 813. Versant Media Group, Inc. (VSNT) -- [WATCH] 2 signals, strength 1.00
+## 797. Versant Media Group, Inc. (VSNT) -- [WATCH] 2 signals, strength 1.00
 - **Fundamentals**: Quality checklist passed (D/E 0.10, Current ratio 4.02, Net margin 11.1%)
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.10, Current ratio 4.02, Net margin 11.1%) {+0.75} || Technical +0.25 = Outperforming S&P 500 by 3.8pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 814. Gabelli Equity Trust, Inc. (The) (GAB) -- [WATCH] 2 signals, strength 1.00
+## 798. Gabelli Equity Trust, Inc. (The) (GAB) -- [WATCH] 2 signals, strength 1.00
 - **Fundamentals**: Quality checklist passed (D/E 0.04, Current ratio 1.52, ROE 16.5%)
 - **Technical**: Outperforming S&P 500 by 3.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.04, Current ratio 1.52, ROE 16.5%) {+0.75} || Technical +0.25 = Outperforming S&P 500 by 3.8pts (20d) {+0.25}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 815. CarMax Inc (KMX) -- [WATCH] 2 signals, strength 1.00
-- **Fundamentals**: Analyst sentiment improving: 7 buy/strongBuy vs. 6 last month
-- **Technical**: MACD bullish crossover
-- **Score breakdown**: Fundamentals +0.30 = Analyst sentiment improving: 7 buy/strongBuy vs. 6 last month {+0.30} || Technical +0.70 = MACD bullish crossover {+0.70}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+## 799. Cboe Global Markets, Inc. (CBOE) -- [EXTENDED] 2 signals, strength 3.11 (raw 3.61, 1 extension flag) · 📅 Day 5
+- **Fundamentals**: Revenue growth 14.3% YoY; EPS growth 50.8% YoY; Quality checklist passed (D/E 0.28, Current ratio 1.87, ROE 26.8%, Net margin 28.1%)
+- **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
+- **Score breakdown**: Fundamentals +1.77 = EPS growth 50.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, Current ratio 1.87, ROE 26.8%, Net margin 28.1%) {+0.60} ;; Revenue growth 14.3% YoY {+0.17} || Technical +1.84 = Outperforming S&P 500 by 14.2pts (20d) {+0.95} ;; MACD bullish crossover {+0.42} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: stale alert (Day 5)
 
-## 816. AvePoint, Inc. (AVPT) -- [EXTENDED] 2 signals, strength 3.06 (raw 3.56, 1 extension flag)
+## 800. AvePoint, Inc. (AVPT) -- [EXTENDED] 2 signals, strength 3.06 (raw 3.56, 1 extension flag) · 📅 Day 3
 - **Fundamentals**: Revenue growth 23.7% YoY; EPS growth 44.5% YoY; Quality checklist passed (D/E 0.01, Current ratio 2.28, ROE 17.1%, Net margin 15.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 5.4% below all-time high ($19.99) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.88 = EPS growth 44.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.01, Current ratio 2.28, ROE 17.1%, Net margin 15.7%) {+0.60} ;; Revenue growth 23.7% YoY {+0.28} || Technical +1.67 = Outperforming S&P 500 by 16.3pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 5.4% below all-time high ($19.99) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: RSI overbought (77.8) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.6x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 817. ICICI Bank Limited (IBN) -- [EXTENDED] 2 signals, strength 2.88 (raw 3.38, 1 extension flag)
+## 801. ICICI Bank Limited (IBN) -- [EXTENDED] 2 signals, strength 2.88 (raw 3.38, 1 extension flag)
 - **Fundamentals**: Revenue growth 36.2% YoY; EPS growth 10.1% YoY; Quality checklist passed (D/E 0.63, ROE 15.9%, Net margin 27.2%)
 - **Technical**: MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.7pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.57 = Revenue growth 36.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.63, ROE 15.9%, Net margin 27.2%) {+0.45} ;; EPS growth 10.1% YoY {+0.12} || Technical +1.81 = Outperforming S&P 500 by 13.7pts (20d) {+0.92} ;; MACD bullish crossover {+0.42} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
@@ -5141,56 +5024,57 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 818. DHT Holdings, Inc. (DHT) -- [EXTENDED] 2 signals, strength 2.86 (raw 3.36, 1 extension flag) · 📅 Day 4
-- **Fundamentals**: Revenue growth 95.2% YoY; EPS growth 249.1% YoY; Quality checklist passed (D/E 0.38, Current ratio 2.80, ROE 54.9%, Net margin 73.8%); Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 24.0pts (20d)
-- **Score breakdown**: Fundamentals +2.00 = Revenue growth 95.2% YoY {+1.00} ;; EPS growth 249.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.38, Current ratio 2.80, ROE 54.9%, Net margin 73.8%) {+0.36} ;; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month {+0.04} || Technical +1.36 = Outperforming S&P 500 by 24.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (77.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 819. Atour Lifestyle Holdings Limited - American Depositary Shares (ATAT) -- [EXTENDED] 2 signals, strength 2.82 (raw 3.32, 1 extension flag) · 📅 Day 5
-- **Fundamentals**: Revenue growth 37.8% YoY; EPS growth 33.9% YoY; Quality checklist passed (D/E 0.07, Current ratio 1.97, ROE 53.3%, Net margin 15.5%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.5pts (20d)
-- **Score breakdown**: Fundamentals +1.96 = Revenue growth 37.8% YoY {+1.00} ;; EPS growth 33.9% YoY {+0.60} ;; Quality checklist passed (D/E 0.07, Current ratio 1.97, ROE 53.3%, Net margin 15.5%) {+0.36} || Technical +1.36 = Outperforming S&P 500 by 18.5pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: stale alert (Day 5)
-
-## 820. International Seaways, Inc. (INSW) -- [EXTENDED] 2 signals, strength 2.82 (raw 3.32, 1 extension flag)
+## 802. International Seaways, Inc. (INSW) -- [EXTENDED] 2 signals, strength 2.82 (raw 3.32, 1 extension flag) · 📅 Day 3
 - **Fundamentals**: Revenue growth 100.5% YoY; EPS growth 381.4% YoY; Quality checklist passed (D/E 0.28, Current ratio 3.71, ROE 47.6%, Net margin 68.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 17.8pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 100.5% YoY {+1.00} ;; EPS growth 381.4% YoY {+0.60} ;; Quality checklist passed (D/E 0.28, Current ratio 3.71, ROE 47.6%, Net margin 68.2%) {+0.36} || Technical +1.36 = Outperforming S&P 500 by 17.8pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (76.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 821. Nasdaq, Inc. (NDAQ) -- [EXTENDED] 2 signals, strength 2.76 (raw 3.26, 1 extension flag) · 📅 Day 3
+## 803. GigaCloud Technology Inc - Class A (GCT) -- [EXTENDED] 2 signals, strength 2.79 (raw 3.29, 1 extension flag) · 📅 Day 5
+- **Fundamentals**: Revenue growth 27.4% YoY; EPS growth 39.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.02, ROE 32.3%, Net margin 10.9%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.6pts (20d)
+- **Score breakdown**: Fundamentals +1.93 = EPS growth 39.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.02, ROE 32.3%, Net margin 10.9%) {+0.60} ;; Revenue growth 27.4% YoY {+0.33} || Technical +1.36 = Outperforming S&P 500 by 22.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: stale alert (Day 5)
+
+## 804. Nasdaq, Inc. (NDAQ) -- [EXTENDED] 2 signals, strength 2.76 (raw 3.26, 1 extension flag)
 - **Fundamentals**: Revenue growth 12.2% YoY; EPS growth 30.4% YoY; Quality checklist passed (D/E 0.74, ROE 17.3%, Net margin 22.7%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.0pts (20d); 52-week high confirmed by volume (2.1x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
-- **Score breakdown**: Fundamentals +1.60 = EPS growth 30.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.74, ROE 17.3%, Net margin 22.7%) {+0.45} ;; Revenue growth 12.2% YoY {+0.15} || Technical +1.66 = 52-week high confirmed by volume (2.1x average) {+0.75} ;; Outperforming S&P 500 by 11.0pts (20d) {+0.44} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.0pts (20d); 52-week high confirmed by volume (2.2x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
+- **Score breakdown**: Fundamentals +1.60 = EPS growth 30.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.74, ROE 17.3%, Net margin 22.7%) {+0.45} ;; Revenue growth 12.2% YoY {+0.15} || Technical +1.66 = 52-week high confirmed by volume (2.2x average) {+0.75} ;; Outperforming S&P 500 by 11.0pts (20d) {+0.44} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
 - ⚠️ **CAUTION**: RSI overbought (78.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 822. TORM plc (TRMD) -- [EXTENDED] 2 signals, strength 2.73 (raw 3.23, 1 extension flag)
+## 805. United Natural Foods, Inc. (UNFI) -- [EXTENDED] 2 signals, strength 2.75 (raw 3.25, 1 extension flag)
+- **Fundamentals**: Earnings beat by 16.6% (1d ago); EPS growth 50.4% YoY
+- **Technical**: Volume spike (2.7x average); MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.3pts (20d)
+- **Score breakdown**: Fundamentals +1.50 = EPS growth 50.4% YoY {+1.00} ;; Earnings beat by 16.6% (1d ago) {+0.50} || Technical +1.75 = Outperforming S&P 500 by 20.3pts (20d) {+1.00} ;; MACD bullish crossover {+0.42} ;; Price above rising 50/200-day MAs {+0.22} ;; Volume spike (2.7x average) {+0.12}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: just reported earnings
+
+## 806. TORM plc (TRMD) -- [EXTENDED] 2 signals, strength 2.73 (raw 3.23, 1 extension flag) · 📅 Day 3
 - **Fundamentals**: Revenue growth 48.3% YoY; EPS growth 167.5% YoY; Quality checklist passed (D/E 0.46, ROE 31.3%, Net margin 39.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.6pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 48.3% YoY {+1.00} ;; EPS growth 167.5% YoY {+0.60} ;; Quality checklist passed (D/E 0.46, ROE 31.3%, Net margin 39.0%) {+0.27} || Technical +1.36 = Outperforming S&P 500 by 16.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (73.0) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 823. Kiniksa Pharmaceuticals International, plc - Class A (KNSA) -- [EXTENDED] 2 signals, strength 2.68 (raw 3.18, 1 extension flag) · ↩ Back (was Day 4)
+## 807. Kiniksa Pharmaceuticals International, plc - Class A (KNSA) -- [EXTENDED] 2 signals, strength 2.68 (raw 3.18, 1 extension flag)
 - **Fundamentals**: Revenue growth 58.2% YoY; EPS growth 192.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.79, ROE 17.3%, Net margin 11.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.9pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 58.2% YoY {+1.00} ;; EPS growth 192.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.00, Current ratio 3.79, ROE 17.3%, Net margin 11.6%) {+0.36} || Technical +1.22 = Outperforming S&P 500 by 12.9pts (20d) {+0.86} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (72.5) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 824. Expeditors International of Washington, Inc. (EXPD) -- [EXTENDED] 2 signals, strength 2.68 (raw 3.18, 1 extension flag)
+## 808. Expeditors International of Washington, Inc. (EXPD) -- [EXTENDED] 2 signals, strength 2.68 (raw 3.18, 1 extension flag)
 - **Fundamentals**: Revenue growth 18.6% YoY; EPS growth 28.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.81, ROE 45.8%); Analyst sentiment improving: 9 buy/strongBuy vs. 3 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.7pts (20d)
 - **Score breakdown**: Fundamentals +1.97 = Analyst sentiment improving: 9 buy/strongBuy vs. 3 last month {+1.00} ;; EPS growth 28.2% YoY {+0.56} ;; Quality checklist passed (D/E 0.00, Current ratio 1.81, ROE 45.8%) {+0.27} ;; Revenue growth 18.6% YoY {+0.13} || Technical +1.21 = Outperforming S&P 500 by 12.7pts (20d) {+0.85} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (79.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 825. Cloudflare, Inc. (NET) -- [EXTENDED] 2 signals, strength 2.68 (raw 3.18, 1 extension flag)
+## 809. Cloudflare, Inc. (NET) -- [EXTENDED] 2 signals, strength 2.68 (raw 3.18, 1 extension flag)
 - **Fundamentals**: Revenue growth 35.7% YoY; Analyst sentiment improving: 31 buy/strongBuy vs. 27 last month
 - **Technical**: 20/50-day MA bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 31.8pts (20d)
 - **Score breakdown**: Fundamentals +1.48 = Revenue growth 35.7% YoY {+1.00} ;; Analyst sentiment improving: 31 buy/strongBuy vs. 27 last month {+0.48} || Technical +1.70 = Outperforming S&P 500 by 31.8pts (20d) {+1.00} ;; 20/50-day MA bullish crossover {+0.48} ;; Price above rising 50/200-day MAs {+0.22}
@@ -5198,127 +5082,119 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -8.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 826. OneSpan Inc. (OSPN) -- [EXTENDED] 2 signals, strength 2.60 (raw 3.10, 1 extension flag)
+## 810. OneSpan Inc. (OSPN) -- [EXTENDED] 2 signals, strength 2.60 (raw 3.10, 1 extension flag)
 - **Fundamentals**: EPS growth 21.7% YoY; Quality checklist passed (D/E 0.02, Current ratio 1.50, ROE 25.4%, Net margin 27.5%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 34.8% below all-time high ($40.10) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.43 = Quality checklist passed (D/E 0.02, Current ratio 1.50, ROE 25.4%, Net margin 27.5%) {+1.00} ;; EPS growth 21.7% YoY {+0.43} || Technical +1.67 = Outperforming S&P 500 by 20.2pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 34.8% below all-time high ($40.10) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: RSI overbought (77.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 827. Cisco Systems, Inc. (CSCO) -- [EXTENDED] 2 signals, strength 2.59 (raw 3.09, 1 extension flag)
+## 811. Welltower Inc. (WELL) -- [EXTENDED] 2 signals, strength 2.60 (raw 3.10, 1 extension flag) · 📅 Day 5
+- **Fundamentals**: Revenue growth 39.2% YoY; EPS growth 57.2% YoY; Quality checklist passed (D/E 0.47, Current ratio 2.01, Net margin 12.1%)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.0pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
+- **Score breakdown**: Fundamentals +1.87 = Revenue growth 39.2% YoY {+1.00} ;; EPS growth 57.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.47, Current ratio 2.01, Net margin 12.1%) {+0.27} || Technical +1.23 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.0pts (20d) {+0.17}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.8x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: stale alert (Day 5)
+
+## 812. Cisco Systems, Inc. (CSCO) -- [EXTENDED] 2 signals, strength 2.59 (raw 3.09, 1 extension flag)
 - **Fundamentals**: Revenue growth 16.1% YoY; EPS growth 45.3% YoY; Quality checklist passed (D/E 0.59, ROE 30.1%, Net margin 22.3%); Analyst sentiment improving: 25 buy/strongBuy vs. 23 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.4pts (20d)
 - **Score breakdown**: Fundamentals +1.73 = EPS growth 45.3% YoY {+1.00} ;; Quality checklist passed (D/E 0.59, ROE 30.1%, Net margin 22.3%) {+0.45} ;; Revenue growth 16.1% YoY {+0.19} ;; Analyst sentiment improving: 25 buy/strongBuy vs. 23 last month {+0.09} || Technical +1.36 = Outperforming S&P 500 by 22.4pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (76.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 828. Spotify Technology S.A. (SPOT) -- [EXTENDED] 2 signals, strength 2.57 (raw 3.07, 1 extension flag) · 📅 Day 5
-- **Fundamentals**: Revenue growth 11.3% YoY; EPS growth 113.8% YoY; Quality checklist passed (D/E 0.23, Current ratio 1.72, ROE 35.4%, Net margin 15.7%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.9pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 16.7% below all-time high ($775.90) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +1.74 = EPS growth 113.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.23, Current ratio 1.72, ROE 35.4%, Net margin 15.7%) {+0.60} ;; Revenue growth 11.3% YoY {+0.14} || Technical +1.33 = Outperforming S&P 500 by 9.9pts (20d) {+0.66} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 16.7% below all-time high ($775.90) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.6x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: stale alert (Day 5)
-
-## 829. Yext, Inc. (YEXT) -- [EXTENDED] 2 signals, strength 2.56 (raw 3.06, 1 extension flag)
-- **Fundamentals**: EPS growth 333.4% YoY
-- **Technical**: Volume spike (4.1x average); MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.9pts (20d); 52-week high confirmed by volume (4.1x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 67.2% below all-time high ($26.85) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 333.4% YoY {+1.00} || Technical +2.06 = Outperforming S&P 500 by 19.9pts (20d) {+1.00} ;; Volume spike (4.1x average) {+0.49} ;; 52-week high confirmed by volume (4.1x average) {+0.27} ;; MACD bullish crossover {+0.15} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.08} ;; Price above rising 50/200-day MAs {+0.05} ;; 52-week high, but still 67.2% below all-time high ($26.85) -- possible overhead resistance {+0.01}
-- ⚠️ **CAUTION**: RSI overbought (75.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Earnings scheduled today (2026-12-08) -- gap risk on a swing hold
-- **Extension flags**: RSI overbought
-
-## 830. Regeneron Pharmaceuticals, Inc. (REGN) -- [EXTENDED] 2 signals, strength 2.54 (raw 3.04, 1 extension flag) · 📅 Day 3
+## 813. Regeneron Pharmaceuticals, Inc. (REGN) -- [EXTENDED] 2 signals, strength 2.54 (raw 3.04, 1 extension flag)
 - **Fundamentals**: Revenue growth 18.6% YoY; Quality checklist passed (D/E 0.09, Current ratio 4.13, ROE 15.1%, Net margin 28.5%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 10.8% below all-time high ($1189.31) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.37 = Quality checklist passed (D/E 0.09, Current ratio 4.13, ROE 15.1%, Net margin 28.5%) {+1.00} ;; Revenue growth 18.6% YoY {+0.37} || Technical +1.67 = Outperforming S&P 500 by 19.2pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 10.8% below all-time high ($1189.31) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: RSI overbought (72.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.3x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 831. CMB.TECH NV (CMBT) -- [EXTENDED] 2 signals, strength 2.53 (raw 3.03, 1 extension flag)
+## 814. CMB.TECH NV (CMBT) -- [EXTENDED] 2 signals, strength 2.53 (raw 3.03, 1 extension flag)
 - **Fundamentals**: Revenue growth 82.4% YoY; EPS growth 252.3% YoY; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 25.1pts (20d)
-- **Score breakdown**: Fundamentals +1.67 = Revenue growth 82.4% YoY {+1.00} ;; EPS growth 252.3% YoY {+0.60} ;; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month {+0.07} || Technical +1.36 = Outperforming S&P 500 by 25.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (79.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 29.3pts (20d)
+- **Score breakdown**: Fundamentals +1.67 = Revenue growth 82.4% YoY {+1.00} ;; EPS growth 252.3% YoY {+0.60} ;; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month {+0.07} || Technical +1.36 = Outperforming S&P 500 by 29.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: RSI overbought (81.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 832. QuinStreet, Inc. (QNST) -- [EXTENDED] 2 signals, strength 2.50 (raw 3.50, 2 extension flags)
+## 815. QuinStreet, Inc. (QNST) -- [EXTENDED] 2 signals, strength 2.50 (raw 3.50, 2 extension flags)
 - **Fundamentals**: Revenue growth 29.5% YoY; EPS growth 795.7% YoY
-- **Technical**: Volume spike (2.8x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.8pts (20d); 52-week high confirmed by volume (2.8x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 12.2% below all-time high ($25.17) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +1.59 = EPS growth 795.7% YoY {+1.00} ;; Revenue growth 29.5% YoY {+0.59} || Technical +1.91 = Outperforming S&P 500 by 19.8pts (20d) {+1.00} ;; 52-week high confirmed by volume (2.8x average) {+0.45} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; Volume spike (2.8x average) {+0.07} ;; 52-week high, but still 12.2% below all-time high ($25.17) -- possible overhead resistance {+0.02}
+- **Technical**: Volume spike (2.9x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.8pts (20d); 52-week high confirmed by volume (2.9x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 12.2% below all-time high ($25.17) -- possible overhead resistance
+- **Score breakdown**: Fundamentals +1.59 = EPS growth 795.7% YoY {+1.00} ;; Revenue growth 29.5% YoY {+0.59} || Technical +1.91 = Outperforming S&P 500 by 19.8pts (20d) {+1.00} ;; 52-week high confirmed by volume (2.9x average) {+0.45} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; Volume spike (2.9x average) {+0.08} ;; 52-week high, but still 12.2% below all-time high ($25.17) -- possible overhead resistance {+0.02}
 - ⚠️ **CAUTION**: RSI overbought (75.7) -- pullback risk, not a buy signal; Extended 26% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 833. Qualys, Inc. (QLYS) -- [EXTENDED] 2 signals, strength 2.48 (raw 2.98, 1 extension flag)
+## 816. Qualys, Inc. (QLYS) -- [EXTENDED] 2 signals, strength 2.48 (raw 2.98, 1 extension flag)
 - **Fundamentals**: Revenue growth 10.4% YoY; EPS growth 16.3% YoY; Quality checklist passed (D/E 0.00, ROE 36.5%, Net margin 29.6%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 27.9pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.20 = Quality checklist passed (D/E 0.00, ROE 36.5%, Net margin 29.6%) {+0.75} ;; EPS growth 16.3% YoY {+0.33} ;; Revenue growth 10.4% YoY {+0.13} || Technical +1.78 = Outperforming S&P 500 by 27.9pts (20d) {+1.00} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
 - ⚠️ **CAUTION**: RSI overbought (77.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.1x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 834. BlackBerry Limited (BB) -- [EXTENDED] 2 signals, strength 2.48 (raw 2.98, 1 extension flag)
+## 817. BlackBerry Limited (BB) -- [EXTENDED] 2 signals, strength 2.48 (raw 2.98, 1 extension flag) · 📅 Day 3
 - **Fundamentals**: Revenue growth 14.1% YoY; EPS growth 134.1% YoY; Quality checklist passed (D/E 0.26, Current ratio 2.12, Net margin 13.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 24.4pts (20d)
 - **Score breakdown**: Fundamentals +1.62 = EPS growth 134.1% YoY {+1.00} ;; Quality checklist passed (D/E 0.26, Current ratio 2.12, Net margin 13.1%) {+0.45} ;; Revenue growth 14.1% YoY {+0.17} || Technical +1.36 = Outperforming S&P 500 by 24.4pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (75.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 835. LandBridge Corporation (LB) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
+## 818. LandBridge Corporation (LB) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
 - **Fundamentals**: Revenue growth 37.3% YoY; EPS growth 155.3% YoY
 - **Technical**: Volume spike (3.0x average); Outperforming S&P 500 by 27.2pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.3% YoY {+1.00} ;; EPS growth 155.3% YoY {+0.60} || Technical +1.36 = Outperforming S&P 500 by 27.2pts (20d) {+1.00} ;; Volume spike (3.0x average) {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (74.5) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 836. Dorian LPG Ltd. (LPG) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
+## 819. Dorian LPG Ltd. (LPG) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
 - **Fundamentals**: Revenue growth 87.1% YoY; EPS growth 404.5% YoY; Quality checklist passed (D/E 0.49, Current ratio 2.67, ROE 39.4%, Net margin 70.4%)
 - **Technical**: Outperforming S&P 500 by 15.3pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 87.1% YoY {+1.00} ;; EPS growth 404.5% YoY {+0.60} ;; Quality checklist passed (D/E 0.49, Current ratio 2.67, ROE 39.4%, Net margin 70.4%) {+0.36} || Technical +1.00 = Outperforming S&P 500 by 15.3pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (80.6) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 837. Frontline Plc (FRO) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
-- **Fundamentals**: Revenue growth 81.4% YoY; EPS growth 858.1% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.2pts (20d)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 81.4% YoY {+1.00} ;; EPS growth 858.1% YoY {+0.60} || Technical +1.36 = Outperforming S&P 500 by 20.2pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (73.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 838. Nordic American Tankers Limited (NAT) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
-- **Fundamentals**: Revenue growth 48.0% YoY; EPS growth 814.3% YoY; Quality checklist passed (D/E 0.95, Current ratio 2.24, ROE 26.9%, Net margin 47.3%)
-- **Technical**: Outperforming S&P 500 by 15.8pts (20d)
-- **Score breakdown**: Fundamentals +1.96 = Revenue growth 48.0% YoY {+1.00} ;; EPS growth 814.3% YoY {+0.60} ;; Quality checklist passed (D/E 0.95, Current ratio 2.24, ROE 26.9%, Net margin 47.3%) {+0.36} || Technical +1.00 = Outperforming S&P 500 by 15.8pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (79.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 839. BW LPG Limited (BWLP) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
+## 820. BW LPG Limited (BWLP) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
 - **Fundamentals**: EPS growth 302.8% YoY; Quality checklist passed (D/E 0.54, Current ratio 1.53, ROE 36.0%, Net margin 18.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.8pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 302.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.54, Current ratio 1.53, ROE 36.0%, Net margin 18.9%) {+0.60} || Technical +1.36 = Outperforming S&P 500 by 18.8pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (75.3) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 840. Alector, Inc. (ALEC) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
+## 821. Nordic American Tankers Limited (NAT) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
+- **Fundamentals**: Revenue growth 48.0% YoY; EPS growth 814.3% YoY; Quality checklist passed (D/E 0.95, Current ratio 2.24, ROE 26.9%, Net margin 47.3%)
+- **Technical**: Outperforming S&P 500 by 15.8pts (20d)
+- **Score breakdown**: Fundamentals +1.96 = Revenue growth 48.0% YoY {+1.00} ;; EPS growth 814.3% YoY {+0.60} ;; Quality checklist passed (D/E 0.95, Current ratio 2.24, ROE 26.9%, Net margin 47.3%) {+0.36} || Technical +1.00 = Outperforming S&P 500 by 15.8pts (20d) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (79.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: RSI overbought
+
+## 822. Alector, Inc. (ALEC) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
 - **Fundamentals**: Revenue growth 151.2% YoY; Quality checklist passed (D/E 0.32, Current ratio 3.83, ROE 122.6%, Net margin 23.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 25.7pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 151.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.32, Current ratio 3.83, ROE 122.6%, Net margin 23.9%) {+0.60} || Technical +1.36 = Outperforming S&P 500 by 25.7pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: Extended 31% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA
 
-## 841. Fortinet, Inc. (FTNT) -- [EXTENDED] 2 signals, strength 2.44 (raw 2.94, 1 extension flag)
+## 823. Frontline Plc (FRO) -- [EXTENDED] 2 signals, strength 2.46 (raw 2.96, 1 extension flag)
+- **Fundamentals**: Revenue growth 81.4% YoY; EPS growth 858.1% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.2pts (20d)
+- **Score breakdown**: Fundamentals +1.60 = Revenue growth 81.4% YoY {+1.00} ;; EPS growth 858.1% YoY {+0.60} || Technical +1.36 = Outperforming S&P 500 by 20.2pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: RSI overbought (73.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: RSI overbought
+
+## 824. Fortinet, Inc. (FTNT) -- [EXTENDED] 2 signals, strength 2.44 (raw 2.94, 1 extension flag)
 - **Fundamentals**: Revenue growth 20.2% YoY; EPS growth 26.5% YoY; Quality checklist passed (D/E 0.81, ROE 151.5%, Net margin 29.0%); Analyst sentiment improving: 12 buy/strongBuy vs. 6 last month
 - **Technical**: Outperforming S&P 500 by 54.5pts (20d)
 - **Score breakdown**: Fundamentals +1.94 = Analyst sentiment improving: 12 buy/strongBuy vs. 6 last month {+1.00} ;; EPS growth 26.5% YoY {+0.53} ;; Quality checklist passed (D/E 0.81, ROE 151.5%, Net margin 29.0%) {+0.27} ;; Revenue growth 20.2% YoY {+0.15} || Technical +1.00 = Outperforming S&P 500 by 54.5pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (81.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 842. Star Bulk Carriers Corp. (SBLK) -- [EXTENDED] 2 signals, strength 2.38 (raw 2.88, 1 extension flag)
+## 825. Star Bulk Carriers Corp. (SBLK) -- [EXTENDED] 2 signals, strength 2.38 (raw 2.88, 1 extension flag)
 - **Fundamentals**: Revenue growth 24.3% YoY; EPS growth 595.9% YoY; Quality checklist passed (D/E 0.44, Current ratio 1.78, ROE 16.3%, Net margin 31.4%); Analyst sentiment improving: 13 buy/strongBuy vs. 11 last month
 - **Technical**: Outperforming S&P 500 by 13.9pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = EPS growth 595.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.44, Current ratio 1.78, ROE 16.3%, Net margin 31.4%) {+0.60} ;; Revenue growth 24.3% YoY {+0.29} ;; Analyst sentiment improving: 13 buy/strongBuy vs. 11 last month {+0.06} || Technical +0.93 = Outperforming S&P 500 by 13.9pts (20d) {+0.93}
 - ⚠️ **CAUTION**: RSI overbought (72.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 843. Senseonics Holdings, Inc. (SENS) -- [EXTENDED] 2 signals, strength 2.38 (raw 2.88, 1 extension flag)
+## 826. Senseonics Holdings, Inc. (SENS) -- [EXTENDED] 2 signals, strength 2.38 (raw 2.88, 1 extension flag)
 - **Fundamentals**: Revenue growth 104.8% YoY
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 27.0pts (20d); 52-week high confirmed by volume (2.0x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 88.5% below all-time high ($105.40) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 104.8% YoY {+1.00} || Technical +1.88 = Outperforming S&P 500 by 27.0pts (20d) {+1.00} ;; 52-week high confirmed by volume (2.0x average) {+0.45} ;; MACD bullish crossover {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; 52-week high, but still 88.5% below all-time high ($105.40) -- possible overhead resistance {+0.04}
@@ -5326,7 +5202,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -204.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA
 
-## 844. Alnylam Pharmaceuticals, Inc. (ALNY) -- [EXTENDED] 2 signals, strength 2.37 (raw 2.87, 1 extension flag)
+## 827. Alnylam Pharmaceuticals, Inc. (ALNY) -- [EXTENDED] 2 signals, strength 2.37 (raw 2.87, 1 extension flag)
 - **Fundamentals**: Revenue growth 56.2% YoY; EPS growth 8535.0% YoY; Quality checklist passed (Current ratio 2.76, ROE 159.7%, Net margin 54.3%)
 - **Technical**: Outperforming S&P 500 by 17.5pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 56.2% YoY {+1.00} ;; EPS growth 8535.0% YoY {+0.60} ;; Quality checklist passed (Current ratio 2.76, ROE 159.7%, Net margin 54.3%) {+0.27} || Technical +1.00 = Outperforming S&P 500 by 17.5pts (20d) {+1.00}
@@ -5334,21 +5210,29 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 845. Magnite, Inc. (MGNI) -- [EXTENDED] 2 signals, strength 2.30 (raw 2.80, 1 extension flag) · 📅 Day 5
-- **Fundamentals**: EPS growth 218.8% YoY; Quality checklist passed (D/E 0.60, ROE 19.4%, Net margin 23.6%)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 50.0% below all-time high ($61.80) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +1.45 = EPS growth 218.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.60, ROE 19.4%, Net margin 23.6%) {+0.45} || Technical +1.35 = Outperforming S&P 500 by 10.2pts (20d) {+0.68} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 50.0% below all-time high ($61.80) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: stale alert (Day 5)
+## 828. DHT Holdings, Inc. (DHT) -- [EXTENDED] 2 signals, strength 2.36 (raw 3.36, 2 extension flags) · 📅 Day 5
+- **Fundamentals**: Revenue growth 95.2% YoY; EPS growth 249.1% YoY; Quality checklist passed (D/E 0.38, Current ratio 2.80, ROE 54.9%, Net margin 73.8%); Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 24.0pts (20d)
+- **Score breakdown**: Fundamentals +2.00 = Revenue growth 95.2% YoY {+1.00} ;; EPS growth 249.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.38, Current ratio 2.80, ROE 54.9%, Net margin 73.8%) {+0.36} ;; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month {+0.04} || Technical +1.36 = Outperforming S&P 500 by 24.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: RSI overbought (77.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: RSI overbought; stale alert (Day 5)
 
-## 846. Extreme Networks, Inc. (EXTR) -- [EXTENDED] 2 signals, strength 2.27 (raw 2.77, 1 extension flag)
+## 829. Yext, Inc. (YEXT) -- [EXTENDED] 2 signals, strength 2.31 (raw 3.31, 2 extension flags)
+- **Fundamentals**: Earnings beat by 8.4% (1d ago); EPS growth 333.4% YoY
+- **Technical**: Volume spike (4.1x average); MACD bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.9pts (20d); 52-week high confirmed by volume (4.1x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 67.2% below all-time high ($26.85) -- possible overhead resistance
+- **Score breakdown**: Fundamentals +1.25 = EPS growth 333.4% YoY {+1.00} ;; Earnings beat by 8.4% (1d ago) {+0.25} || Technical +2.06 = Outperforming S&P 500 by 19.9pts (20d) {+1.00} ;; Volume spike (4.1x average) {+0.49} ;; 52-week high confirmed by volume (4.1x average) {+0.27} ;; MACD bullish crossover {+0.15} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.08} ;; Price above rising 50/200-day MAs {+0.05} ;; 52-week high, but still 67.2% below all-time high ($26.85) -- possible overhead resistance {+0.01}
+- ⚠️ **CAUTION**: RSI overbought (75.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: RSI overbought; just reported earnings
+
+## 830. Extreme Networks, Inc. (EXTR) -- [EXTENDED] 2 signals, strength 2.27 (raw 2.77, 1 extension flag)
 - **Fundamentals**: Revenue growth 11.3% YoY; EPS growth 514.7% YoY
 - **Technical**: Volume spike (2.6x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 23.3pts (20d)
 - **Score breakdown**: Fundamentals +1.23 = EPS growth 514.7% YoY {+1.00} ;; Revenue growth 11.3% YoY {+0.23} || Technical +1.55 = Outperforming S&P 500 by 23.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} ;; Volume spike (2.6x average) {+0.19}
 - ⚠️ **CAUTION**: Extended 25% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA
 
-## 847. Axogen, Inc. (AXGN) -- [EXTENDED] 2 signals, strength 2.27 (raw 3.27, 2 extension flags)
+## 831. Axogen, Inc. (AXGN) -- [EXTENDED] 2 signals, strength 2.27 (raw 3.27, 2 extension flags)
 - **Fundamentals**: Revenue growth 24.3% YoY; EPS growth 163.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 30.6pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.49 = EPS growth 163.2% YoY {+1.00} ;; Revenue growth 24.3% YoY {+0.49} || Technical +1.78 = Outperforming S&P 500 by 30.6pts (20d) {+1.00} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
@@ -5356,14 +5240,14 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -12.0% despite 163.2% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 848. Remitly Global, Inc. (RELY) -- [EXTENDED] 2 signals, strength 2.24 (raw 2.74, 1 extension flag) · 📅 Day 3
+## 832. Remitly Global, Inc. (RELY) -- [EXTENDED] 2 signals, strength 2.24 (raw 2.74, 1 extension flag) · 📅 Day 4
 - **Fundamentals**: Revenue growth 23.0% YoY; EPS growth 1663.8% YoY; Quality checklist passed (D/E 0.18, Current ratio 3.30, ROE 35.2%, Net margin 19.1%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.7pts (20d)
 - **Score breakdown**: Fundamentals +1.88 = EPS growth 1663.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.18, Current ratio 3.30, ROE 35.2%, Net margin 19.1%) {+0.60} ;; Revenue growth 23.0% YoY {+0.28} || Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.7pts (20d) {+0.27}
 - ⚠️ **CAUTION**: RSI overbought (83.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 849. Lindblad Expeditions Holdings Inc. (LIND) -- [EXTENDED] 2 signals, strength 2.19 (raw 2.69, 1 extension flag)
+## 833. Lindblad Expeditions Holdings Inc. (LIND) -- [EXTENDED] 2 signals, strength 2.19 (raw 2.69, 1 extension flag)
 - **Fundamentals**: Revenue growth 16.7% YoY; EPS growth 1598.6% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 17.0pts (20d)
 - **Score breakdown**: Fundamentals +1.33 = EPS growth 1598.6% YoY {+1.00} ;; Revenue growth 16.7% YoY {+0.33} || Technical +1.36 = Outperforming S&P 500 by 17.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5371,7 +5255,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 850. Abercrombie & Fitch Company (ANF) -- [EXTENDED] 2 signals, strength 2.18 (raw 2.68, 1 extension flag)
+## 834. Abercrombie & Fitch Company (ANF) -- [EXTENDED] 2 signals, strength 2.18 (raw 2.68, 1 extension flag)
 - **Fundamentals**: EPS growth 26.0% YoY; Quality checklist passed (D/E 0.00, ROE 42.5%, Net margin 10.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 21.2pts (20d)
 - **Score breakdown**: Fundamentals +1.32 = EPS growth 26.0% YoY {+0.87} ;; Quality checklist passed (D/E 0.00, ROE 42.5%, Net margin 10.7%) {+0.45} || Technical +1.36 = Outperforming S&P 500 by 21.2pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5379,7 +5263,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 851. Veracyte, Inc. (VCYT) -- [EXTENDED] 2 signals, strength 2.16 (raw 2.66, 1 extension flag)
+## 835. Veracyte, Inc. (VCYT) -- [EXTENDED] 2 signals, strength 2.16 (raw 2.66, 1 extension flag)
 - **Fundamentals**: Revenue growth 17.5% YoY; EPS growth 307.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 8.15, Net margin 21.8%)
 - **Technical**: Outperforming S&P 500 by 21.6pts (20d)
 - **Score breakdown**: Fundamentals +1.66 = EPS growth 307.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 8.15, Net margin 21.8%) {+0.45} ;; Revenue growth 17.5% YoY {+0.21} || Technical +1.00 = Outperforming S&P 500 by 21.6pts (20d) {+1.00}
@@ -5387,35 +5271,21 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 852. Arlo Technologies, Inc. (ARLO) -- [EXTENDED] 2 signals, strength 2.16 (raw 2.66, 1 extension flag)
+## 836. Arlo Technologies, Inc. (ARLO) -- [EXTENDED] 2 signals, strength 2.16 (raw 2.66, 1 extension flag)
 - **Fundamentals**: Revenue growth 17.1% YoY; EPS growth 526.8% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.51, ROE 15.9%)
 - **Technical**: Outperforming S&P 500 by 21.3pts (20d)
 - **Score breakdown**: Fundamentals +1.66 = EPS growth 526.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 1.51, ROE 15.9%) {+0.45} ;; Revenue growth 17.1% YoY {+0.21} || Technical +1.00 = Outperforming S&P 500 by 21.3pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (74.5) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 853. Science Applications International Corporation (SAIC) -- [EXTENDED] 2 signals, strength 2.15 (raw 2.65, 1 extension flag)
-- **Fundamentals**: Earnings beat by 28.1% (5d ago); EPS growth 16.6% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.4pts (20d)
-- **Score breakdown**: Fundamentals +1.33 = Earnings beat by 28.1% (5d ago) {+1.00} ;; EPS growth 16.6% YoY {+0.33} || Technical +1.32 = Outperforming S&P 500 by 14.4pts (20d) {+0.96} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (74.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 854. Paysign, Inc. (PAYS) -- [EXTENDED] 2 signals, strength 2.15 (raw 2.65, 1 extension flag)
+## 837. Paysign, Inc. (PAYS) -- [EXTENDED] 2 signals, strength 2.15 (raw 2.65, 1 extension flag)
 - **Fundamentals**: Revenue growth 46.7% YoY; EPS growth 149.1% YoY; Quality checklist passed (D/E 0.03, ROE 35.3%, Net margin 18.5%)
 - **Technical**: Outperforming S&P 500 by 11.8pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 46.7% YoY {+1.00} ;; EPS growth 149.1% YoY {+0.60} ;; Quality checklist passed (D/E 0.03, ROE 35.3%, Net margin 18.5%) {+0.27} || Technical +0.78 = Outperforming S&P 500 by 11.8pts (20d) {+0.78}
 - ⚠️ **CAUTION**: RSI overbought (89.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 855. Virtu Financial, Inc. (VIRT) -- [EXTENDED] 2 signals, strength 2.13 (raw 2.63, 1 extension flag) · 📅 Day 5
-- **Fundamentals**: Revenue growth 65.8% YoY; EPS growth 46.3% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.1pts (20d)
-- **Score breakdown**: Fundamentals +1.60 = Revenue growth 65.8% YoY {+1.00} ;; EPS growth 46.3% YoY {+0.60} || Technical +1.03 = Outperforming S&P 500 by 10.1pts (20d) {+0.67} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: stale alert (Day 5)
-
-## 856. MNTN, Inc. (MNTN) -- [EXTENDED] 2 signals, strength 2.13 (raw 2.63, 1 extension flag)
+## 838. MNTN, Inc. (MNTN) -- [EXTENDED] 2 signals, strength 2.13 (raw 2.63, 1 extension flag)
 - **Fundamentals**: Revenue growth 18.6% YoY; EPS growth 20.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.18, ROE 17.5%, Net margin 17.8%)
 - **Technical**: Outperforming S&P 500 by 17.8pts (20d)
 - **Score breakdown**: Fundamentals +1.63 = Quality checklist passed (D/E 0.00, Current ratio 4.18, ROE 17.5%, Net margin 17.8%) {+1.00} ;; EPS growth 20.2% YoY {+0.40} ;; Revenue growth 18.6% YoY {+0.22} || Technical +1.00 = Outperforming S&P 500 by 17.8pts (20d) {+1.00}
@@ -5423,100 +5293,91 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 857. Janus Living, Inc. Class A-1 (JAN) -- [EXTENDED] 2 signals, strength 2.12 (raw 2.62, 1 extension flag)
+## 839. Janus Living, Inc. Class A-1 (JAN) -- [EXTENDED] 2 signals, strength 2.12 (raw 2.62, 1 extension flag)
 - **Fundamentals**: Revenue growth 272.6% YoY
 - **Technical**: Outperforming S&P 500 by 14.5pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 272.6% YoY {+1.00} || Technical +1.62 = Outperforming S&P 500 by 14.5pts (20d) {+0.97} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23}
 - ⚠️ **CAUTION**: RSI overbought (76.8) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.6x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 858. Ironwood Pharmaceuticals, Inc. (IRWD) -- [EXTENDED] 2 signals, strength 2.03 (raw 3.03, 2 extension flags)
+## 840. Ironwood Pharmaceuticals, Inc. (IRWD) -- [EXTENDED] 2 signals, strength 2.03 (raw 3.03, 2 extension flags)
 - **Fundamentals**: Revenue growth 18.1% YoY; EPS growth 531.9% YoY; Quality checklist passed (D/E 0.61, ROE 29.3%, Net margin 37.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 26.8pts (20d)
 - **Score breakdown**: Fundamentals +1.67 = EPS growth 531.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.61, ROE 29.3%, Net margin 37.4%) {+0.45} ;; Revenue growth 18.1% YoY {+0.22} || Technical +1.36 = Outperforming S&P 500 by 26.8pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (72.1) -- pullback risk, not a buy signal; Extended 33% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 859. Intercontinental Exchange Inc. (ICE) -- [EXTENDED] 2 signals, strength 2.01 (raw 2.51, 1 extension flag)
+## 841. Intercontinental Exchange Inc. (ICE) -- [EXTENDED] 2 signals, strength 2.01 (raw 2.51, 1 extension flag)
 - **Fundamentals**: Revenue growth 12.1% YoY; EPS growth 33.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.8pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 2.3% below all-time high ($185.45) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.24 = EPS growth 33.4% YoY {+1.00} ;; Revenue growth 12.1% YoY {+0.24} || Technical +1.26 = Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.65} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.8pts (20d) {+0.19} ;; 52-week high, but still 2.3% below all-time high ($185.45) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: RSI overbought (71.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.1x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: RSI overbought (71.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 860. Applovin Corporation (APP) -- [EXTENDED] 2 signals, strength 2.00 (raw 2.50, 1 extension flag)
+## 842. Applovin Corporation (APP) -- [EXTENDED] 2 signals, strength 2.00 (raw 2.50, 1 extension flag)
 - **Fundamentals**: Revenue growth 57.8% YoY; EPS growth 80.2% YoY; Quality checklist passed (Current ratio 3.32, ROE 183.0%, Net margin 65.9%)
 - **Technical**: Outperforming S&P 500 by 9.5pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 57.8% YoY {+1.00} ;; EPS growth 80.2% YoY {+0.60} ;; Quality checklist passed (Current ratio 3.32, ROE 183.0%, Net margin 65.9%) {+0.27} || Technical +0.63 = Outperforming S&P 500 by 9.5pts (20d) {+0.63}
 - ⚠️ **CAUTION**: Extended 33% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA
 
-## 861. LivaNova PLC (LIVN) -- [EXTENDED] 2 signals, strength 2.00 (raw 2.50, 1 extension flag)
+## 843. LivaNova PLC (LIVN) -- [EXTENDED] 2 signals, strength 2.00 (raw 2.50, 1 extension flag)
 - **Fundamentals**: Revenue growth 11.7% YoY; EPS growth 23.1% YoY; Quality checklist passed (D/E 0.31, ROE 15.3%, Net margin 13.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.0pts (20d); 52-week high, but still 24.8% below all-time high ($130.95) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.36 = EPS growth 23.1% YoY {+0.77} ;; Quality checklist passed (D/E 0.31, ROE 15.3%, Net margin 13.0%) {+0.45} ;; Revenue growth 11.7% YoY {+0.14} || Technical +1.14 = Outperforming S&P 500 by 10.0pts (20d) {+0.67} ;; Price above rising 50/200-day MAs {+0.36} ;; 52-week high, but still 24.8% below all-time high ($130.95) -- possible overhead resistance {+0.11}
 - ⚠️ **CAUTION**: RSI overbought (71.0) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 862. Alliance Laundry Holdings Inc. (ALH) -- [EXTENDED] 2 signals, strength 1.99 (raw 2.49, 1 extension flag)
+## 844. Alliance Laundry Holdings Inc. (ALH) -- [EXTENDED] 2 signals, strength 1.99 (raw 2.49, 1 extension flag)
 - **Fundamentals**: EPS growth 93.3% YoY
 - **Technical**: Volume spike (5.3x average); Outperforming S&P 500 by 12.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 93.3% YoY {+1.00} || Technical +1.49 = Volume spike (5.3x average) {+1.00} ;; Outperforming S&P 500 by 12.4pts (20d) {+0.49}
 - ⚠️ **CAUTION**: RSI overbought (78.1) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 863. A10 Networks, Inc. (ATEN) -- [EXTENDED] 2 signals, strength 1.97 (raw 2.97, 2 extension flags)
+## 845. A10 Networks, Inc. (ATEN) -- [EXTENDED] 2 signals, strength 1.97 (raw 2.97, 2 extension flags)
 - **Fundamentals**: Revenue growth 15.0% YoY; Quality checklist passed (Current ratio 3.56, ROE 21.2%, Net margin 14.7%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 52.7pts (20d); 52-week high confirmed by volume (2.0x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.05 = Quality checklist passed (Current ratio 3.56, ROE 21.2%, Net margin 14.7%) {+0.75} ;; Revenue growth 15.0% YoY {+0.30} || Technical +1.92 = Outperforming S&P 500 by 52.7pts (20d) {+1.00} ;; 52-week high confirmed by volume (2.0x average) {+0.45} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08}
 - ⚠️ **CAUTION**: RSI overbought (81.3) -- pullback risk, not a buy signal; Extended 41% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 864. Xeris Biopharma Holdings, Inc. (XERS) -- [EXTENDED] 2 signals, strength 1.96 (raw 2.96, 2 extension flags)
+## 846. Xeris Biopharma Holdings, Inc. (XERS) -- [EXTENDED] 2 signals, strength 1.96 (raw 2.96, 2 extension flags)
 - **Fundamentals**: Revenue growth 38.4% YoY; EPS growth 1597.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 20.6pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 38.4% YoY {+1.00} ;; EPS growth 1597.1% YoY {+0.60} || Technical +1.36 = Outperforming S&P 500 by 20.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (70.2) -- pullback risk, not a buy signal; Extended 38% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 865. Willis Towers Watson Public Limited Company (WTW) -- [EXTENDED] 2 signals, strength 1.96 (raw 2.46, 1 extension flag)
+## 847. Willis Towers Watson Public Limited Company (WTW) -- [EXTENDED] 2 signals, strength 1.96 (raw 2.46, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.79, ROE 19.9%, Net margin 15.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.9pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.79, ROE 19.9%, Net margin 15.2%) {+0.75} || Technical +1.71 = Outperforming S&P 500 by 13.9pts (20d) {+0.92} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
-- ⚠️ **CAUTION**: RSI overbought (76.6) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: RSI overbought (76.6) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.8x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 866. NetScout Systems, Inc. (NTCT) -- [EXTENDED] 2 signals, strength 1.95 (raw 2.45, 1 extension flag)
+## 848. NetScout Systems, Inc. (NTCT) -- [EXTENDED] 2 signals, strength 1.95 (raw 2.45, 1 extension flag)
 - **Fundamentals**: EPS growth 41.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.85, Net margin 14.6%)
 - **Technical**: Outperforming S&P 500 by 16.6pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 41.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 1.85, Net margin 14.6%) {+0.45} || Technical +1.00 = Outperforming S&P 500 by 16.6pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (71.1) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 867. South Bow Corporation (SOBO) -- [EXTENDED] 2 signals, strength 1.95 (raw 2.45, 1 extension flag)
+## 849. South Bow Corporation (SOBO) -- [EXTENDED] 2 signals, strength 1.95 (raw 2.45, 1 extension flag)
 - **Fundamentals**: EPS growth 39.3% YoY; Quality checklist passed (Current ratio 1.50, ROE 17.4%, Net margin 22.8%)
 - **Technical**: Outperforming S&P 500 by 15.4pts (20d)
 - **Score breakdown**: Fundamentals +1.45 = EPS growth 39.3% YoY {+1.00} ;; Quality checklist passed (Current ratio 1.50, ROE 17.4%, Net margin 22.8%) {+0.45} || Technical +1.00 = Outperforming S&P 500 by 15.4pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (72.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 868. Perion Network Ltd (PERI) -- [EXTENDED] 2 signals, strength 1.94 (raw 2.44, 1 extension flag)
+## 850. Perion Network Ltd (PERI) -- [EXTENDED] 2 signals, strength 1.94 (raw 2.44, 1 extension flag)
 - **Fundamentals**: Revenue growth 22.1% YoY; EPS growth 37.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.76, Net margin 16.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.1pts (20d)
 - **Score breakdown**: Fundamentals +1.72 = EPS growth 37.2% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 2.76, Net margin 16.2%) {+0.45} ;; Revenue growth 22.1% YoY {+0.27} || Technical +0.73 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.1pts (20d) {+0.13}
 - ⚠️ **CAUTION**: RSI overbought (84.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 869. SentinelOne, Inc. (S) -- [EXTENDED] 2 signals, strength 1.93 (raw 2.93, 2 extension flags)
-- **Fundamentals**: Earnings beat by 16.9% (5d ago); Revenue growth 20.8% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 47.0pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 55.9% below all-time high ($76.30) -- possible overhead resistance
-- **News (context, not scored)**: [MarketWatch Top Stories] This alternative S&P 500 approach has beaten the market as the tech sector has struggled
-- **Score breakdown**: Fundamentals +1.26 = Earnings beat by 16.9% (5d ago) {+0.84} ;; Revenue growth 20.8% YoY {+0.42} || Technical +1.67 = Outperforming S&P 500 by 47.0pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 55.9% below all-time high ($76.30) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: RSI overbought (88.2) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.3x average) -- unconfirmed breakout; Extended 38% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -27.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: extended above 50-day MA; RSI overbought
-
-## 870. Harrow, Inc. (HROW) -- [EXTENDED] 2 signals, strength 1.93 (raw 2.43, 1 extension flag)
+## 851. Harrow, Inc. (HROW) -- [EXTENDED] 2 signals, strength 1.93 (raw 2.43, 1 extension flag)
 - **Fundamentals**: Revenue growth 21.3% YoY; EPS growth 866.4% YoY
 - **Technical**: Outperforming S&P 500 by 33.8pts (20d)
 - **Score breakdown**: Fundamentals +1.43 = EPS growth 866.4% YoY {+1.00} ;; Revenue growth 21.3% YoY {+0.43} || Technical +1.00 = Outperforming S&P 500 by 33.8pts (20d) {+1.00}
@@ -5524,14 +5385,16 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -9.4% despite 866.4% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 871. Liftoff Mobile, Inc. (LFTO) -- [EXTENDED] 2 signals, strength 1.92 (raw 2.42, 1 extension flag)
-- **Technical**: MACD bullish crossover; Outperforming S&P 500 by 43.8pts (20d)
-- **Fundamentals**: Revenue growth 35.2% YoY
-- **Score breakdown**: Technical +1.42 = Outperforming S&P 500 by 43.8pts (20d) {+1.00} ;; MACD bullish crossover {+0.42} || Fundamentals +1.00 = Revenue growth 35.2% YoY {+1.00}
-- ⚠️ **CAUTION**: Extended 38% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: extended above 50-day MA
+## 852. SailPoint, Inc. (SAIL) -- [EXTENDED] 2 signals, strength 1.92 (raw 2.42, 1 extension flag)
+- **Fundamentals**: Revenue growth 20.1% YoY
+- **Technical**: Volume spike (4.4x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 32.4pts (20d)
+- **Score breakdown**: Fundamentals +0.67 = Revenue growth 20.1% YoY {+0.67} || Technical +1.75 = Outperforming S&P 500 by 32.4pts (20d) {+1.00} ;; Volume spike (4.4x average) {+0.53} ;; Price above rising 50/200-day MAs {+0.22}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -16.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: just reported earnings
 
-## 872. Liberty Global Ltd. (LBTYA) -- [EXTENDED] 2 signals, strength 1.92 (raw 2.42, 1 extension flag)
+## 853. Liberty Global Ltd. (LBTYA) -- [EXTENDED] 2 signals, strength 1.92 (raw 2.42, 1 extension flag)
 - **Fundamentals**: Revenue growth 53.5% YoY
 - **Technical**: MACD bullish crossover; Outperforming S&P 500 by 17.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 53.5% YoY {+1.00} || Technical +1.42 = Outperforming S&P 500 by 17.4pts (20d) {+1.00} ;; MACD bullish crossover {+0.42}
@@ -5539,28 +5402,37 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -44.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 873. Booz Allen Hamilton Holding Corporation (BAH) -- [EXTENDED] 2 signals, strength 1.91 (raw 2.91, 2 extension flags)
-- **Fundamentals**: Analyst sentiment improving: 8 buy/strongBuy vs. 3 last month
-- **Technical**: Volume spike (2.7x average); Price above rising 50/200-day MAs; Outperforming S&P 500 by 30.6pts (20d); 52-week high confirmed by volume (2.7x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 38.0% below all-time high ($176.15) -- possible overhead resistance
-- **Score breakdown**: Fundamentals +1.00 = Analyst sentiment improving: 8 buy/strongBuy vs. 3 last month {+1.00} || Technical +1.91 = Outperforming S&P 500 by 30.6pts (20d) {+1.00} ;; 52-week high confirmed by volume (2.7x average) {+0.45} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; Volume spike (2.7x average) {+0.07} ;; 52-week high, but still 38.0% below all-time high ($176.15) -- possible overhead resistance {+0.02}
-- ⚠️ **CAUTION**: RSI overbought (82.1) -- pullback risk, not a buy signal; Extended 33% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: extended above 50-day MA; RSI overbought
+## 854. Liftoff Mobile, Inc. (LFTO) -- [EXTENDED] 2 signals, strength 1.92 (raw 2.42, 1 extension flag)
+- **Technical**: MACD bullish crossover; Outperforming S&P 500 by 43.8pts (20d)
+- **Fundamentals**: Revenue growth 35.2% YoY
+- **Score breakdown**: Technical +1.42 = Outperforming S&P 500 by 43.8pts (20d) {+1.00} ;; MACD bullish crossover {+0.42} || Fundamentals +1.00 = Revenue growth 35.2% YoY {+1.00}
+- ⚠️ **CAUTION**: Extended 38% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: extended above 50-day MA
 
-## 874. Genpact Limited (G) -- [EXTENDED] 2 signals, strength 1.90 (raw 2.40, 1 extension flag)
+## 855. Braze, Inc. (BRZE) -- [EXTENDED] 2 signals, strength 1.90 (raw 2.40, 1 extension flag)
+- **Fundamentals**: Earnings beat by 19.0% (1d ago); Revenue growth 27.4% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.0pts (20d); 52-week high, but still 50.5% below all-time high ($94.16) -- possible overhead resistance
+- **Score breakdown**: Fundamentals +1.50 = Earnings beat by 19.0% (1d ago) {+0.95} ;; Revenue growth 27.4% YoY {+0.55} || Technical +0.91 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.0pts (20d) {+0.20} ;; 52-week high, but still 50.5% below all-time high ($94.16) -- possible overhead resistance {+0.11}
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.5x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -13.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: just reported earnings
+
+## 856. Genpact Limited (G) -- [EXTENDED] 2 signals, strength 1.90 (raw 2.40, 1 extension flag)
 - **Fundamentals**: EPS growth 10.3% YoY; Quality checklist passed (D/E 0.61, Current ratio 1.66, ROE 22.8%, Net margin 11.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.6pts (20d)
 - **Score breakdown**: Fundamentals +1.21 = Quality checklist passed (D/E 0.61, Current ratio 1.66, ROE 22.8%, Net margin 11.0%) {+1.00} ;; EPS growth 10.3% YoY {+0.21} || Technical +1.20 = Outperforming S&P 500 by 12.6pts (20d) {+0.84} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (71.0) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 875. Vericel Corporation (VCEL) -- [EXTENDED] 2 signals, strength 1.90 (raw 2.90, 2 extension flags)
+## 857. Vericel Corporation (VCEL) -- [EXTENDED] 2 signals, strength 1.90 (raw 2.90, 2 extension flags)
 - **Fundamentals**: Revenue growth 25.3% YoY; EPS growth 213.8% YoY; Quality checklist passed (D/E 0.01, Current ratio 5.03, Net margin 10.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.5pts (20d)
 - **Score breakdown**: Fundamentals +1.78 = EPS growth 213.8% YoY {+1.00} ;; Revenue growth 25.3% YoY {+0.51} ;; Quality checklist passed (D/E 0.01, Current ratio 5.03, Net margin 10.3%) {+0.27} || Technical +1.13 = Outperforming S&P 500 by 11.5pts (20d) {+0.77} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (71.7) -- pullback risk, not a buy signal; Extended 27% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 876. Netskope, Inc. (NTSK) -- [EXTENDED] 2 signals, strength 1.88 (raw 2.88, 2 extension flags)
+## 858. Netskope, Inc. (NTSK) -- [EXTENDED] 2 signals, strength 1.88 (raw 2.88, 2 extension flags)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 69.2pts (20d); 52-week high confirmed by volume (1.5x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Fundamentals**: Revenue growth 28.8% YoY
 - **Score breakdown**: Technical +1.92 = Outperforming S&P 500 by 69.2pts (20d) {+1.00} ;; 52-week high confirmed by volume (1.5x average) {+0.45} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.25} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.14} ;; Price above rising 50/200-day MAs {+0.08} || Fundamentals +0.96 = Revenue growth 28.8% YoY {+0.96}
@@ -5568,37 +5440,14 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -51.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 877. Julong Holding Limited - Class A (JLHL) -- [EXTENDED] 2 signals, strength 1.87 (raw 2.87, 2 extension flags)
+## 859. Julong Holding Limited - Class A (JLHL) -- [EXTENDED] 2 signals, strength 1.87 (raw 2.87, 2 extension flags)
 - **Fundamentals**: Revenue growth 36.4% YoY; EPS growth 35.6% YoY; Quality checklist passed (D/E 0.14, ROE 50.4%, Net margin 10.1%)
 - **Technical**: Outperforming S&P 500 by 55.4pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 36.4% YoY {+1.00} ;; EPS growth 35.6% YoY {+0.60} ;; Quality checklist passed (D/E 0.14, ROE 50.4%, Net margin 10.1%) {+0.27} || Technical +1.00 = Outperforming S&P 500 by 55.4pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (74.0) -- pullback risk, not a buy signal; Extended 78% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 878. Vestis Corporation (VSTS) -- [EXTENDED] 2 signals, strength 1.86 (raw 2.36, 1 extension flag)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.6pts (20d)
-- **Fundamentals**: Earnings beat by 22.7% (3d ago)
-- **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 15.6pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +1.00 = Earnings beat by 22.7% (3d ago) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (74.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 879. Roivant Sciences Ltd. (ROIV) -- [EXTENDED] 2 signals, strength 1.86 (raw 2.36, 1 extension flag)
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.3pts (20d)
-- **Fundamentals**: Revenue growth 102.1% YoY
-- **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 18.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +1.00 = Revenue growth 102.1% YoY {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (84.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -838.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: RSI overbought
-
-## 880. Cosmos Health Inc. (COSM) -- [EXTENDED] 2 signals, strength 1.86 (raw 2.36, 1 extension flag)
-- **Fundamentals**: Revenue growth 33.8% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 697.2pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.8% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 697.2pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: Extended 119% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -33.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: extended above 50-day MA
-
-## 881. Orchestra BioMed Holdings, Inc. (OBIO) -- [EXTENDED] 2 signals, strength 1.86 (raw 2.36, 1 extension flag)
+## 860. Orchestra BioMed Holdings, Inc. (OBIO) -- [EXTENDED] 2 signals, strength 1.86 (raw 2.36, 1 extension flag)
 - **Fundamentals**: Revenue growth 1007.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 51.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 1007.4% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 51.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5606,50 +5455,58 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -182.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA
 
-## 882. Amplitude, Inc. (AMPL) -- [EXTENDED] 2 signals, strength 1.84 (raw 2.34, 1 extension flag)
+## 861. Roivant Sciences Ltd. (ROIV) -- [EXTENDED] 2 signals, strength 1.86 (raw 2.36, 1 extension flag)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.3pts (20d)
+- **Fundamentals**: Revenue growth 102.1% YoY
+- **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 18.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +1.00 = Revenue growth 102.1% YoY {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (84.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -838.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: RSI overbought
+
+## 862. Amplitude, Inc. (AMPL) -- [EXTENDED] 2 signals, strength 1.84 (raw 2.34, 1 extension flag)
 - **Fundamentals**: Revenue growth 20.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 21.1pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 76.0% below all-time high ($84.80) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.67 = Revenue growth 20.2% YoY {+0.67} || Technical +1.67 = Outperforming S&P 500 by 21.1pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 76.0% below all-time high ($84.80) -- possible overhead resistance {+0.06}
-- ⚠️ **CAUTION**: RSI overbought (78.3) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.2x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **CAUTION**: RSI overbought (78.3) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.3x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Net margin -25.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 883. Palo Alto Networks, Inc. (PANW) -- [EXTENDED] 2 signals, strength 1.78 (raw 2.78, 2 extension flags)
+## 863. Palo Alto Networks, Inc. (PANW) -- [EXTENDED] 2 signals, strength 1.78 (raw 2.78, 2 extension flags)
 - **Fundamentals**: Revenue growth 30.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 46.1pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 30.3% YoY {+1.00} || Technical +1.78 = Outperforming S&P 500 by 46.1pts (20d) {+1.00} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
 - ⚠️ **CAUTION**: RSI overbought (84.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.1x average) -- unconfirmed breakout; Extended 26% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 884. Dropbox, Inc. (DBX) -- [EXTENDED] 2 signals, strength 1.76 (raw 2.26, 1 extension flag)
+## 864. Dropbox, Inc. (DBX) -- [EXTENDED] 2 signals, strength 1.76 (raw 2.26, 1 extension flag)
 - **Fundamentals**: EPS growth 11.4% YoY
 - **Technical**: 20/50-day MA bullish crossover; Price above rising 50/200-day MAs; Outperforming S&P 500 by 24.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 6.5% below all-time high ($42.00) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.38 = EPS growth 11.4% YoY {+0.38} || Technical +1.88 = Outperforming S&P 500 by 24.2pts (20d) {+1.00} ;; 20/50-day MA bullish crossover {+0.48} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; 52-week high, but still 6.5% below all-time high ($42.00) -- possible overhead resistance {+0.04}
 - ⚠️ **CAUTION**: RSI overbought (74.8) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.8x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 885. Infosys Limited American Depositary Shares (INFY) -- [EXTENDED] 2 signals, strength 1.74 (raw 2.24, 1 extension flag)
+## 865. Infosys Limited American Depositary Shares (INFY) -- [EXTENDED] 2 signals, strength 1.74 (raw 2.24, 1 extension flag)
 - **Fundamentals**: Revenue growth 11.7% YoY; EPS growth 11.6% YoY; Quality checklist passed (D/E 0.10, Current ratio 1.98, ROE 33.6%, Net margin 16.2%)
 - **Technical**: Outperforming S&P 500 by 13.0pts (20d)
 - **Score breakdown**: Fundamentals +1.37 = Quality checklist passed (D/E 0.10, Current ratio 1.98, ROE 33.6%, Net margin 16.2%) {+1.00} ;; Revenue growth 11.7% YoY {+0.23} ;; EPS growth 11.6% YoY {+0.14} || Technical +0.87 = Outperforming S&P 500 by 13.0pts (20d) {+0.87}
 - ⚠️ **CAUTION**: RSI overbought (76.5) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 886. F5, Inc. (FFIV) -- [EXTENDED] 2 signals, strength 1.71 (raw 2.21, 1 extension flag)
+## 866. F5, Inc. (FFIV) -- [EXTENDED] 2 signals, strength 1.71 (raw 2.21, 1 extension flag)
 - **Fundamentals**: Revenue growth 10.6% YoY; Quality checklist passed (D/E 0.00, Current ratio 1.73, ROE 19.2%, Net margin 21.1%)
 - **Technical**: Outperforming S&P 500 by 33.6pts (20d)
 - **Score breakdown**: Fundamentals +1.21 = Quality checklist passed (D/E 0.00, Current ratio 1.73, ROE 19.2%, Net margin 21.1%) {+1.00} ;; Revenue growth 10.6% YoY {+0.21} || Technical +1.00 = Outperforming S&P 500 by 33.6pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (85.0) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 887. PDD Holdings Inc. - American Depositary Shares (PDD) -- [EXTENDED] 2 signals, strength 1.71 (raw 2.21, 1 extension flag)
+## 867. PDD Holdings Inc. - American Depositary Shares (PDD) -- [EXTENDED] 2 signals, strength 1.71 (raw 2.21, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 2.43, ROE 21.0%, Net margin 20.5%); Analyst sentiment improving: 26 buy/strongBuy vs. 25 last month
 - **Technical**: Outperforming S&P 500 by 14.5pts (20d)
 - **Score breakdown**: Fundamentals +1.24 = Quality checklist passed (D/E 0.00, Current ratio 2.43, ROE 21.0%, Net margin 20.5%) {+1.00} ;; Analyst sentiment improving: 26 buy/strongBuy vs. 25 last month {+0.24} || Technical +0.97 = Outperforming S&P 500 by 14.5pts (20d) {+0.97}
 - ⚠️ **CAUTION**: RSI overbought (72.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 888. HDFC Bank Limited (HDB) -- [EXTENDED] 2 signals, strength 1.68 (raw 2.18, 1 extension flag)
+## 868. HDFC Bank Limited (HDB) -- [EXTENDED] 2 signals, strength 1.68 (raw 2.18, 1 extension flag)
 - **Fundamentals**: Revenue growth 47.4% YoY; EPS growth 10.4% YoY
 - **Technical**: Outperforming S&P 500 by 14.6pts (20d)
 - **Score breakdown**: Fundamentals +1.21 = Revenue growth 47.4% YoY {+1.00} ;; EPS growth 10.4% YoY {+0.21} || Technical +0.97 = Outperforming S&P 500 by 14.6pts (20d) {+0.97}
@@ -5657,28 +5514,28 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 889. Tenable Holdings, Inc. (TENB) -- [EXTENDED] 2 signals, strength 1.67 (raw 2.67, 2 extension flags)
+## 869. Tenable Holdings, Inc. (TENB) -- [EXTENDED] 2 signals, strength 1.67 (raw 2.67, 2 extension flags)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 35.5pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 8.2% below all-time high ($62.66) -- possible overhead resistance
 - **Fundamentals**: EPS growth 426.5% YoY
 - **Score breakdown**: Technical +1.67 = Outperforming S&P 500 by 35.5pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 8.2% below all-time high ($62.66) -- possible overhead resistance {+0.06} || Fundamentals +1.00 = EPS growth 426.5% YoY {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (81.6) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.1x average) -- unconfirmed breakout; Extended 31% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 890. Cricut, Inc. (CRCT) -- [EXTENDED] 2 signals, strength 1.65 (raw 2.65, 2 extension flags)
+## 870. Cricut, Inc. (CRCT) -- [EXTENDED] 2 signals, strength 1.65 (raw 2.65, 2 extension flags)
 - **Fundamentals**: EPS growth 18.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.26, ROE 25.9%, Net margin 13.4%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.8pts (20d)
 - **Score breakdown**: Fundamentals +1.37 = Quality checklist passed (D/E 0.00, Current ratio 2.26, ROE 25.9%, Net margin 13.4%) {+1.00} ;; EPS growth 18.5% YoY {+0.37} || Technical +1.28 = Outperforming S&P 500 by 13.8pts (20d) {+0.92} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (73.8) -- pullback risk, not a buy signal; Extended 28% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 891. RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share) (RELX) -- [EXTENDED] 2 signals, strength 1.62 (raw 2.12, 1 extension flag)
+## 871. RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share) (RELX) -- [EXTENDED] 2 signals, strength 1.62 (raw 2.12, 1 extension flag)
 - **Fundamentals**: EPS growth 20.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.3pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 20.1% below all-time high ($53.88) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.69 = EPS growth 20.7% YoY {+0.69} || Technical +1.43 = Outperforming S&P 500 by 11.3pts (20d) {+0.76} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 20.1% below all-time high ($53.88) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: RSI overbought (71.7) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.0x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 892. Cheniere Energy, Inc. (LNG) -- [EXTENDED] 2 signals, strength 1.61 (raw 2.11, 1 extension flag)
+## 872. Cheniere Energy, Inc. (LNG) -- [EXTENDED] 2 signals, strength 1.61 (raw 2.11, 1 extension flag)
 - **Fundamentals**: Revenue growth 22.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.1pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Revenue growth 22.5% YoY {+0.75} || Technical +1.36 = Outperforming S&P 500 by 18.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5686,29 +5543,21 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 893. CeriBell, Inc. (CBLL) -- [EXTENDED] 2 signals, strength 1.60 (raw 2.10, 1 extension flag)
-- **Fundamentals**: Revenue growth 31.3% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.2pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 31.3% YoY {+1.00} || Technical +1.10 = Outperforming S&P 500 by 11.2pts (20d) {+0.74} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (76.3) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -68.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: RSI overbought
-
-## 894. Rentokil Initial plc American Depositary Shares (each representing five (5) (RTO) -- [EXTENDED] 2 signals, strength 1.59 (raw 2.09, 1 extension flag)
+## 873. Rentokil Initial plc American Depositary Shares (each representing five (5) (RTO) -- [EXTENDED] 2 signals, strength 1.59 (raw 2.09, 1 extension flag)
 - **Fundamentals**: Revenue growth 17.1% YoY; EPS growth 43.5% YoY; Analyst sentiment improving: 24 buy/strongBuy vs. 22 last month
 - **Technical**: Outperforming S&P 500 by 10.2pts (20d)
 - **Score breakdown**: Fundamentals +1.41 = EPS growth 43.5% YoY {+1.00} ;; Revenue growth 17.1% YoY {+0.34} ;; Analyst sentiment improving: 24 buy/strongBuy vs. 22 last month {+0.07} || Technical +0.68 = Outperforming S&P 500 by 10.2pts (20d) {+0.68}
 - ⚠️ **CAUTION**: RSI overbought (81.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 895. CGI Inc. (GIB) -- [EXTENDED] 2 signals, strength 1.59 (raw 2.09, 1 extension flag)
+## 874. CGI Inc. (GIB) -- [EXTENDED] 2 signals, strength 1.59 (raw 2.09, 1 extension flag)
 - **Fundamentals**: EPS growth 16.8% YoY; Quality checklist passed (D/E 0.42, ROE 17.9%, Net margin 10.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.7pts (20d)
 - **Score breakdown**: Fundamentals +1.09 = Quality checklist passed (D/E 0.42, ROE 17.9%, Net margin 10.9%) {+0.75} ;; EPS growth 16.8% YoY {+0.34} || Technical +1.00 = Outperforming S&P 500 by 9.7pts (20d) {+0.64} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (75.6) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 896. GitLab Inc. (GTLB) -- [EXTENDED] 2 signals, strength 1.59 (raw 2.09, 1 extension flag)
+## 875. GitLab Inc. (GTLB) -- [EXTENDED] 2 signals, strength 1.59 (raw 2.09, 1 extension flag)
 - **Fundamentals**: Revenue growth 21.9% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 26.1pts (20d)
 - **Score breakdown**: Fundamentals +0.73 = Revenue growth 21.9% YoY {+0.73} || Technical +1.36 = Outperforming S&P 500 by 26.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5716,37 +5565,21 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -5.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 897. Live Nation Entertainment, Inc. (LYV) -- [EXTENDED] 2 signals, strength 1.58 (raw 2.08, 1 extension flag)
+## 876. Live Nation Entertainment, Inc. (LYV) -- [EXTENDED] 2 signals, strength 1.58 (raw 2.08, 1 extension flag)
 - **Fundamentals**: Revenue growth 13.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 12.7pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.45 = Revenue growth 13.5% YoY {+0.45} || Technical +1.63 = Outperforming S&P 500 by 12.7pts (20d) {+0.84} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13}
 - ⚠️ **CAUTION**: RSI overbought (72.4) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.7x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 898. Crescent Biopharma, Inc. (CBIO) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: Revenue growth 413.7% YoY
-- **Technical**: Outperforming S&P 500 by 59.8pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 413.7% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 59.8pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Extended 45% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -1036.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: extended above 50-day MA
-
-## 899. Mirum Pharmaceuticals, Inc. (MIRM) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: Revenue growth 42.2% YoY
-- **Technical**: Outperforming S&P 500 by 19.6pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 42.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 19.6pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (78.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -134.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: RSI overbought
-
-## 900. Check Point Software Technologies Ltd. (CHKP) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+## 877. Check Point Software Technologies Ltd. (CHKP) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.68, Current ratio 2.05, ROE 31.6%, Net margin 31.7%)
 - **Technical**: Outperforming S&P 500 by 29.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.68, Current ratio 2.05, ROE 31.6%, Net margin 31.7%) {+1.00} || Technical +1.00 = Outperforming S&P 500 by 29.8pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (80.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 901. Sonida Senior Living, Inc. (SNDA) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+## 878. Sonida Senior Living, Inc. (SNDA) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
 - **Fundamentals**: Revenue growth 125.1% YoY
 - **Technical**: Outperforming S&P 500 by 16.3pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 125.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 16.3pts (20d) {+1.00}
@@ -5754,52 +5587,15 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -20.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 902. International Business Machines Corporation (IBM) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: EPS growth 40.2% YoY
-- **Technical**: Outperforming S&P 500 by 20.9pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 40.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 20.9pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (81.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+## 879. Mirum Pharmaceuticals, Inc. (MIRM) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: Revenue growth 42.2% YoY
+- **Technical**: Outperforming S&P 500 by 19.6pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 42.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 19.6pts (20d) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (78.9) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -134.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 903. Nuvation Bio Inc. (NUVB) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: Revenue growth 654.2% YoY
-- **Technical**: Outperforming S&P 500 by 24.0pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 654.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 24.0pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (77.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -67.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: RSI overbought
-
-## 904. Axon Enterprise, Inc. (AXON) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: Revenue growth 33.6% YoY
-- **Technical**: Outperforming S&P 500 by 34.8pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.6% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 34.8pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (80.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 905. Liberty Global Ltd. (LBTYK) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: Revenue growth 53.5% YoY
-- **Technical**: Outperforming S&P 500 by 19.2pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 53.5% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 19.2pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (78.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -44.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: RSI overbought
-
-## 906. Brand Engagement Network Inc. (BNAI) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: Revenue growth 706.9% YoY
-- **Technical**: Outperforming S&P 500 by 178.6pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 706.9% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 178.6pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Extended 98% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -2353.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: extended above 50-day MA
-
-## 907. Chanson International Holding - Class A (CHSN) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
-- **Fundamentals**: EPS growth 351.1% YoY
-- **Technical**: Outperforming S&P 500 by 42.9pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = EPS growth 351.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 42.9pts (20d) {+1.00}
-- ⚠️ **CAUTION**: Extended 190% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: extended above 50-day MA
-
-## 908. Liquidia Corporation (LQDA) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+## 880. Liquidia Corporation (LQDA) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
 - **Fundamentals**: Revenue growth 798.4% YoY
 - **Technical**: Outperforming S&P 500 by 37.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 798.4% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 37.1pts (20d) {+1.00}
@@ -5807,7 +5603,60 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -15.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA
 
-## 909. Oxford Lane Capital Corp. - Closed End Fund (OXLC) -- [EXTENDED] 2 signals, strength 1.49 (raw 1.99, 1 extension flag)
+## 881. International Business Machines Corporation (IBM) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: EPS growth 40.2% YoY
+- **Technical**: Outperforming S&P 500 by 20.9pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 40.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 20.9pts (20d) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (81.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: RSI overbought
+
+## 882. Nuvation Bio Inc. (NUVB) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: Revenue growth 654.2% YoY
+- **Technical**: Outperforming S&P 500 by 24.0pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 654.2% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 24.0pts (20d) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (77.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -67.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: RSI overbought
+
+## 883. Liberty Global Ltd. (LBTYK) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: Revenue growth 53.5% YoY
+- **Technical**: Outperforming S&P 500 by 19.2pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 53.5% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 19.2pts (20d) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (78.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -44.4% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: RSI overbought
+
+## 884. Axon Enterprise, Inc. (AXON) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: Revenue growth 33.6% YoY
+- **Technical**: Outperforming S&P 500 by 34.8pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 33.6% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 34.8pts (20d) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (80.8) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: RSI overbought
+
+## 885. Brand Engagement Network Inc. (BNAI) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: Revenue growth 706.9% YoY
+- **Technical**: Outperforming S&P 500 by 178.6pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 706.9% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 178.6pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Extended 98% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -2353.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: extended above 50-day MA
+
+## 886. Chanson International Holding - Class A (CHSN) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: EPS growth 351.1% YoY
+- **Technical**: Outperforming S&P 500 by 42.9pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = EPS growth 351.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 42.9pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Extended 190% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: extended above 50-day MA
+
+## 887. Crescent Biopharma, Inc. (CBIO) -- [EXTENDED] 2 signals, strength 1.50 (raw 2.00, 1 extension flag)
+- **Fundamentals**: Revenue growth 413.7% YoY
+- **Technical**: Outperforming S&P 500 by 59.8pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 413.7% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 59.8pts (20d) {+1.00}
+- ⚠️ **CAUTION**: Extended 45% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -1036.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: extended above 50-day MA
+
+## 888. Oxford Lane Capital Corp. - Closed End Fund (OXLC) -- [EXTENDED] 2 signals, strength 1.49 (raw 1.99, 1 extension flag)
 - **Fundamentals**: EPS growth 174.1% YoY
 - **Technical**: Outperforming S&P 500 by 14.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 174.1% YoY {+1.00} || Technical +0.99 = Outperforming S&P 500 by 14.9pts (20d) {+0.99}
@@ -5815,7 +5664,14 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -143.9% despite 174.1% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 910. Beta Bionics, Inc. (BBNX) -- [EXTENDED] 2 signals, strength 1.47 (raw 1.97, 1 extension flag)
+## 889. Cre8 Enterprise Limited - Class A (CRE) -- [EXTENDED] 2 signals, strength 1.47 (raw 2.47, 2 extension flags)
+- **Fundamentals**: Revenue growth 26.1% YoY
+- **Technical**: Volume spike (346.4x average); Outperforming S&P 500 by 37.4pts (20d)
+- **Score breakdown**: Fundamentals +0.87 = Revenue growth 26.1% YoY {+0.87} || Technical +1.60 = Volume spike (346.4x average) {+1.00} ;; Outperforming S&P 500 by 37.4pts (20d) {+0.60}
+- ⚠️ **CAUTION**: RSI overbought (80.1) -- pullback risk, not a buy signal; Extended 30% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: extended above 50-day MA; RSI overbought
+
+## 890. Beta Bionics, Inc. (BBNX) -- [EXTENDED] 2 signals, strength 1.47 (raw 1.97, 1 extension flag)
 - **Fundamentals**: Revenue growth 43.7% YoY
 - **Technical**: Outperforming S&P 500 by 14.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 43.7% YoY {+1.00} || Technical +0.97 = Outperforming S&P 500 by 14.5pts (20d) {+0.97}
@@ -5823,49 +5679,64 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -65.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 911. Williams Companies, Inc. (The) (WMB) -- [EXTENDED] 2 signals, strength 1.46 (raw 1.96, 1 extension flag)
+## 891. Williams Companies, Inc. (The) (WMB) -- [EXTENDED] 2 signals, strength 1.46 (raw 1.96, 1 extension flag)
 - **Fundamentals**: EPS growth 31.4% YoY
 - **Technical**: Outperforming S&P 500 by 14.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 31.4% YoY {+1.00} || Technical +0.96 = Outperforming S&P 500 by 14.4pts (20d) {+0.96}
 - ⚠️ **CAUTION**: RSI overbought (70.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 912. ITT Inc. (ITT) -- [EXTENDED] 2 signals, strength 1.45 (raw 1.95, 1 extension flag)
+## 892. ITT Inc. (ITT) -- [EXTENDED] 2 signals, strength 1.45 (raw 1.95, 1 extension flag)
 - **Fundamentals**: Revenue growth 35.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.8% YoY {+1.00} || Technical +0.95 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.9pts (20d) {+0.35}
 - ⚠️ **CAUTION**: RSI overbought (71.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 913. Sanofi - American Depositary Shares (SNY) -- [EXTENDED] 2 signals, strength 1.43 (raw 1.93, 1 extension flag)
+## 893. Sanofi - American Depositary Shares (SNY) -- [EXTENDED] 2 signals, strength 1.43 (raw 1.93, 1 extension flag)
 - **Fundamentals**: Revenue growth 13.4% YoY; Analyst sentiment improving: 19 buy/strongBuy vs. 17 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.4pts (20d)
 - **Score breakdown**: Fundamentals +0.57 = Revenue growth 13.4% YoY {+0.45} ;; Analyst sentiment improving: 19 buy/strongBuy vs. 17 last month {+0.12} || Technical +1.36 = Outperforming S&P 500 by 15.4pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (73.1) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 914. Accelerant Holdings (ARX) -- [EXTENDED] 2 signals, strength 1.39 (raw 1.89, 1 extension flag)
+## 894. Ollie's Bargain Outlet Holdings, Inc. (OLLI) -- [EXTENDED] 2 signals, strength 1.41 (raw 1.91, 1 extension flag)
+- **Fundamentals**: Revenue growth 14.4% YoY; EPS growth 29.7% YoY
+- **Technical**: Volume spike (2.8x average); Outperforming S&P 500 by 1.7pts (20d)
+- **Score breakdown**: Fundamentals +1.28 = EPS growth 29.7% YoY {+0.99} ;; Revenue growth 14.4% YoY {+0.29} || Technical +0.64 = Volume spike (2.8x average) {+0.57} ;; Outperforming S&P 500 by 1.7pts (20d) {+0.07}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: just reported earnings
+
+## 895. Accelerant Holdings (ARX) -- [EXTENDED] 2 signals, strength 1.39 (raw 1.89, 1 extension flag)
 - **Fundamentals**: Revenue growth 40.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 4.7pts (20d); 52-week high, but still 33.2% below all-time high ($30.05) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 40.5% YoY {+1.00} || Technical +0.89 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 4.7pts (20d) {+0.19} ;; 52-week high, but still 33.2% below all-time high ($30.05) -- possible overhead resistance {+0.11}
 - ⚠️ **CAUTION**: RSI overbought (77.8) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.9x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 915. MarketAxess Holdings, Inc. (MKTX) -- [EXTENDED] 2 signals, strength 1.39 (raw 1.89, 1 extension flag)
+## 896. MarketAxess Holdings, Inc. (MKTX) -- [EXTENDED] 2 signals, strength 1.39 (raw 1.89, 1 extension flag)
 - **Fundamentals**: EPS growth 39.0% YoY; Quality checklist passed (D/E 0.19, Current ratio 1.99, ROE 24.1%, Net margin 33.5%)
 - **Technical**: Outperforming S&P 500 by 4.4pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = EPS growth 39.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.19, Current ratio 1.99, ROE 24.1%, Net margin 33.5%) {+0.60} || Technical +0.29 = Outperforming S&P 500 by 4.4pts (20d) {+0.29}
 - ⚠️ **CAUTION**: RSI overbought (77.6) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 916. US Foods Holding Corp. (USFD) -- [EXTENDED] 2 signals, strength 1.37 (raw 1.87, 1 extension flag)
+## 897. Science Applications International Corporation (SAIC) -- [EXTENDED] 2 signals, strength 1.38 (raw 1.88, 1 extension flag)
+- **Fundamentals**: EPS growth 16.6% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.4pts (20d)
+- **Score breakdown**: Fundamentals +0.55 = EPS growth 16.6% YoY {+0.55} || Technical +1.32 = Outperforming S&P 500 by 14.4pts (20d) {+0.96} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: RSI overbought (74.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- **Extension flags**: RSI overbought
+
+## 898. US Foods Holding Corp. (USFD) -- [EXTENDED] 2 signals, strength 1.37 (raw 1.87, 1 extension flag)
 - **Fundamentals**: EPS growth 49.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 49.1% YoY {+1.00} || Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.9pts (20d) {+0.27}
 - ⚠️ **CAUTION**: RSI overbought (72.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 917. Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares (BIP) -- [EXTENDED] 2 signals, strength 1.37 (raw 1.87, 1 extension flag)
+## 899. Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares (BIP) -- [EXTENDED] 2 signals, strength 1.37 (raw 1.87, 1 extension flag)
 - **Fundamentals**: Revenue growth 15.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 25.3pts (20d)
 - **Score breakdown**: Fundamentals +0.51 = Revenue growth 15.3% YoY {+0.51} || Technical +1.36 = Outperforming S&P 500 by 25.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5873,7 +5744,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 918. SunPower Inc. (SPWR) -- [EXTENDED] 2 signals, strength 1.37 (raw 2.37, 2 extension flags)
+## 900. SunPower Inc. (SPWR) -- [EXTENDED] 2 signals, strength 1.37 (raw 2.37, 2 extension flags)
 - **Fundamentals**: Revenue growth 15.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2076.6pts (20d); 52-week high confirmed by volume (1.6x average); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 50.2% below all-time high ($10.60) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.52 = Revenue growth 15.5% YoY {+0.52} || Technical +1.85 = Outperforming S&P 500 by 2076.6pts (20d) {+1.00} ;; 52-week high confirmed by volume (1.6x average) {+0.45} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.23} ;; Price above rising 50/200-day MAs {+0.13} ;; 52-week high, but still 50.2% below all-time high ($10.60) -- possible overhead resistance {+0.04}
@@ -5881,22 +5752,22 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -6.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 919. Quest Diagnostics Incorporated (DGX) -- [EXTENDED] 2 signals, strength 1.36 (raw 1.86, 1 extension flag)
+## 901. SentinelOne, Inc. (S) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
+- **Fundamentals**: Revenue growth 20.8% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 47.0pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 55.9% below all-time high ($76.30) -- possible overhead resistance
+- **Score breakdown**: Fundamentals +0.69 = Revenue growth 20.8% YoY {+0.69} || Technical +1.67 = Outperforming S&P 500 by 47.0pts (20d) {+1.00} ;; Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.39} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 55.9% below all-time high ($76.30) -- possible overhead resistance {+0.06}
+- ⚠️ **CAUTION**: RSI overbought (88.2) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.4x average) -- unconfirmed breakout; Extended 38% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -27.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: extended above 50-day MA; RSI overbought
+
+## 902. Quest Diagnostics Incorporated (DGX) -- [EXTENDED] 2 signals, strength 1.36 (raw 1.86, 1 extension flag)
 - **Fundamentals**: EPS growth 18.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.4pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.60 = EPS growth 18.0% YoY {+0.60} || Technical +1.26 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 8.4pts (20d) {+0.20}
 - ⚠️ **CAUTION**: RSI overbought (73.0) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.0x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 920. Telos Corporation (TLS) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
-- **Fundamentals**: Revenue growth 36.8% YoY
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 41.3pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 36.8% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 41.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (79.5) -- pullback risk, not a buy signal; Extended 61% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
-- **Extension flags**: extended above 50-day MA; RSI overbought
-
-## 921. Kymera Therapeutics, Inc. (KYMR) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
+## 903. Kymera Therapeutics, Inc. (KYMR) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
 - **Fundamentals**: Revenue growth 133.8% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.0pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 133.8% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 22.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5904,7 +5775,15 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -285.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 922. Ryde Group Ltd. Class A (RYDE) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
+## 904. Telos Corporation (TLS) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
+- **Fundamentals**: Revenue growth 36.8% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 41.3pts (20d)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 36.8% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 41.3pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: RSI overbought (79.5) -- pullback risk, not a buy signal; Extended 61% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
+- **Extension flags**: extended above 50-day MA; RSI overbought
+
+## 905. Ryde Group Ltd. Class A (RYDE) -- [EXTENDED] 2 signals, strength 1.36 (raw 2.36, 2 extension flags)
 - **Fundamentals**: Revenue growth 37.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3177.1pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 37.0% YoY {+1.00} || Technical +1.36 = Outperforming S&P 500 by 3177.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5912,14 +5791,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -123.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 923. Biogen Inc. (BIIB) -- [EXTENDED] 2 signals, strength 1.36 (raw 1.86, 1 extension flag)
-- **Fundamentals**: Analyst sentiment improving: 32 buy/strongBuy vs. 29 last month
-- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 21.5pts (20d)
-- **Score breakdown**: Fundamentals +0.50 = Analyst sentiment improving: 32 buy/strongBuy vs. 29 last month {+0.50} || Technical +1.36 = Outperforming S&P 500 by 21.5pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
-- ⚠️ **CAUTION**: RSI overbought (71.1) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- **Extension flags**: RSI overbought
-
-## 924. Upbound Group, Inc. (UPBD) -- [EXTENDED] 2 signals, strength 1.34 (raw 2.34, 2 extension flags)
+## 906. Upbound Group, Inc. (UPBD) -- [EXTENDED] 2 signals, strength 1.34 (raw 2.34, 2 extension flags)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 22.8pts (20d)
 - **Fundamentals**: EPS growth 29.4% YoY
 - **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 22.8pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.98 = EPS growth 29.4% YoY {+0.98}
@@ -5927,14 +5799,23 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 925. Woodside Energy Group Limited American Depositary Shares, each representing one Ordinary Share (WDS) -- [EXTENDED] 2 signals, strength 1.33 (raw 1.83, 1 extension flag)
+## 907. Woodside Energy Group Limited American Depositary Shares, each representing one Ordinary Share (WDS) -- [EXTENDED] 2 signals, strength 1.33 (raw 1.83, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.38, Current ratio 1.59, Net margin 22.2%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.8pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.38, Current ratio 1.59, Net margin 22.2%) {+0.75} || Technical +1.08 = Outperforming S&P 500 by 10.8pts (20d) {+0.72} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (71.6) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 926. PROG Holdings, Inc. (PRG) -- [EXTENDED] 2 signals, strength 1.25 (raw 1.75, 1 extension flag)
+## 908. Navan, Inc. (NAVN) -- [EXTENDED] 2 signals, strength 1.29 (raw 2.29, 2 extension flags)
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.0pts (20d)
+- **Fundamentals**: Earnings beat by 34.9% (1d ago)
+- **Score breakdown**: Technical +1.29 = Outperforming S&P 500 by 14.0pts (20d) {+0.93} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +1.00 = Earnings beat by 34.9% (1d ago) {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (72.2) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -42.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: RSI overbought; just reported earnings
+
+## 909. PROG Holdings, Inc. (PRG) -- [EXTENDED] 2 signals, strength 1.25 (raw 1.75, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.80, Current ratio 3.07, ROE 19.2%)
 - **Technical**: Outperforming S&P 500 by 20.4pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.80, Current ratio 3.07, ROE 19.2%) {+0.75} || Technical +1.00 = Outperforming S&P 500 by 20.4pts (20d) {+1.00}
@@ -5942,14 +5823,14 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 927. CAVA Group, Inc. (CAVA) -- [EXTENDED] 2 signals, strength 1.25 (raw 1.75, 1 extension flag)
+## 910. CAVA Group, Inc. (CAVA) -- [EXTENDED] 2 signals, strength 1.25 (raw 1.75, 1 extension flag)
 - **Fundamentals**: Revenue growth 52.8% YoY; EPS growth 44.4% YoY
 - **Technical**: Outperforming S&P 500 by 2.2pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 52.8% YoY {+1.00} ;; EPS growth 44.4% YoY {+0.60} || Technical +0.15 = Outperforming S&P 500 by 2.2pts (20d) {+0.15}
 - ⚠️ **CAUTION**: RSI overbought (72.0) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 928. iRhythm Holdings, Inc. (IRTC) -- [EXTENDED] 2 signals, strength 1.22 (raw 1.72, 1 extension flag)
+## 911. iRhythm Holdings, Inc. (IRTC) -- [EXTENDED] 2 signals, strength 1.22 (raw 1.72, 1 extension flag)
 - **Fundamentals**: Revenue growth 21.6% YoY
 - **Technical**: Outperforming S&P 500 by 22.8pts (20d)
 - **Score breakdown**: Fundamentals +0.72 = Revenue growth 21.6% YoY {+0.72} || Technical +1.00 = Outperforming S&P 500 by 22.8pts (20d) {+1.00}
@@ -5957,7 +5838,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 929. Zscaler, Inc. (ZS) -- [EXTENDED] 2 signals, strength 1.21 (raw 2.21, 2 extension flags)
+## 912. Zscaler, Inc. (ZS) -- [EXTENDED] 2 signals, strength 1.21 (raw 2.21, 2 extension flags)
 - **Fundamentals**: Revenue growth 25.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 48.1pts (20d)
 - **Score breakdown**: Fundamentals +0.85 = Revenue growth 25.4% YoY {+0.85} || Technical +1.36 = Outperforming S&P 500 by 48.1pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
@@ -5965,14 +5846,22 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 930. Elanco Animal Health Incorporated (ELAN) -- [EXTENDED] 2 signals, strength 1.20 (raw 1.70, 1 extension flag)
+## 913. Elanco Animal Health Incorporated (ELAN) -- [EXTENDED] 2 signals, strength 1.20 (raw 1.70, 1 extension flag)
 - **Fundamentals**: Revenue growth 12.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 9.2pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 23.0% below all-time high ($36.72) -- possible overhead resistance
 - **Score breakdown**: Fundamentals +0.40 = Revenue growth 12.1% YoY {+0.40} || Technical +1.30 = Relative strength line also at a 60-day high (genuine outperformance, not just riding the market) {+0.65} ;; Outperforming S&P 500 by 9.2pts (20d) {+0.37} ;; Price above rising 50/200-day MAs {+0.22} ;; 52-week high, but still 23.0% below all-time high ($36.72) -- possible overhead resistance {+0.06}
 - ⚠️ **CAUTION**: RSI overbought (74.5) -- pullback risk, not a buy signal; New 52-week high but on light volume (1.3x average) -- unconfirmed breakout; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 931. Sphere Entertainment Co. (SPHR) -- [EXTENDED] 2 signals, strength 1.19 (raw 1.69, 1 extension flag)
+## 914. Academy Sports and Outdoors, Inc. (ASO) -- [EXTENDED] 2 signals, strength 1.19 (raw 1.69, 1 extension flag)
+- **Fundamentals**: EPS growth 12.5% YoY; Quality checklist passed (D/E 0.22, Current ratio 1.89, ROE 18.4%)
+- **Technical**: Volume spike (3.5x average)
+- **Score breakdown**: Fundamentals +1.00 = Quality checklist passed (D/E 0.22, Current ratio 1.89, ROE 18.4%) {+0.75} ;; EPS growth 12.5% YoY {+0.25} || Technical +0.69 = Volume spike (3.5x average) {+0.69}
+- ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-08) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- **Extension flags**: just reported earnings
+
+## 915. Sphere Entertainment Co. (SPHR) -- [EXTENDED] 2 signals, strength 1.19 (raw 1.69, 1 extension flag)
 - **Fundamentals**: Revenue growth 20.7% YoY
 - **Technical**: Outperforming S&P 500 by 18.6pts (20d)
 - **Score breakdown**: Fundamentals +0.69 = Revenue growth 20.7% YoY {+0.69} || Technical +1.00 = Outperforming S&P 500 by 18.6pts (20d) {+1.00}
@@ -5980,14 +5869,14 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -10.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 932. Sabra Health Care REIT, Inc. (SBRA) -- [EXTENDED] 2 signals, strength 1.18 (raw 1.68, 1 extension flag)
+## 916. Sabra Health Care REIT, Inc. (SBRA) -- [EXTENDED] 2 signals, strength 1.18 (raw 1.68, 1 extension flag)
 - **Fundamentals**: Revenue growth 23.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.6pts (20d)
 - **Score breakdown**: Fundamentals +0.78 = Revenue growth 23.4% YoY {+0.78} || Technical +0.90 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 7.6pts (20d) {+0.30}
 - ⚠️ **CAUTION**: RSI overbought (74.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 933. Guardant Health, Inc. (GH) -- [EXTENDED] 2 signals, strength 1.15 (raw 1.65, 1 extension flag)
+## 917. Guardant Health, Inc. (GH) -- [EXTENDED] 2 signals, strength 1.15 (raw 1.65, 1 extension flag)
 - **Fundamentals**: Revenue growth 41.7% YoY
 - **Technical**: Outperforming S&P 500 by 9.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 41.7% YoY {+1.00} || Technical +0.65 = Outperforming S&P 500 by 9.8pts (20d) {+0.65}
@@ -5995,21 +5884,21 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -37.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 934. TKO Group Holdings, Inc. (TKO) -- [EXTENDED] 2 signals, strength 1.13 (raw 1.63, 1 extension flag)
+## 918. TKO Group Holdings, Inc. (TKO) -- [EXTENDED] 2 signals, strength 1.13 (raw 1.63, 1 extension flag)
 - **Fundamentals**: EPS growth 186.7% YoY
 - **Technical**: Outperforming S&P 500 by 9.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 186.7% YoY {+1.00} || Technical +0.63 = Outperforming S&P 500 by 9.5pts (20d) {+0.63}
 - ⚠️ **CAUTION**: RSI overbought (74.4) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 935. Commvault Systems, Inc. (CVLT) -- [EXTENDED] 2 signals, strength 1.12 (raw 1.62, 1 extension flag)
+## 919. Commvault Systems, Inc. (CVLT) -- [EXTENDED] 2 signals, strength 1.12 (raw 1.62, 1 extension flag)
 - **Fundamentals**: Revenue growth 14.2% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 11.8pts (20d)
 - **Score breakdown**: Fundamentals +0.47 = Revenue growth 14.2% YoY {+0.47} || Technical +1.15 = Outperforming S&P 500 by 11.8pts (20d) {+0.79} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (77.7) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 936. Dynatrace, Inc. (DT) -- [EXTENDED] 2 signals, strength 1.09 (raw 1.59, 1 extension flag)
+## 920. Dynatrace, Inc. (DT) -- [EXTENDED] 2 signals, strength 1.09 (raw 1.59, 1 extension flag)
 - **Fundamentals**: Revenue growth 17.8% YoY
 - **Technical**: Outperforming S&P 500 by 16.8pts (20d)
 - **Score breakdown**: Fundamentals +0.59 = Revenue growth 17.8% YoY {+0.59} || Technical +1.00 = Outperforming S&P 500 by 16.8pts (20d) {+1.00}
@@ -6017,7 +5906,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 937. 3M Company (MMM) -- [EXTENDED] 2 signals, strength 1.08 (raw 1.58, 1 extension flag)
+## 921. 3M Company (MMM) -- [EXTENDED] 2 signals, strength 1.08 (raw 1.58, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (Current ratio 1.71, ROE 94.0%, Net margin 14.0%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 5.7pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (Current ratio 1.71, ROE 94.0%, Net margin 14.0%) {+0.75} || Technical +0.83 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.7pts (20d) {+0.23}
@@ -6025,21 +5914,21 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 2 sell/strongSell vs. 1 last month
 - **Extension flags**: RSI overbought
 
-## 938. Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value) (TX) -- [EXTENDED] 2 signals, strength 1.06 (raw 1.56, 1 extension flag)
+## 922. Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value) (TX) -- [EXTENDED] 2 signals, strength 1.06 (raw 1.56, 1 extension flag)
 - **Fundamentals**: EPS growth 64.2% YoY
 - **Technical**: Outperforming S&P 500 by 8.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 64.2% YoY {+1.00} || Technical +0.56 = Outperforming S&P 500 by 8.5pts (20d) {+0.56}
 - ⚠️ **CAUTION**: RSI overbought (70.0) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 939. Modexus Solutions, Inc. (MOD) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
+## 923. Modexus Solutions, Inc. (MOD) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
 - **Fundamentals**: Revenue growth 35.1% YoY
 - **Technical**: Outperforming S&P 500 by 96.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 96.5pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (79.0) -- pullback risk, not a buy signal; Extended 41% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 940. Megan Holdings Limited - Class A (MGN) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
+## 924. Megan Holdings Limited - Class A (MGN) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
 - **Fundamentals**: EPS growth 414.8% YoY
 - **Technical**: Outperforming S&P 500 by 52.5pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 414.8% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 52.5pts (20d) {+1.00}
@@ -6047,15 +5936,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -5.1% despite 414.8% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 941. New Era Energy & Digital, Inc. (NUAI) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
-- **Technical**: Outperforming S&P 500 by 159.9pts (20d)
-- **Fundamentals**: Revenue growth 39.6% YoY
-- **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 159.9pts (20d) {+1.00} || Fundamentals +1.00 = Revenue growth 39.6% YoY {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (79.7) -- pullback risk, not a buy signal; Extended 42% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -5345.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
-- **Extension flags**: extended above 50-day MA; RSI overbought
-
-## 942. Insmed Incorporated (INSM) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
+## 925. Insmed Incorporated (INSM) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
 - **Fundamentals**: Revenue growth 240.0% YoY
 - **Technical**: Outperforming S&P 500 by 50.9pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 240.0% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 50.9pts (20d) {+1.00}
@@ -6063,7 +5944,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -39.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 943. Research Solutions, Inc (RSSS) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
+## 926. Research Solutions, Inc (RSSS) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
 - **Fundamentals**: EPS growth 184.0% YoY
 - **Technical**: Outperforming S&P 500 by 76.8pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 184.0% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 76.8pts (20d) {+1.00}
@@ -6071,15 +5952,15 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 3 sell/strongSell vs. 0 last month
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 944. SEALSQ Corp (LAES) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
-- **Fundamentals**: Revenue growth 86.0% YoY
-- **Technical**: Outperforming S&P 500 by 105.8pts (20d)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 86.0% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 105.8pts (20d) {+1.00}
-- ⚠️ **CAUTION**: RSI overbought (71.4) -- pullback risk, not a buy signal; Extended 62% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS QUALITY**: Net margin -210.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+## 927. New Era Energy & Digital, Inc. (NUAI) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
+- **Technical**: Outperforming S&P 500 by 159.9pts (20d)
+- **Fundamentals**: Revenue growth 39.6% YoY
+- **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 159.9pts (20d) {+1.00} || Fundamentals +1.00 = Revenue growth 39.6% YoY {+1.00}
+- ⚠️ **CAUTION**: RSI overbought (79.7) -- pullback risk, not a buy signal; Extended 42% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -5345.2% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 945. Roblox Corporation (RBLX) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
+## 928. Roblox Corporation (RBLX) -- [EXTENDED] 2 signals, strength 1.00 (raw 2.00, 2 extension flags)
 - **Fundamentals**: Revenue growth 32.1% YoY
 - **Technical**: Outperforming S&P 500 by 36.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 32.1% YoY {+1.00} || Technical +1.00 = Outperforming S&P 500 by 36.4pts (20d) {+1.00}
@@ -6087,7 +5968,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -16.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 946. Valvoline Inc. (VVV) -- [EXTENDED] 2 signals, strength 0.96 (raw 1.46, 1 extension flag)
+## 929. Valvoline Inc. (VVV) -- [EXTENDED] 2 signals, strength 0.96 (raw 1.46, 1 extension flag)
 - **Fundamentals**: Revenue growth 20.7% YoY
 - **Technical**: Outperforming S&P 500 by 11.5pts (20d)
 - **Score breakdown**: Fundamentals +0.69 = Revenue growth 20.7% YoY {+0.69} || Technical +0.77 = Outperforming S&P 500 by 11.5pts (20d) {+0.77}
@@ -6095,7 +5976,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 0 last month
 - **Extension flags**: RSI overbought
 
-## 947. Oatly Group AB - American Depositary Shares (OTLY) -- [EXTENDED] 2 signals, strength 0.90 (raw 1.40, 1 extension flag)
+## 930. Oatly Group AB - American Depositary Shares (OTLY) -- [EXTENDED] 2 signals, strength 0.90 (raw 1.40, 1 extension flag)
 - **Fundamentals**: Revenue growth 12.1% YoY
 - **Technical**: Outperforming S&P 500 by 72.1pts (20d)
 - **Score breakdown**: Fundamentals +0.40 = Revenue growth 12.1% YoY {+0.40} || Technical +1.00 = Outperforming S&P 500 by 72.1pts (20d) {+1.00}
@@ -6103,7 +5984,15 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -9.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA
 
-## 948. Borr Drilling Limited (BORR) -- [EXTENDED] 2 signals, strength 0.90 (raw 1.40, 1 extension flag)
+## 931. Sight Sciences, Inc. (SGHT) -- [EXTENDED] 2 signals, strength 0.90 (raw 1.90, 2 extension flags)
+- **Fundamentals**: Revenue growth 16.2% YoY
+- **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 18.7pts (20d)
+- **Score breakdown**: Fundamentals +0.54 = Revenue growth 16.2% YoY {+0.54} || Technical +1.36 = Outperforming S&P 500 by 18.7pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
+- ⚠️ **CAUTION**: RSI overbought (70.9) -- pullback risk, not a buy signal; Extended 27% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
+- ⚠️ **EARNINGS QUALITY**: Net margin -32.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
+- **Extension flags**: extended above 50-day MA; RSI overbought
+
+## 932. Borr Drilling Limited (BORR) -- [EXTENDED] 2 signals, strength 0.90 (raw 1.40, 1 extension flag)
 - **Technical**: Outperforming S&P 500 by 39.5pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month
 - **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 39.5pts (20d) {+1.00} || Fundamentals +0.40 = Analyst sentiment improving: 11 buy/strongBuy vs. 9 last month {+0.40}
@@ -6111,7 +6000,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -30.9% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 949. Beam Therapeutics Inc. (BEAM) -- [EXTENDED] 2 signals, strength 0.86 (raw 1.36, 1 extension flag)
+## 933. Beam Therapeutics Inc. (BEAM) -- [EXTENDED] 2 signals, strength 0.86 (raw 1.36, 1 extension flag)
 - **Fundamentals**: Revenue growth 163.3% YoY
 - **Technical**: Outperforming S&P 500 by 5.4pts (20d)
 - **Score breakdown**: Fundamentals +1.00 = Revenue growth 163.3% YoY {+1.00} || Technical +0.36 = Outperforming S&P 500 by 5.4pts (20d) {+0.36}
@@ -6119,7 +6008,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -73.0% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 950. Xylem Inc. (XYL) -- [EXTENDED] 2 signals, strength 0.86 (raw 1.36, 1 extension flag)
+## 934. Xylem Inc. (XYL) -- [EXTENDED] 2 signals, strength 0.86 (raw 1.36, 1 extension flag)
 - **Fundamentals**: EPS growth 16.4% YoY; Quality checklist passed (D/E 0.18, Current ratio 1.62, Net margin 11.9%)
 - **Technical**: Outperforming S&P 500 by 4.2pts (20d)
 - **Score breakdown**: Fundamentals +1.08 = Quality checklist passed (D/E 0.18, Current ratio 1.62, Net margin 11.9%) {+0.75} ;; EPS growth 16.4% YoY {+0.33} || Technical +0.28 = Outperforming S&P 500 by 4.2pts (20d) {+0.28}
@@ -6127,7 +6016,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 1 sell/strongSell vs. 1 last month
 - **Extension flags**: RSI overbought
 
-## 951. Evolv Technologies Holdings, Inc. (EVLV) -- [EXTENDED] 2 signals, strength 0.85 (raw 1.35, 1 extension flag)
+## 935. Evolv Technologies Holdings, Inc. (EVLV) -- [EXTENDED] 2 signals, strength 0.85 (raw 1.35, 1 extension flag)
 - **Fundamentals**: Revenue growth 28.9% YoY
 - **Technical**: Outperforming S&P 500 by 5.9pts (20d)
 - **Score breakdown**: Fundamentals +0.96 = Revenue growth 28.9% YoY {+0.96} || Technical +0.39 = Outperforming S&P 500 by 5.9pts (20d) {+0.39}
@@ -6135,43 +6024,43 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -10.8% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 952. Agree Realty Corporation (ADC) -- [EXTENDED] 2 signals, strength 0.83 (raw 1.33, 1 extension flag)
+## 936. Agree Realty Corporation (ADC) -- [EXTENDED] 2 signals, strength 0.83 (raw 1.33, 1 extension flag)
 - **Fundamentals**: Revenue growth 17.7% YoY; EPS growth 12.5% YoY
 - **Technical**: Outperforming S&P 500 by 7.3pts (20d)
 - **Score breakdown**: Fundamentals +0.84 = Revenue growth 17.7% YoY {+0.59} ;; EPS growth 12.5% YoY {+0.25} || Technical +0.49 = Outperforming S&P 500 by 7.3pts (20d) {+0.49}
 - ⚠️ **CAUTION**: RSI overbought (70.5) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 953. Motorola Solutions, Inc. (MSI) -- [EXTENDED] 2 signals, strength 0.82 (raw 1.32, 1 extension flag)
+## 937. Motorola Solutions, Inc. (MSI) -- [EXTENDED] 2 signals, strength 0.82 (raw 1.32, 1 extension flag)
 - **Fundamentals**: Revenue growth 11.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.6pts (20d)
 - **Score breakdown**: Fundamentals +0.38 = Revenue growth 11.4% YoY {+0.38} || Technical +0.94 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.6pts (20d) {+0.34}
 - ⚠️ **CAUTION**: RSI overbought (70.1) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 954. Toll Brothers, Inc. (TOL) -- [EXTENDED] 2 signals, strength 0.81 (raw 1.31, 1 extension flag)
+## 938. Toll Brothers, Inc. (TOL) -- [EXTENDED] 2 signals, strength 0.81 (raw 1.31, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.34, Current ratio 3.90, Net margin 11.1%)
 - **Technical**: Volume spike (2.8x average)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.34, Current ratio 3.90, Net margin 11.1%) {+0.75} || Technical +0.56 = Volume spike (2.8x average) {+0.56}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
-- ⚠️ **EARNINGS REACTION**: Earnings reported yesterday (2026-12-07) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
+- ⚠️ **EARNINGS REACTION**: Earnings reported 2d ago (2026-12-07) -- inside the earnings-reaction window, and gap-ups often fade (a hold above the pre-earnings close is safer confirmation)
 - **Extension flags**: just reported earnings
 
-## 955. Tecnoglass Holdings Inc. (TGLS) -- [EXTENDED] 2 signals, strength 0.78 (raw 1.78, 2 extension flags)
+## 939. Tecnoglass Holdings Inc. (TGLS) -- [EXTENDED] 2 signals, strength 0.78 (raw 1.78, 2 extension flags)
 - **Fundamentals**: Revenue growth 12.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 25.8pts (20d)
 - **Score breakdown**: Fundamentals +0.42 = Revenue growth 12.5% YoY {+0.42} || Technical +1.36 = Outperforming S&P 500 by 25.8pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: RSI overbought (76.8) -- pullback risk, not a buy signal; Extended 32% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 956. BellRing Brands, Inc. (BRBR) -- [EXTENDED] 2 signals, strength 0.75 (raw 1.75, 2 extension flags)
+## 940. BellRing Brands, Inc. (BRBR) -- [EXTENDED] 2 signals, strength 0.75 (raw 1.75, 2 extension flags)
 - **Fundamentals**: Quality checklist passed (D/E 0.00, Current ratio 3.20, ROE 23.7%)
 - **Technical**: Outperforming S&P 500 by 87.4pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.00, Current ratio 3.20, ROE 23.7%) {+0.75} || Technical +1.00 = Outperforming S&P 500 by 87.4pts (20d) {+1.00}
 - ⚠️ **CAUTION**: RSI overbought (88.3) -- pullback risk, not a buy signal; Extended 60% above 50-day MA -- elevated pullback risk; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 957. Praxis Precision Medicines, Inc. (PRAX) -- [EXTENDED] 2 signals, strength 0.70 (raw 1.20, 1 extension flag)
+## 941. Praxis Precision Medicines, Inc. (PRAX) -- [EXTENDED] 2 signals, strength 0.70 (raw 1.20, 1 extension flag)
 - **Fundamentals**: Analyst sentiment improving: 26 buy/strongBuy vs. 24 last month
 - **Technical**: Outperforming S&P 500 by 15.2pts (20d)
 - **Score breakdown**: Fundamentals +0.20 = Analyst sentiment improving: 26 buy/strongBuy vs. 24 last month {+0.20} || Technical +1.00 = Outperforming S&P 500 by 15.2pts (20d) {+1.00}
@@ -6179,14 +6068,14 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -2137.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: RSI overbought
 
-## 958. Telephone and Data Systems, Inc. (TDS) -- [EXTENDED] 2 signals, strength 0.65 (raw 1.15, 1 extension flag)
+## 942. Telephone and Data Systems, Inc. (TDS) -- [EXTENDED] 2 signals, strength 0.65 (raw 1.15, 1 extension flag)
 - **Fundamentals**: Quality checklist passed (D/E 0.17, Current ratio 2.10, Net margin 43.4%)
 - **Technical**: Outperforming S&P 500 by 6.1pts (20d)
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.17, Current ratio 2.10, Net margin 43.4%) {+0.75} || Technical +0.40 = Outperforming S&P 500 by 6.1pts (20d) {+0.40}
 - ⚠️ **CAUTION**: RSI overbought (72.0) -- pullback risk, not a buy signal; Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - **Extension flags**: RSI overbought
 
-## 959. Viridian Therapeutics, Inc. (VRDN) -- [EXTENDED] 2 signals, strength 0.56 (raw 1.56, 2 extension flags)
+## 943. Viridian Therapeutics, Inc. (VRDN) -- [EXTENDED] 2 signals, strength 0.56 (raw 1.56, 2 extension flags)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 32.0pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 23 buy/strongBuy vs. 22 last month
 - **Score breakdown**: Technical +1.36 = Outperforming S&P 500 by 32.0pts (20d) {+1.00} ;; Price above rising 50/200-day MAs {+0.36} || Fundamentals +0.20 = Analyst sentiment improving: 23 buy/strongBuy vs. 22 last month {+0.20}
@@ -6194,7 +6083,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -1724.1% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 960. Moderna, Inc. (MRNA) -- [EXTENDED] 2 signals, strength 0.54 (raw 1.04, 1 extension flag)
+## 944. Moderna, Inc. (MRNA) -- [EXTENDED] 2 signals, strength 0.54 (raw 1.04, 1 extension flag)
 - **Fundamentals**: Revenue growth 13.1% YoY
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +0.44 = Revenue growth 13.1% YoY {+0.44} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
@@ -6202,7 +6091,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -110.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing; Analyst sentiment deteriorating: 8 sell/strongSell vs. 4 last month
 - **Extension flags**: RSI overbought
 
-## 961. Quantinuum Inc. (QNT) -- [EXTENDED] 2 signals, strength 0.40 (raw 1.40, 2 extension flags)
+## 945. Quantinuum Inc. (QNT) -- [EXTENDED] 2 signals, strength 0.40 (raw 1.40, 2 extension flags)
 - **Technical**: Outperforming S&P 500 by 33.5pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 18 buy/strongBuy vs. 16 last month
 - **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 33.5pts (20d) {+1.00} || Fundamentals +0.40 = Analyst sentiment improving: 18 buy/strongBuy vs. 16 last month {+0.40}
@@ -6210,7 +6099,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -773.3% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - **Extension flags**: extended above 50-day MA; RSI overbought
 
-## 962. Charter Communications, Inc. (CHTR) -- [EXTENDED] 2 signals, strength 0.20 (raw 1.20, 2 extension flags)
+## 946. Charter Communications, Inc. (CHTR) -- [EXTENDED] 2 signals, strength 0.20 (raw 1.20, 2 extension flags)
 - **Technical**: Outperforming S&P 500 by 51.0pts (20d)
 - **Fundamentals**: Analyst sentiment improving: 6 buy/strongBuy vs. 5 last month
 - **Score breakdown**: Technical +1.00 = Outperforming S&P 500 by 51.0pts (20d) {+1.00} || Fundamentals +0.20 = Analyst sentiment improving: 6 buy/strongBuy vs. 5 last month {+0.20}
