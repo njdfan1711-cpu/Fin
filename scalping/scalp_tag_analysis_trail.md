@@ -1,13 +1,13 @@
 # Scalp signal analysis (trail exits)
 
-_379 tagged trades, 49 trading days (2026-10-01 to 2026-12-09). Costs: measured median spread per symbol (flat 2c fallback)._
+_386 tagged trades, 49 trading days (2026-10-01 to 2026-12-09). Costs: measured median spread per symbol (flat 2c fallback)._
 
 **Hypotheses, not findings.** Many features are tested on a small sample from a few days of one market regime, and trades cluster in time and in a few symbols. ▲/▼ mean the win-rate interval excludes the baseline. Do not retune thresholds from this yet.
 
 ## Baseline
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| all trades | 379 | 45% (40-50) | -0.65 | -1.92 | -728 |  |
+| all trades | 386 | 46% (41-51) | -0.44 | -1.71 | -659 |  |
 
 ## What-if filters (judged by what they would have removed)
 
@@ -15,18 +15,18 @@ A rule helps when the *removed* trades have a clearly negative average net and t
 
 | rule | removed | removed total net | removed avg net | kept | kept total net | kept avg net | change in total net |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| skip first 15 min and last 15 min | 72 | +22 | +0.31 | 307 | -751 | -2.45 | -22 |
-| skip first 30 min | 5 | -22 | -4.48 | 374 | -706 | -1.89 | +22 |
-| skip when SPY is down on the day | 176 | -373 | -2.12 | 203 | -355 | -1.75 | +373 |
-| skip when SPY is below its VWAP | 159 | -356 | -2.24 | 220 | -373 | -1.69 | +356 |
-| skip when SPY fell over the last 15 min | 122 | -217 | -1.78 | 257 | -511 | -1.99 | +217 |
-| skip over-extended (30-min run in top quarter, > 0.55%) | 94 | -241 | -2.57 | 285 | -487 | -1.71 | +241 |
-| skip stock not beating SPY over 15 min | 60 | -137 | -2.29 | 319 | -591 | -1.85 | +137 |
-| skip afternoon entries (2:00-3:45 PM) | 80 | -267 | -3.34 | 299 | -461 | -1.54 | +267 |
-| skip volume spikes above 5x average | 79 | -254 | -3.22 | 300 | -474 | -1.58 | +254 |
-| skip when the stop is inside normal noise (range > stop) | 59 | -92 | -1.56 | 320 | -637 | -1.99 | +92 |
-| skip entries after a big burst (10-min bounce in top quarter, > 0.71%) | 65 | -91 | -1.40 | 314 | -638 | -2.03 | +91 |
-| trade only tight spreads (<= 0.03%) -- unmeasured symbols kept | 156 | -473 | -3.03 | 223 | -256 | -1.15 | +473 |
+| skip first 15 min and last 15 min | 79 | +92 | +1.16 | 307 | -751 | -2.45 | -92 |
+| skip first 30 min | 5 | -22 | -4.48 | 381 | -637 | -1.67 | +22 |
+| skip when SPY is down on the day | 177 | -371 | -2.10 | 209 | -288 | -1.38 | +371 |
+| skip when SPY is below its VWAP | 160 | -354 | -2.21 | 226 | -305 | -1.35 | +354 |
+| skip when SPY fell over the last 15 min | 122 | -217 | -1.78 | 264 | -442 | -1.67 | +217 |
+| skip over-extended (30-min run in top quarter, > 0.56%) | 95 | -137 | -1.45 | 291 | -522 | -1.79 | +137 |
+| skip stock not beating SPY over 15 min | 60 | -137 | -2.29 | 326 | -522 | -1.60 | +137 |
+| skip afternoon entries (2:00-3:45 PM) | 80 | -267 | -3.34 | 306 | -392 | -1.28 | +267 |
+| skip volume spikes above 5x average | 79 | -254 | -3.22 | 307 | -405 | -1.32 | +254 |
+| skip when the stop is inside normal noise (range > stop) | 64 | -29 | -0.46 | 322 | -630 | -1.96 | +29 |
+| skip entries after a big burst (10-min bounce in top quarter, > 0.72%) | 67 | -13 | -0.20 | 319 | -646 | -2.02 | +13 |
+| trade only tight spreads (<= 0.03%) -- unmeasured symbols kept | 158 | -464 | -2.94 | 228 | -195 | -0.85 | +464 |
 
 ## Results by market condition
 
@@ -36,115 +36,115 @@ A rule helps when the *removed* trades have a clearly negative average net and t
 | 15-60 | 42 | 45% (31-60) | -0.73 | -2.30 | -97 |  |
 | 60-240 | 165 | 42% (35-50) | -1.09 | -2.15 | -355 |  |
 | 240-375 | 100 | 41% (32-51) | -1.48 | -2.99 | -299 |  |
-| 375-390 | 72 | 54% (43-65) | +1.56 | +0.31 | +22 |  |
+| 375-390 | 79 | 58% (47-68) | +2.37 | +1.16 | +92 | ▲ |
 
 ### SPY return since the open (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| < -0.2 | 114 | 44% (35-53) | -0.78 | -1.72 | -196 |  |
+| < -0.2 | 115 | 44% (36-53) | -0.75 | -1.69 | -194 |  |
 | -0.2 to 0 | 62 | 45% (33-57) | -0.96 | -2.85 | -177 |  |
-| 0 to 0.2 | 82 | 40% (30-51) | -1.20 | -2.40 | -196 |  |
+| 0 to 0.2 | 88 | 44% (34-55) | -0.31 | -1.47 | -129 |  |
 | > 0.2 | 121 | 48% (39-57) | +0.02 | -1.31 | -159 |  |
 
 ### SPY vs its VWAP (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| below VWAP | 159 | 42% (35-50) | -0.87 | -2.24 | -356 |  |
-| above VWAP | 220 | 46% (40-53) | -0.49 | -1.69 | -373 |  |
+| below VWAP | 160 | 42% (35-50) | -0.84 | -2.21 | -354 |  |
+| above VWAP | 226 | 48% (41-54) | -0.16 | -1.35 | -305 |  |
 
 ### Stock minus SPY, last 15 min (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (-0.536, 0.12] | 127 | 43% (35-52) | -0.46 | -1.41 | -180 |  |
-| (0.12, 0.368] | 126 | 52% (44-61) | -0.19 | -1.49 | -188 |  |
-| (0.368, 5.591] | 126 | 38% (30-47) | -1.29 | -2.86 | -361 |  |
+| (-0.536, 0.123] | 129 | 43% (35-52) | -0.36 | -1.38 | -178 |  |
+| (0.123, 0.373] | 128 | 52% (44-61) | -0.31 | -1.57 | -201 |  |
+| (0.373, 5.591] | 129 | 41% (33-50) | -0.65 | -2.18 | -281 |  |
 
 ### Stock move over the last 30 min (%) -- how extended
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (-0.958, 0.137] | 125 | 53% (44-61) | +0.42 | -0.61 | -76 |  |
-| (0.137, 0.446] | 124 | 42% (34-51) | -1.07 | -2.57 | -319 |  |
-| (0.446, 4.846] | 125 | 40% (32-49) | -1.17 | -2.49 | -311 |  |
+| (-0.958, 0.145] | 127 | 53% (44-61) | +0.39 | -0.70 | -89 |  |
+| (0.145, 0.462] | 127 | 41% (33-50) | -1.14 | -2.57 | -327 |  |
+| (0.462, 4.846] | 127 | 44% (36-53) | -0.43 | -1.74 | -221 |  |
 
 ### Stock move since its day open (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (-7.547000000000001, -0.572] | 127 | 48% (40-57) | -0.43 | -1.74 | -220 |  |
-| (-0.572, 0.319] | 126 | 44% (35-52) | -0.43 | -1.53 | -193 |  |
-| (0.319, 9.926] | 126 | 42% (34-51) | -1.08 | -2.50 | -316 |  |
+| (-7.547000000000001, -0.549] | 129 | 48% (40-57) | -0.45 | -1.73 | -223 |  |
+| (-0.549, 0.364] | 128 | 45% (36-53) | -0.35 | -1.46 | -187 |  |
+| (0.364, 9.926] | 129 | 44% (36-53) | -0.52 | -1.93 | -249 |  |
 
 ### Entry distance above VWAP (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (-0.0009, 0.0561] | 127 | 43% (34-51) | -1.16 | -2.30 | -292 |  |
-| (0.0561, 0.128] | 126 | 48% (39-56) | -0.07 | -1.26 | -159 |  |
-| (0.128, 0.924] | 126 | 44% (35-52) | -0.71 | -2.20 | -278 |  |
+| (-0.0009, 0.0571] | 129 | 43% (34-51) | -1.16 | -2.30 | -297 |  |
+| (0.0571, 0.13] | 128 | 48% (40-57) | +0.15 | -1.02 | -130 |  |
+| (0.13, 0.924] | 129 | 46% (37-54) | -0.31 | -1.80 | -232 |  |
 
 ### 3-minute momentum at entry (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (0.149, 0.218] | 127 | 45% (37-54) | -0.19 | -1.13 | -143 |  |
-| (0.218, 0.349] | 126 | 48% (39-56) | -0.54 | -1.99 | -251 |  |
-| (0.349, 2.663] | 126 | 41% (33-50) | -1.21 | -2.65 | -334 |  |
+| (0.149, 0.22] | 129 | 45% (37-54) | -0.21 | -1.15 | -148 |  |
+| (0.22, 0.351] | 128 | 48% (39-56) | -0.57 | -2.07 | -265 |  |
+| (0.351, 2.663] | 129 | 44% (36-53) | -0.54 | -1.91 | -246 |  |
 
 ### Volume vs 20-minute average (x)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (2.0, 2.404] | 127 | 46% (37-54) | -0.51 | -1.84 | -233 |  |
-| (2.404, 3.421] | 126 | 52% (43-60) | +0.05 | -1.20 | -152 |  |
-| (3.421, 19.488] | 126 | 37% (29-45) | -1.47 | -2.73 | -343 |  |
+| (2.0, 2.384] | 129 | 48% (40-57) | +0.06 | -1.20 | -155 |  |
+| (2.384, 3.334] | 128 | 52% (43-60) | +0.04 | -1.27 | -162 |  |
+| (3.334, 19.488] | 129 | 37% (29-46) | -1.42 | -2.65 | -342 |  |
 
 ### Recent volatility (avg 1-min range, % of price)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (0.033299999999999996, 0.105] | 127 | 46% (37-54) | -0.23 | -0.95 | -120 |  |
-| (0.105, 0.167] | 126 | 48% (39-56) | -0.77 | -1.87 | -236 |  |
-| (0.167, 0.76] | 126 | 40% (32-49) | -0.94 | -2.95 | -372 |  |
+| (0.033299999999999996, 0.105] | 129 | 47% (38-55) | -0.18 | -0.90 | -116 |  |
+| (0.105, 0.168] | 128 | 48% (39-56) | -0.77 | -1.86 | -238 |  |
+| (0.168, 0.76] | 129 | 43% (34-51) | -0.37 | -2.36 | -305 |  |
 
 ### Gap at the open vs yesterday's close (%)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (-26.103, -0.913] | 85 | 42% (32-53) | -1.34 | -2.11 | -179 |  |
-| (-0.913, 0.658] | 84 | 55% (44-65) | +0.12 | -0.48 | -40 |  |
-| (0.658, 14.989] | 84 | 55% (44-65) | -0.50 | -1.23 | -104 |  |
+| (-26.103, -0.882] | 87 | 41% (32-52) | -1.45 | -2.21 | -192 |  |
+| (-0.882, 0.658] | 87 | 59% (48-68) | +0.85 | +0.25 | +21 | ▲ |
+| (0.658, 14.989] | 86 | 56% (45-66) | -0.22 | -0.96 | -82 |  |
 
 ### Recent 1-min range / stop distance (x; > 1 = stop inside noise)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (0.223, 0.546] | 87 | 47% (37-58) | -0.76 | -1.36 | -118 |  |
-| (0.546, 0.861] | 86 | 56% (45-66) | -0.37 | -1.09 | -93 | ▲ |
-| (0.861, 3.799] | 87 | 48% (38-59) | -0.78 | -1.58 | -138 |  |
+| (0.223, 0.55] | 89 | 48% (38-59) | -0.68 | -1.28 | -114 |  |
+| (0.55, 0.888] | 89 | 57% (47-67) | -0.18 | -0.90 | -80 | ▲ |
+| (0.888, 3.799] | 89 | 49% (39-60) | -0.15 | -0.97 | -86 |  |
 
 ### Distance below the day's high so far (%; 0 = at the high)
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (0.173, 0.942] | 87 | 51% (40-61) | -0.90 | -1.51 | -131 |  |
-| (0.942, 1.699] | 86 | 48% (37-58) | -0.90 | -1.58 | -136 |  |
-| (1.699, 9.058] | 87 | 53% (42-63) | -0.11 | -0.95 | -83 |  |
+| (0.173, 0.943] | 89 | 52% (41-62) | -0.79 | -1.40 | -124 |  |
+| (0.943, 1.675] | 89 | 49% (39-60) | -0.37 | -1.05 | -94 |  |
+| (1.675, 9.058] | 89 | 54% (44-64) | +0.14 | -0.70 | -62 |  |
 
 ### Bounce off the last 10 minutes' low (%) -- buying after the burst
 | bucket | trades | win% (95% CI) | avg gross | avg net | total net | |
 |---|--:|---|--:|--:|--:|---|
-| (0.168, 0.4] | 87 | 46% (36-56) | -0.81 | -1.39 | -121 |  |
-| (0.4, 0.622] | 86 | 59% (49-69) | -0.27 | -0.99 | -86 | ▲ |
-| (0.622, 4.001] | 87 | 46% (36-56) | -0.83 | -1.65 | -143 |  |
+| (0.168, 0.408] | 89 | 46% (36-56) | -0.78 | -1.35 | -120 |  |
+| (0.408, 0.644] | 89 | 58% (48-68) | -0.40 | -1.14 | -101 | ▲ |
+| (0.644, 4.001] | 89 | 51% (40-61) | +0.16 | -0.66 | -59 |  |
 
 ## Price path after entry (for tuning exits)
 
-- Median best price reached: +0.16% | median worst: -0.16%
-- Reached +0.175% at some point: 48% of trades
+- Median best price reached: +0.16% | median worst: -0.15%
+- Reached +0.175% at some point: 49% of trades
 - Reached +0.35% at some point: 11% of trades
-- Reached +0.5% at some point: 2% of trades
+- Reached +0.5% at some point: 3% of trades
 - Reached +0.75% at some point: 1% of trades
-- Fell to -0.20% or worse at some point: 43%
-- Exit mix: trail_stop 163, stop 161, time_stop 42, eod 13
+- Fell to -0.20% or worse at some point: 42%
+- Exit mix: trail_stop 169, stop 161, time_stop 42, eod 14
 
 Stop-outs by volatility (a fixed 0.20% stop may be too tight for jumpy stocks):
 
 | volatility bucket | trades | stopped out | hit target / trail | timed out |
 |---|--:|--:|--:|--:|
-| (0.033299999999999996, 0.105] | 127 | 35% | 33% | 28% |
-| (0.105, 0.167] | 126 | 44% | 48% | 4% |
-| (0.167, 0.76] | 126 | 48% | 48% | 2% |
+| (0.033299999999999996, 0.105] | 129 | 35% | 34% | 27% |
+| (0.105, 0.168] | 128 | 45% | 47% | 4% |
+| (0.168, 0.76] | 129 | 46% | 50% | 2% |
 
 _Limits: tags exist only for trades found since tagging began (yfinance keeps 7 days of 1-minute bars). The backtest allows one position per symbol at a time, while the live bot will hold one position in total, so competing simultaneous signals are all counted here._
