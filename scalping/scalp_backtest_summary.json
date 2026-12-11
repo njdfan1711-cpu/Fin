@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-11T19:30:57.727673+00:00",
+  "generated_at": "2026-12-11T20:31:08.172282+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 440,
-  "win_count": 170,
+  "total_trades": 441,
+  "win_count": 171,
   "loss_count": 270,
-  "win_rate_pct": 38.6,
-  "avg_net_pnl_per_trade": -1.43,
-  "avg_win": 6.98,
+  "win_rate_pct": 38.8,
+  "avg_net_pnl_per_trade": -1.4,
+  "avg_win": 7.0,
   "avg_loss": -6.73,
-  "total_gross_pnl": -29.64,
-  "total_cost": 599.78,
-  "total_net_pnl": -629.42,
-  "total_net_pnl_flat_cost_model": -867.94,
+  "total_gross_pnl": -19.56,
+  "total_cost": 600.04,
+  "total_net_pnl": -619.6,
+  "total_net_pnl_flat_cost_model": -858.32,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 112,
+    "target": 113,
     "stop": 225,
     "time_stop": 79
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 262,
-      "gross_pnl": 38.17,
-      "cost": 133.8,
-      "net_pnl": -95.63,
-      "avg_net_per_trade": -0.37
+      "trades": 263,
+      "gross_pnl": 48.25,
+      "cost": 134.06,
+      "net_pnl": -85.81,
+      "avg_net_per_trade": -0.33
     },
     "wide_gt_0.03pct": {
       "trades": 177,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 369,
-      "gross_pnl": 42.74,
-      "cost": 261.08,
-      "net_pnl": -218.34,
-      "avg_net_per_trade": -0.59
+      "trades": 370,
+      "gross_pnl": 52.82,
+      "cost": 261.34,
+      "net_pnl": -208.52,
+      "avg_net_per_trade": -0.56
     },
     "blocked": {
       "trades": 71,
@@ -232,11 +232,11 @@
       "avg_net_per_trade": 3.88
     },
     "NVDA": {
-      "trades": 22,
-      "gross_pnl": 10.13,
-      "cost": 5.71,
-      "net_pnl": 4.42,
-      "avg_net_per_trade": 0.2
+      "trades": 23,
+      "gross_pnl": 20.21,
+      "cost": 5.97,
+      "net_pnl": 14.24,
+      "avg_net_per_trade": 0.62
     },
     "INTC": {
       "trades": 23,
