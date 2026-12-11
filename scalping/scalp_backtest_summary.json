@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-10T20:31:11.949467+00:00",
+  "generated_at": "2026-12-11T14:31:12.083468+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 435,
+  "total_trades": 436,
   "win_count": 169,
-  "loss_count": 266,
-  "win_rate_pct": 38.9,
-  "avg_net_pnl_per_trade": -1.4,
+  "loss_count": 267,
+  "win_rate_pct": 38.8,
+  "avg_net_pnl_per_trade": -1.42,
   "avg_win": 7.01,
   "avg_loss": -6.75,
-  "total_gross_pnl": -14.47,
-  "total_cost": 596.51,
-  "total_net_pnl": -610.98,
-  "total_net_pnl_flat_cost_model": -846.71,
+  "total_gross_pnl": -20.47,
+  "total_cost": 597.82,
+  "total_net_pnl": -618.29,
+  "total_net_pnl_flat_cost_model": -855.33,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 112,
-    "stop": 222,
+    "stop": 223,
     "time_stop": 77
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 257,
-      "gross_pnl": 53.34,
-      "cost": 130.54,
-      "net_pnl": -77.2,
-      "avg_net_per_trade": -0.3
+      "trades": 258,
+      "gross_pnl": 47.34,
+      "cost": 131.85,
+      "net_pnl": -84.51,
+      "avg_net_per_trade": -0.33
     },
     "wide_gt_0.03pct": {
       "trades": 177,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 364,
-      "gross_pnl": 57.91,
-      "cost": 257.82,
-      "net_pnl": -199.91,
-      "avg_net_per_trade": -0.55
+      "trades": 365,
+      "gross_pnl": 51.91,
+      "cost": 259.13,
+      "net_pnl": -207.22,
+      "avg_net_per_trade": -0.57
     },
     "blocked": {
       "trades": 71,
@@ -182,6 +182,13 @@
       "net_pnl": -8.54,
       "avg_net_per_trade": -0.95
     },
+    "SMCI": {
+      "trades": 16,
+      "gross_pnl": 7.69,
+      "cost": 15.86,
+      "net_pnl": -8.17,
+      "avg_net_per_trade": -0.51
+    },
     "AAL": {
       "trades": 9,
       "gross_pnl": 15.64,
@@ -202,13 +209,6 @@
       "cost": 6.31,
       "net_pnl": -1.4,
       "avg_net_per_trade": -0.16
-    },
-    "SMCI": {
-      "trades": 15,
-      "gross_pnl": 13.69,
-      "cost": 14.55,
-      "net_pnl": -0.86,
-      "avg_net_per_trade": -0.06
     },
     "AAPL": {
       "trades": 7,
