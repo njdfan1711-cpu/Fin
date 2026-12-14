@@ -61,6 +61,7 @@ from config import (
     BREAKOUT_VOLUME_MULTIPLIER,
     MAX_MA50_EXTENSION_PCT,
     RS_NEW_HIGH_LOOKBACK_DAYS,
+    VOLUME_CONFIRMED_HIGH_POINTS,
 )
 from signals_store import record_signal, combine_strengths, clear_signals_batch
 
@@ -223,7 +224,8 @@ def evaluate_symbol(df: pd.DataFrame, spy_data: dict):
     if hit_52wk_high:
         # 1. Volume-confirmed breakout
         if rel_volume_ratio >= BREAKOUT_VOLUME_MULTIPLIER:
-            findings.append((f"52-week high confirmed by volume ({rel_volume_ratio:.1f}x average)", 0.75))
+            findings.append((f"52-week high confirmed by volume ({rel_volume_ratio:.1f}x average)",
+                             VOLUME_CONFIRMED_HIGH_POINTS))
         else:
             caution.append((f"New 52-week high but on light volume ({rel_volume_ratio:.1f}x average) "
                             f"-- unconfirmed breakout", 0.3))
@@ -346,6 +348,10 @@ def main():
             if result:
                 all_findings.setdefault(sym, []).append(result)
             time.sleep(1)  # light pacing for this smaller, separate batch of calls
+
+    # A zero-point finding alone must not count as a Technical signal toward the
+    # 2+ category requirement (possible if the all-time-high lookup fails).
+    all_findings = {s: f for s, f in all_findings.items() if any(p > 0 for _, p in f)}
 
     # Clear stale entries: symbols we successfully evaluated this cycle
     # that produced NO findings/cautions now. Without this, their last

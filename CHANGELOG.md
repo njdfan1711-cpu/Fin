@@ -1,3 +1,22 @@
+## 2026-12-11 (volume-confirmed 52-week high no longer adds points)
+Built on live `main` (commit f927e5c). Base hashes (sha256, first 12):
+config.py d1f7e0880e5a, technicals_scan.py 195fe5daa9e2,
+fin_card_guide.html a51d20d2c197, CHANGELOG.md b67c00fc3856.
+Tested offline: compile; evaluate_symbol on a synthetic breakout; score breakdown, feature tags and
+page render with a 0-point finding. NOT yet seen in a live run.
+
+Why: outcome history split by date (first 60% of push days vs last 40%). Average R vs baseline for
+"52-week high confirmed by volume": -0.07 earlier (n=78), -0.19 later (n=79), yet it added +0.75.
+Small, correlated samples; re-check with scorecard.md in a few weeks. To undo, set
+VOLUME_CONFIRMED_HIGH_POINTS = 0.75.
+
+- `config.py`: new VOLUME_CONFIRMED_HIGH_POINTS = 0.0. Corrected a stale comment: chase-risk and
+  +5%-since-first-alert flags DO affect rank for price-checked names (second sort in compose_alerts.py).
+- `technicals_scan.py`: uses the new value. The finding is still shown and tagged. A ticker whose only
+  technical finding is worth 0 points no longer counts as having a Technical signal.
+- `fin_card_guide.html`: entry updated.
+- Not changed: the all-time-high / 52-week-high findings, which still add points.
+
 ## 2026-11-12 (ntfy link opened an older latest_alerts: run-stamped link + page that waits for the new run)
 Built on the live `main` as fetched 2026-11-12 (commit hash not captured). Base hashes (sha256, first 12):
 compose_alerts.py 6eeab65cce93, render_alerts_html.py e0a23f0ed36a,

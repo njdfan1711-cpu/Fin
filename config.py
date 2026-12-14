@@ -30,6 +30,11 @@ RS_NEW_HIGH_LOOKBACK_DAYS = 60          # window for checking if the stock's per
                                          # (confirms genuine outperformance, not just
                                          # riding a broad market rally)
 
+# Points for "52-week high confirmed by volume". 0.0 since 2026-12-11 (was 0.75): in the
+# outcome history these picks did worse than baseline in both the earlier and later
+# parts of the window. Still shown and tagged, so the scorecard keeps measuring it.
+VOLUME_CONFIRMED_HIGH_POINTS = 0.0
+
 # --- Fundamentals trigger thresholds ---
 EARNINGS_SURPRISE_PCT = 5.0       # actual EPS beat estimate by this % or more
 EARNINGS_RECENCY_DAYS = 5         # only count an earnings beat if reported this recently
@@ -158,8 +163,9 @@ PRICED_TOP_N = 60
 # record_push / scorecard.py "Shadow score check") so this can be checked and undone.
 # Extension flags: extended above 50-day MA, RSI overbought, just reported earnings,
 # stale alert (Day >= STALE_ALERT_DAY) -- known for every ticker, so they affect the
-# RANKING -- plus chase risk and "already up EXTENSION_RUNUP_PCT since first alert",
-# which need a live price, so they affect only the TIER and the Extended filter.
+# first-pass ranking -- plus chase risk and "already up EXTENSION_RUNUP_PCT since first
+# alert", which need a live price, so they apply at the second sort (the top
+# PRICED_TOP_N block) as well as to the tier and the Extended filter.
 EXTENSION_PENALTY = 0.5        # strength subtracted per flag when ranking (0 = off)
 # 2026-11-11: flag-free names rank above ALL flagged names (flagged ones stay listed and are
 # tiered Extended). The penalty above then only orders names within each group. False = the
