@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T17:31:15+00:00",
+  "generated_utc": "2026-12-14T18:31:20+00:00",
   "data_window": "2026-12-04 to 2026-12-14",
   "symbols": [
     "AAPL",
@@ -37,26 +37,26 @@
   },
   "random": {
     "A_same_symbol_day": {
-      "avg_gross_mean": -0.232,
+      "avg_gross_mean": -0.198,
       "avg_gross_5th_95th": [
-        -2.246,
-        1.827
+        -2.231,
+        1.89
       ],
-      "avg_net_mean": -0.939,
-      "win_rate_pct_mean": 37.5,
+      "avg_net_mean": -0.905,
+      "win_rate_pct_mean": 37.9,
       "target_rate_pct_mean": 23.1,
-      "p_value_real_gross_beats_random": 0.264
+      "p_value_real_gross_beats_random": 0.283
     },
     "B_within_15_min": {
-      "avg_gross_mean": 2.958,
+      "avg_gross_mean": 2.956,
       "avg_gross_5th_95th": [
         1.081,
         4.787
       ],
-      "avg_net_mean": 2.251,
+      "avg_net_mean": 2.249,
       "win_rate_pct_mean": 56.7,
       "target_rate_pct_mean": 48.1,
-      "p_value_real_gross_beats_random": 0.985
+      "p_value_real_gross_beats_random": 0.984
     }
   },
   "delay_sweep_long": {
