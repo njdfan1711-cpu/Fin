@@ -93682,6 +93682,982 @@
         "time:open_hour"
       ],
       "pushed_at": "2026-12-15T15:11:08.206642+00:00"
+    },
+    {
+      "symbol": "WELL",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.35634437488301,
+      "adj_strength": 3.3563,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 39.2% YoY; EPS growth 57.2% YoY; Quality checklist passed (D/E 0.47, Current ratio 2.01, Net margin 12.1%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.5pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers"
+      },
+      "price_at_push": 255.81500244140625,
+      "atr_at_push": 4.802857535226004,
+      "trade_plan": {
+        "entry_low": 254.61428805759974,
+        "entry_high": 257.01571682521273,
+        "stop": 248.61071613856726,
+        "target": 270.22357504708424,
+        "take_profit": 258.2164312090193,
+        "shares": 19,
+        "risk_usd": 136.8814397539409
+      },
+      "chase": {
+        "day_chg_pct": 0.78,
+        "day_chg_atr": 0.41,
+        "chg5_pct": 0.56,
+        "chg5_atr": 0.29,
+        "prev_close": 253.83,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:low(<3%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:high_on_light_volume",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:all_time_high",
+        "tech:outperform_sp500",
+        "tech:rs_line_new_high",
+        "tier:STRONG",
+        "time:midday",
+        "volhi:low_adj(<0.8x)"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "KNSA",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.32,
+      "adj_strength": 3.32,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 58.2% YoY; EPS growth 192.2% YoY; Quality checklist passed (D/E 0.00, Current ratio 3.79, ROE 17.3%, Net margin 11.6%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.3pts (20d)"
+      },
+      "price_at_push": 104.11000061035156,
+      "atr_at_push": 4.2550795418875555,
+      "trade_plan": {
+        "entry_low": 103.04623072487968,
+        "entry_high": 105.17377049582345,
+        "stop": 97.72738129752022,
+        "target": 116.87523923601424,
+        "take_profit": 106.23754038129535,
+        "shares": 48,
+        "risk_usd": 306.3657270159042
+      },
+      "chase": {
+        "day_chg_pct": 0.12,
+        "day_chg_atr": 0.03,
+        "chg5_pct": -3.43,
+        "chg5_atr": -0.87,
+        "prev_close": 103.99,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:2-5%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "PTGX",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.32,
+      "adj_strength": 3.32,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 163.7% YoY; EPS growth 647.9% YoY; Quality checklist passed (D/E 0.00, Current ratio 12.71, ROE 42.8%, Net margin 62.0%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 19.1pts (20d)"
+      },
+      "price_at_push": 140.75999450683594,
+      "atr_at_push": 6.086642674037388,
+      "trade_plan": {
+        "entry_low": 139.23833383832658,
+        "entry_high": 142.2816551753453,
+        "stop": 131.63003049577986,
+        "target": 159.0199225289481,
+        "take_profit": 143.80331584385462,
+        "shares": 35,
+        "risk_usd": 319.5487403869626
+      },
+      "chase": {
+        "day_chg_pct": 0.14,
+        "day_chg_atr": 0.03,
+        "chg5_pct": -1.7,
+        "chg5_atr": -0.4,
+        "prev_close": 140.56,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "SN",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.2774,
+      "adj_strength": 3.2774,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 19.2% YoY; EPS growth 46.7% YoY; Quality checklist passed (D/E 0.28, Current ratio 2.04, ROE 29.5%, Net margin 11.6%); Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.8pts (20d)"
+      },
+      "price_at_push": 245.07000732421875,
+      "atr_at_push": 9.510717119489398,
+      "trade_plan": {
+        "entry_low": 242.6923280443464,
+        "entry_high": 247.4476866040911,
+        "stop": 230.80393164498466,
+        "target": 273.60215868268693,
+        "take_profit": 249.82536588396346,
+        "shares": 20,
+        "risk_usd": 285.32151358468184
+      },
+      "chase": {
+        "day_chg_pct": 2.43,
+        "day_chg_atr": 0.61,
+        "chg5_pct": -3.88,
+        "chg5_atr": -1.04,
+        "prev_close": 239.26,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:analyst_improving",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "AHR",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.1923567911301687,
+      "adj_strength": 3.1924,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 21.5% YoY; EPS growth 246.2% YoY; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.6pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); New ALL-TIME high -- no overhead resistance from prior sellers"
+      },
+      "price_at_push": 62.654998779296875,
+      "atr_at_push": 1.2499989100864954,
+      "trade_plan": {
+        "entry_low": 62.34249905177525,
+        "entry_high": 62.9674985068185,
+        "stop": 60.780000414167134,
+        "target": 66.40499550955636,
+        "take_profit": 63.27999823434012,
+        "shares": 79,
+        "risk_usd": 148.12487084524957
+      },
+      "chase": {
+        "day_chg_pct": 0.44,
+        "day_chg_atr": 0.22,
+        "chg5_pct": 1.01,
+        "chg5_atr": 0.5,
+        "prev_close": 62.38,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:low(<3%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:high_on_light_volume",
+        "fund:analyst_improving",
+        "fund:eps_growth",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:all_time_high",
+        "tech:outperform_sp500",
+        "tech:rs_line_new_high",
+        "tier:STRONG",
+        "time:midday",
+        "volhi:low_adj(<0.8x)"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "AVPT",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.159992470182055,
+      "adj_strength": 3.16,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 23.7% YoY; EPS growth 44.5% YoY; Quality checklist passed (D/E 0.01, Current ratio 2.28, ROE 17.1%, Net margin 15.7%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.7pts (20d)"
+      },
+      "price_at_push": 17.700000762939453,
+      "atr_at_push": 0.7095714296613421,
+      "trade_plan": {
+        "entry_low": 17.52260790552412,
+        "entry_high": 17.877393620354788,
+        "stop": 16.63564361844744,
+        "target": 19.82871505192348,
+        "take_profit": 18.054786477770126,
+        "shares": 282,
+        "risk_usd": 300.148714746748
+      },
+      "chase": {
+        "day_chg_pct": 0.85,
+        "day_chg_atr": 0.21,
+        "chg5_pct": -6.4,
+        "chg5_atr": -1.71,
+        "prev_close": 17.55,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "CMBT",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.152,
+      "adj_strength": 3.152,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 82.4% YoY; EPS growth 252.3% YoY; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month",
+        "technical": "20/50-day MA bullish crossover; Outperforming S&P 500 by 16.0pts (20d)"
+      },
+      "price_at_push": 17.829999923706055,
+      "atr_at_push": 0.6040467120117897,
+      "trade_plan": {
+        "entry_low": 17.678988245703106,
+        "entry_high": 17.981011601709003,
+        "stop": 16.92392985568837,
+        "target": 19.642140059741422,
+        "take_profit": 18.132023279711948,
+        "shares": 280,
+        "risk_usd": 253.69961904495142
+      },
+      "chase": {
+        "day_chg_pct": 1.48,
+        "day_chg_atr": 0.43,
+        "chg5_pct": -11.34,
+        "chg5_atr": -3.77,
+        "prev_close": 17.57,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:analyst_improving",
+        "fund:eps_growth",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:ma_20_50_cross",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "GOLD",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.0432674910379647,
+      "adj_strength": 3.0433,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 110.1% YoY; EPS growth 974.2% YoY",
+        "technical": "20/50-day MA bullish crossover; Outperforming S&P 500 by 14.4pts (20d)"
+      },
+      "price_at_push": 38.0,
+      "atr_at_push": 1.6897073473249162,
+      "trade_plan": {
+        "entry_low": 37.57757316316877,
+        "entry_high": 38.42242683683123,
+        "stop": 35.465438979012625,
+        "target": 43.06912204197475,
+        "take_profit": 38.844853673662456,
+        "shares": 131,
+        "risk_usd": 332.0274937493462
+      },
+      "chase": {
+        "day_chg_pct": -0.63,
+        "day_chg_atr": -0.14,
+        "chg5_pct": -6.57,
+        "chg5_atr": -1.58,
+        "prev_close": 38.24,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:revenue_growth",
+        "tech:ma_20_50_cross",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "VCEL",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 3.0023109824331824,
+      "adj_strength": 3.0023,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 25.3% YoY; EPS growth 213.8% YoY; Quality checklist passed (D/E 0.01, Current ratio 5.03, Net margin 10.3%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 13.0pts (20d)"
+      },
+      "price_at_push": 61.470001220703125,
+      "atr_at_push": 2.0892859867640903,
+      "trade_plan": {
+        "entry_low": 60.947679724012104,
+        "entry_high": 61.992322717394146,
+        "stop": 58.33607224055699,
+        "target": 67.7378591809954,
+        "take_profit": 62.51464421408517,
+        "shares": 81,
+        "risk_usd": 253.84824739183716
+      },
+      "chase": {
+        "day_chg_pct": 0.52,
+        "day_chg_atr": 0.15,
+        "chg5_pct": -2.29,
+        "chg5_atr": -0.69,
+        "prev_close": 61.15,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "ATAT",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.99546687347481,
+      "adj_strength": 2.9955,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 37.8% YoY; EPS growth 33.9% YoY; Quality checklist passed (D/E 0.07, Current ratio 1.97, ROE 53.3%, Net margin 15.5%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.1pts (20d)"
+      },
+      "price_at_push": 39.790000915527344,
+      "atr_at_push": 1.1782501765659876,
+      "trade_plan": {
+        "entry_low": 39.495438371385845,
+        "entry_high": 40.08456345966884,
+        "stop": 38.022625650678364,
+        "target": 43.3247514452253,
+        "take_profit": 40.379126003810335,
+        "shares": 125,
+        "risk_usd": 220.92190810612243
+      },
+      "chase": {
+        "day_chg_pct": -2.86,
+        "day_chg_atr": -0.99,
+        "chg5_pct": -1.61,
+        "chg5_atr": -0.55,
+        "prev_close": 40.96,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:low(<3%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "CORT",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.96,
+      "adj_strength": 2.96,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 30.0% YoY; EPS growth 45.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 2.92, ROE 23.0%, Net margin 16.8%)",
+        "technical": "Outperforming S&P 500 by 16.1pts (20d)"
+      },
+      "price_at_push": 76.5,
+      "atr_at_push": 4.029999324253628,
+      "trade_plan": {
+        "entry_low": 75.49250016893659,
+        "entry_high": 77.50749983106341,
+        "stop": 70.45500101361955,
+        "target": 88.5899979727609,
+        "take_profit": 78.51499966212681,
+        "shares": 65,
+        "risk_usd": 392.9249341147292
+      },
+      "chase": {
+        "day_chg_pct": 1.19,
+        "day_chg_atr": 0.22,
+        "chg5_pct": 9.18,
+        "chg5_atr": 1.6,
+        "prev_close": 75.6,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "EAT",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.96,
+      "adj_strength": 2.96,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 39.7% YoY; EPS growth 60.1% YoY",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 15.9pts (20d)"
+      },
+      "price_at_push": 211.80999755859375,
+      "atr_at_push": 9.45714351109096,
+      "trade_plan": {
+        "entry_low": 209.445711680821,
+        "entry_high": 214.1742834363665,
+        "stop": 197.62428229195731,
+        "target": 240.18142809186662,
+        "take_profit": 216.53856931413924,
+        "shares": 23,
+        "risk_usd": 326.27145113263805
+      },
+      "chase": {
+        "day_chg_pct": -2.27,
+        "day_chg_atr": -0.52,
+        "chg5_pct": -1.05,
+        "chg5_atr": -0.24,
+        "prev_close": 216.72,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "PLTR",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.96,
+      "adj_strength": 2.96,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 87.1% YoY; EPS growth 233.7% YoY; Quality checklist passed (D/E 0.00, Current ratio 7.11, ROE 39.8%, Net margin 50.3%)",
+        "technical": "Outperforming S&P 500 by 17.7pts (20d)"
+      },
+      "price_at_push": 179.00999450683594,
+      "atr_at_push": 8.15889413016183,
+      "trade_plan": {
+        "entry_low": 176.9702709742955,
+        "entry_high": 181.0497180393764,
+        "stop": 166.77165331159318,
+        "target": 203.48667689732144,
+        "take_profit": 183.08944157191686,
+        "shares": 27,
+        "risk_usd": 330.43521227155435
+      },
+      "chase": {
+        "day_chg_pct": 1.77,
+        "day_chg_atr": 0.38,
+        "chg5_pct": -2.93,
+        "chg5_atr": -0.66,
+        "prev_close": 175.89,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "SLDE",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.954839708135167,
+      "adj_strength": 2.9548,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 41.8% YoY; EPS growth 63.6% YoY; Quality checklist passed (D/E 0.03, ROE 49.4%, Net margin 39.3%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 10.9pts (20d)"
+      },
+      "price_at_push": 25.6299991607666,
+      "atr_at_push": 0.9102140154157367,
+      "trade_plan": {
+        "entry_low": 25.40244565691267,
+        "entry_high": 25.857552664620535,
+        "stop": 24.264678137642996,
+        "target": 28.360641207013813,
+        "take_profit": 26.08510616847447,
+        "shares": 195,
+        "risk_usd": 266.2375995091032
+      },
+      "chase": {
+        "day_chg_pct": 2.15,
+        "day_chg_atr": 0.59,
+        "chg5_pct": 2.85,
+        "chg5_atr": 0.78,
+        "prev_close": 25.09,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:mid(3-4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:2-5%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "MTSI",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.9482804718528093,
+      "adj_strength": 2.9483,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 37.3% YoY; EPS growth 194.0% YoY; Quality checklist passed (D/E 0.24, Current ratio 2.53, ROE 22.3%, Net margin 25.2%)",
+        "technical": "Outperforming S&P 500 by 14.8pts (20d)"
+      },
+      "price_at_push": 238.71499633789062,
+      "atr_at_push": 15.946428571428571,
+      "trade_plan": {
+        "entry_low": 234.7283891950335,
+        "entry_high": 242.70160348074776,
+        "stop": 214.79535348074776,
+        "target": 286.55428205217635,
+        "take_profit": 246.6882106236049,
+        "shares": 20,
+        "risk_usd": 478.3928571428572
+      },
+      "chase": {
+        "day_chg_pct": 3.16,
+        "day_chg_atr": 0.46,
+        "chg5_pct": 8.45,
+        "chg5_atr": 1.17,
+        "prev_close": 231.4,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "COHR",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.9132,
+      "adj_strength": 2.9132,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 30.8% YoY; EPS growth 283.9% YoY; Quality checklist passed (D/E 0.30, Current ratio 2.43, Net margin 12.2%); Analyst sentiment improving: 27 buy/strongBuy vs. 26 last month",
+        "technical": "Outperforming S&P 500 by 29.8pts (20d)"
+      },
+      "price_at_push": 250.8000030517578,
+      "atr_at_push": 21.808569771902903,
+      "trade_plan": {
+        "entry_low": 245.3478606087821,
+        "entry_high": 256.25214549473355,
+        "stop": 218.08714839390348,
+        "target": 316.2257123674665,
+        "take_profit": 261.70428793770924,
+        "shares": 19,
+        "risk_usd": 621.5442384992324
+      },
+      "chase": {
+        "day_chg_pct": -0.52,
+        "day_chg_atr": -0.06,
+        "chg5_pct": 8.81,
+        "chg5_atr": 0.93,
+        "prev_close": 252.12,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:analyst_improving",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "IBN",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.878269998662912,
+      "adj_strength": 2.8783,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 36.2% YoY; EPS growth 10.1% YoY; Quality checklist passed (D/E 0.63, ROE 15.9%, Net margin 27.2%)",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 14.2pts (20d)"
+      },
+      "price_at_push": 37.209999084472656,
+      "atr_at_push": 0.7634642464773995,
+      "trade_plan": {
+        "entry_low": 37.0191330228533,
+        "entry_high": 37.40086514609201,
+        "stop": 36.06480271475656,
+        "target": 39.50039182390485,
+        "take_profit": 37.591731207711355,
+        "shares": 134,
+        "risk_usd": 153.4563135419569
+      },
+      "chase": {
+        "day_chg_pct": -0.11,
+        "day_chg_atr": -0.05,
+        "chg5_pct": -1.79,
+        "chg5_atr": -0.89,
+        "prev_close": 37.25,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:low(<3%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:analyst_deteriorating",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "LFST",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.87003063830894,
+      "adj_strength": 2.87,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 62.1% YoY; EPS growth 1942.9% YoY",
+        "technical": "Price above rising 50/200-day MAs; Outperforming S&P 500 by 8.1pts (20d); Relative strength line also at a 60-day high (genuine outperformance, not just riding the market); 52-week high, but still 48.9% below all-time high ($28.95) -- possible overhead resistance"
+      },
+      "price_at_push": 14.779999732971191,
+      "atr_at_push": 0.7302855764116559,
+      "trade_plan": {
+        "entry_low": 14.597428338868278,
+        "entry_high": 14.962571127074105,
+        "stop": 13.684571368353708,
+        "target": 16.970856462206157,
+        "take_profit": 15.14514252117702,
+        "shares": 338,
+        "risk_usd": 370.2547872407092
+      },
+      "chase": {
+        "day_chg_pct": 0.75,
+        "day_chg_atr": 0.15,
+        "chg5_pct": 0.48,
+        "chg5_atr": 0.1,
+        "prev_close": 14.67,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:high_on_light_volume",
+        "fund:eps_growth",
+        "fund:revenue_growth",
+        "tech:52wk_high_below_ath",
+        "tech:above_rising_50_200ma",
+        "tech:outperform_sp500",
+        "tech:rs_line_new_high",
+        "tier:STRONG",
+        "time:midday",
+        "volhi:low_adj(<0.8x)"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "PAYS",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.87,
+      "adj_strength": 2.87,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 46.7% YoY; EPS growth 149.1% YoY; Quality checklist passed (D/E 0.03, ROE 35.3%, Net margin 18.5%)",
+        "technical": "Outperforming S&P 500 by 41.3pts (20d)"
+      },
+      "price_at_push": 12.925000190734863,
+      "atr_at_push": 0.7142858505249023,
+      "trade_plan": {
+        "entry_low": 12.746428728103638,
+        "entry_high": 13.103571653366089,
+        "stop": 11.85357141494751,
+        "target": 15.06785774230957,
+        "take_profit": 13.282143115997314,
+        "shares": 386,
+        "risk_usd": 413.57150745391846
+      },
+      "chase": {
+        "day_chg_pct": -1.11,
+        "day_chg_atr": -0.2,
+        "chg5_pct": -4.33,
+        "chg5_atr": -0.82,
+        "prev_close": 13.07,
+        "flagged": false
+      },
+      "features": [
+        "age:new(1d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
+    },
+    {
+      "symbol": "WDC",
+      "tier": "STRONG",
+      "category_count": 2,
+      "strength": 2.87,
+      "adj_strength": 2.87,
+      "ext_flags": [],
+      "old_tier": "STRONG",
+      "categories": {
+        "fundamentals": "Revenue growth 43.0% YoY; EPS growth 268.8% YoY; Quality checklist passed (D/E 0.12, ROE 113.8%, Net margin 69.2%)",
+        "technical": "Outperforming S&P 500 by 22.1pts (20d)"
+      },
+      "price_at_push": 326.0950012207031,
+      "atr_at_push": 22.09785135380259,
+      "trade_plan": {
+        "entry_low": 320.5705383822525,
+        "entry_high": 331.61946405915376,
+        "stop": 292.9482241899992,
+        "target": 392.38855528211093,
+        "take_profit": 337.14392689760444,
+        "shares": 15,
+        "risk_usd": 497.2016554605585
+      },
+      "chase": {
+        "day_chg_pct": 3.41,
+        "day_chg_atr": 0.49,
+        "chg5_pct": 9.24,
+        "chg5_atr": 1.25,
+        "prev_close": 315.35,
+        "flagged": false
+      },
+      "features": [
+        "age:recurring(2-4d)",
+        "atr:high(>=4.5%)",
+        "cat:fundamentals",
+        "cat:technical",
+        "cats:2",
+        "caut:news_caution",
+        "fund:eps_growth",
+        "fund:quality_passed",
+        "fund:revenue_growth",
+        "runup:<2%",
+        "tech:outperform_sp500",
+        "tier:STRONG",
+        "time:midday"
+      ],
+      "pushed_at": "2026-12-15T15:40:39.143290+00:00"
     }
   ]
 }
