@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-15T18:30:58+00:00",
+  "generated_utc": "2026-12-15T19:30:55+00:00",
   "rank_mode": "least_extended",
   "rules": "one position at a time; cost gate on; indicators per day; flat at close",
-  "signals_available": 388,
+  "signals_available": 391,
   "trading_days": 58,
-  "trades_taken": 286,
-  "trades_per_day": 4.93,
-  "gross_pnl": -27.98,
-  "cost": 206.56,
-  "net_pnl": -234.54,
-  "net_per_trade": -0.82,
-  "win_rate_pct": 38.8,
+  "trades_taken": 288,
+  "trades_per_day": 4.97,
+  "gross_pnl": -39.9,
+  "cost": 207.44,
+  "net_pnl": -247.34,
+  "net_per_trade": -0.86,
+  "win_rate_pct": 38.5,
   "max_drawdown": -281.76,
   "exit_reasons": {
     "eod": 14,
-    "stop": 148,
+    "stop": 150,
     "target": 71,
     "time_stop": 53
   },
@@ -76,16 +76,16 @@
     "2026-12-10": -13.25,
     "2026-12-11": 19.41,
     "2026-12-14": -9.38,
-    "2026-12-15": -6.06
+    "2026-12-15": -18.86
   },
   "skipped_by_reason": {
-    "outranked same minute": 51,
+    "outranked same minute": 52,
     "position open": 51
   },
   "picked_vs_outranked": {
-    "same_minute_ties": 27,
-    "avg_net_difference": -0.25,
-    "std_error": 1.54,
+    "same_minute_ties": 28,
+    "avg_net_difference": -0.24,
+    "std_error": 1.49,
     "note": "Positive = the ranking's pick beat the signals it outranked. Judge on NEW data only; need many ties before trusting it."
   }
 }

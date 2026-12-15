@@ -1,30 +1,30 @@
 # Random-entry baseline
 
-Generated 2026-12-15T18:31:08+00:00. 38 real signals vs 1000 random draws (same symbols and days, same exits and sizing). Symbols: AAPL, AMD, AMZN, AVGO, BAC, GOOGL, HOOD, INTC, JPM, META, MSFT, MU, NFLX, NVDA, PLTR, QQQ, SMCI, SPY, T, TSLA, UBER, XOM.
+Generated 2026-12-15T19:31:05+00:00. 33 real signals vs 1000 random draws (same symbols and days, same exits and sizing). Symbols: AAPL, AMD, AMZN, AVGO, BAC, GOOGL, HOOD, INTC, JPM, META, MSFT, MU, NFLX, NVDA, PLTR, QQQ, SMCI, SPY, T, TSLA, UBER, XOM.
 
 | | Avg gross / trade | Avg net / trade | Win % | Target hit % |
 |---|---|---|---|---|
-| Real signals | $1.412 | $0.65 | 50.0 | 34.2 |
-| Random: A_same_symbol_day | $-0.394 (5-95%: -2.107 to 1.395) | $-1.159 | 36.8 | 21.9 |
-| Random: B_within_15_min | $2.589 (5-95%: 0.918 to 4.294) | $1.823 | 54.6 | 45.4 |
+| Real signals | $1.479 | $0.688 | 48.5 | 39.4 |
+| Random: A_same_symbol_day | $-0.357 (5-95%: -2.172 to 1.503) | $-1.152 | 36.2 | 23.1 |
+| Random: B_within_15_min | $1.915 (5-95%: 0.038 to 3.645) | $1.122 | 48.8 | 44.4 |
 
 p-value = share of random draws whose average gross was at least as good as the real signals' (small = the signal beat random timing):
-- A_same_symbol_day: p = 0.048
-- B_within_15_min: p = 0.866
+- A_same_symbol_day: p = 0.055
+- B_within_15_min: p = 0.639
 
 ## Delay sweep (long, same exits): enter N minutes AFTER the signal
 
 | Entry | Trades | Avg gross | Avg net | Win % | Target % | Gross vs signal minute (+/- std err) |
 |---|---|---|---|---|---|---|
-| +0 min | 38 | $1.412 | $0.65 | 50.0 | 34.2 | - |
-| +1 min | 37 | $-0.458 | $-1.234 | 35.1 | 21.6 | -1.632 (+/- 0.725) |
-| +2 min | 35 | $1.084 | $0.284 | 45.7 | 34.3 | +0.263 (+/- 1.293) |
-| +3 min | 35 | $0.773 | $-0.027 | 45.7 | 28.6 | -0.048 (+/- 1.406) |
-| +5 min | 31 | $-0.511 | $-1.279 | 38.7 | 22.6 | -0.142 (+/- 1.616) |
-| +10 min | 30 | $-0.161 | $-0.928 | 36.7 | 20.0 | +0.298 (+/- 1.707) |
+| +0 min | 33 | $1.479 | $0.688 | 48.5 | 39.4 | - |
+| +1 min | 33 | $-0.076 | $-0.867 | 39.4 | 27.3 | -1.555 (+/- 0.999) |
+| +2 min | 31 | $-0.701 | $-1.52 | 32.3 | 29.0 | -1.801 (+/- 1.358) |
+| +3 min | 31 | $-0.859 | $-1.677 | 35.5 | 25.8 | -1.959 (+/- 1.519) |
+| +5 min | 28 | $-0.326 | $-1.148 | 32.1 | 28.6 | -0.429 (+/- 1.786) |
+| +10 min | 27 | $-0.138 | $-0.98 | 33.3 | 25.9 | +0.129 (+/- 1.708) |
 
 ## Mirror test (SHORT at the signal minute; diagnostic only, the bot is long-only)
 
-38 trades: avg gross $-0.383, avg net $-1.145, win 34.2%, target 31.6%.
+33 trades: avg gross $-0.458, avg net $-1.248, win 33.3%, target 30.3%.
 
 Read it as: if the real average gross sits inside the random 5-95% range, the entry signal is adding nothing beyond the exit rules. Small sample: this can show 'no edge' far more easily than it can prove one.
