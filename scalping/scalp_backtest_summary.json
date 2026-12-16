@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-16T18:31:09.006746+00:00",
+  "generated_at": "2026-12-16T19:31:06.094428+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 470,
-  "win_count": 186,
+  "total_trades": 471,
+  "win_count": 187,
   "loss_count": 284,
-  "win_rate_pct": 39.6,
-  "avg_net_pnl_per_trade": -1.29,
-  "avg_win": 6.99,
+  "win_rate_pct": 39.7,
+  "avg_net_pnl_per_trade": -1.27,
+  "avg_win": 7.0,
   "avg_loss": -6.71,
-  "total_gross_pnl": 15.78,
-  "total_cost": 622.66,
-  "total_net_pnl": -606.88,
-  "total_net_pnl_flat_cost_model": -847.04,
+  "total_gross_pnl": 26.13,
+  "total_cost": 623.22,
+  "total_net_pnl": -597.09,
+  "total_net_pnl_flat_cost_model": -837.81,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 123,
+    "target": 124,
     "stop": 238,
     "time_stop": 85
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 285,
-      "gross_pnl": 81.65,
-      "cost": 147.45,
-      "net_pnl": -65.8,
-      "avg_net_per_trade": -0.23
+      "trades": 286,
+      "gross_pnl": 92.0,
+      "cost": 148.01,
+      "net_pnl": -56.01,
+      "avg_net_per_trade": -0.2
     },
     "wide_gt_0.03pct": {
       "trades": 184,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 399,
-      "gross_pnl": 88.16,
-      "cost": 283.97,
-      "net_pnl": -195.81,
-      "avg_net_per_trade": -0.49
+      "trades": 400,
+      "gross_pnl": 98.51,
+      "cost": 284.53,
+      "net_pnl": -186.02,
+      "avg_net_per_trade": -0.47
     },
     "blocked": {
       "trades": 71,
@@ -253,11 +253,11 @@
       "avg_net_per_trade": 1.61
     },
     "INTC": {
-      "trades": 28,
-      "gross_pnl": 48.55,
-      "cost": 15.63,
-      "net_pnl": 32.92,
-      "avg_net_per_trade": 1.18
+      "trades": 29,
+      "gross_pnl": 58.9,
+      "cost": 16.19,
+      "net_pnl": 42.71,
+      "avg_net_per_trade": 1.47
     },
     "NFLX": {
       "trades": 22,
