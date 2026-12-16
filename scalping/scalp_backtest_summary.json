@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-16T15:31:18.810139+00:00",
+  "generated_at": "2026-12-16T16:31:02.857364+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 463,
+  "total_trades": 464,
   "win_count": 181,
-  "loss_count": 282,
-  "win_rate_pct": 39.1,
-  "avg_net_pnl_per_trade": -1.34,
+  "loss_count": 283,
+  "win_rate_pct": 39.0,
+  "avg_net_pnl_per_trade": -1.35,
   "avg_win": 7.04,
-  "avg_loss": -6.72,
-  "total_gross_pnl": -4.21,
-  "total_cost": 616.98,
-  "total_net_pnl": -621.19,
-  "total_net_pnl_flat_cost_model": -862.37,
+  "avg_loss": -6.71,
+  "total_gross_pnl": -7.46,
+  "total_cost": 617.48,
+  "total_net_pnl": -624.94,
+  "total_net_pnl_flat_cost_model": -866.62,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 121,
     "stop": 237,
-    "time_stop": 81
+    "time_stop": 82
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 281,
-      "gross_pnl": 71.22,
-      "cost": 145.67,
-      "net_pnl": -74.45,
-      "avg_net_per_trade": -0.26
+      "trades": 282,
+      "gross_pnl": 67.97,
+      "cost": 146.17,
+      "net_pnl": -78.2,
+      "avg_net_per_trade": -0.28
     },
     "wide_gt_0.03pct": {
       "trades": 181,
@@ -48,10 +48,10 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 392,
-      "gross_pnl": 68.17,
-      "cost": 278.29,
-      "net_pnl": -210.12,
+      "trades": 393,
+      "gross_pnl": 64.92,
+      "cost": 278.79,
+      "net_pnl": -213.87,
       "avg_net_per_trade": -0.54
     },
     "blocked": {
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 1.18
     },
     "NFLX": {
-      "trades": 21,
-      "gross_pnl": 59.33,
-      "cost": 9.63,
-      "net_pnl": 49.7,
-      "avg_net_per_trade": 2.37
+      "trades": 22,
+      "gross_pnl": 56.08,
+      "cost": 10.13,
+      "net_pnl": 45.95,
+      "avg_net_per_trade": 2.09
     },
     "QQQ": {
       "trades": 15,

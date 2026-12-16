@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-16T15:31:18.820725+00:00",
+  "generated_at": "2026-12-16T16:31:02.864411+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 455,
-  "win_count": 201,
+  "total_trades": 456,
+  "win_count": 202,
   "loss_count": 254,
-  "win_rate_pct": 44.2,
-  "avg_net_pnl_per_trade": -2.02,
-  "avg_win": 3.38,
+  "win_rate_pct": 44.3,
+  "avg_net_pnl_per_trade": -2.01,
+  "avg_win": 3.37,
   "avg_loss": -6.29,
-  "total_gross_pnl": -337.8,
-  "total_cost": 581.38,
-  "total_net_pnl": -919.18,
-  "total_net_pnl_flat_cost_model": -1128.02,
+  "total_gross_pnl": -335.98,
+  "total_cost": 581.88,
+  "total_net_pnl": -917.86,
+  "total_net_pnl_flat_cost_model": -1127.2,
   "max_drawdown": -971.32,
   "exit_reason_counts": {
     "stop": 197,
-    "trail_stop": 194,
+    "trail_stop": 195,
     "time_stop": 48
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 278,
-      "gross_pnl": -107.78,
-      "cost": 143.82,
-      "net_pnl": -251.6,
-      "avg_net_per_trade": -0.91
+      "trades": 279,
+      "gross_pnl": -105.96,
+      "cost": 144.32,
+      "net_pnl": -250.28,
+      "avg_net_per_trade": -0.9
     },
     "wide_gt_0.03pct": {
       "trades": 176,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 389,
-      "gross_pnl": -205.3,
-      "cost": 276.36,
-      "net_pnl": -481.66,
-      "avg_net_per_trade": -1.24
+      "trades": 390,
+      "gross_pnl": -203.48,
+      "cost": 276.86,
+      "net_pnl": -480.34,
+      "avg_net_per_trade": -1.23
     },
     "blocked": {
       "trades": 66,
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 1.25
     },
     "NFLX": {
-      "trades": 21,
-      "gross_pnl": 24.37,
-      "cost": 9.63,
-      "net_pnl": 14.74,
-      "avg_net_per_trade": 0.7
+      "trades": 22,
+      "gross_pnl": 26.19,
+      "cost": 10.13,
+      "net_pnl": 16.06,
+      "avg_net_per_trade": 0.73
     },
     "QQQ": {
       "trades": 15,
