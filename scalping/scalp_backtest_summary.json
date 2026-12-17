@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T20:30:52.339753+00:00",
+  "generated_at": "2026-12-17T14:31:07.036228+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 471,
-  "win_count": 187,
+  "total_trades": 472,
+  "win_count": 188,
   "loss_count": 284,
-  "win_rate_pct": 39.7,
-  "avg_net_pnl_per_trade": -1.27,
-  "avg_win": 7.0,
+  "win_rate_pct": 39.8,
+  "avg_net_pnl_per_trade": -1.26,
+  "avg_win": 6.98,
   "avg_loss": -6.71,
-  "total_gross_pnl": 26.13,
-  "total_cost": 623.22,
-  "total_net_pnl": -597.09,
-  "total_net_pnl_flat_cost_model": -837.81,
+  "total_gross_pnl": 28.88,
+  "total_cost": 623.72,
+  "total_net_pnl": -594.84,
+  "total_net_pnl_flat_cost_model": -836.06,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 124,
@@ -23,11 +23,11 @@
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 286,
-      "gross_pnl": 92.0,
-      "cost": 148.01,
-      "net_pnl": -56.01,
-      "avg_net_per_trade": -0.2
+      "trades": 287,
+      "gross_pnl": 94.75,
+      "cost": 148.51,
+      "net_pnl": -53.76,
+      "avg_net_per_trade": -0.19
     },
     "wide_gt_0.03pct": {
       "trades": 184,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 400,
-      "gross_pnl": 98.51,
-      "cost": 284.53,
-      "net_pnl": -186.02,
-      "avg_net_per_trade": -0.47
+      "trades": 401,
+      "gross_pnl": 101.26,
+      "cost": 285.03,
+      "net_pnl": -183.77,
+      "avg_net_per_trade": -0.46
     },
     "blocked": {
       "trades": 71,
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 1.47
     },
     "NFLX": {
-      "trades": 22,
-      "gross_pnl": 56.08,
-      "cost": 10.13,
-      "net_pnl": 45.95,
-      "avg_net_per_trade": 2.09
+      "trades": 23,
+      "gross_pnl": 58.83,
+      "cost": 10.63,
+      "net_pnl": 48.2,
+      "avg_net_per_trade": 2.1
     },
     "QQQ": {
       "trades": 15,
