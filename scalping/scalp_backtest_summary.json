@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-17T15:31:09.538342+00:00",
+  "generated_at": "2026-12-17T16:31:09.565546+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 472,
+  "total_trades": 473,
   "win_count": 188,
-  "loss_count": 284,
-  "win_rate_pct": 39.8,
-  "avg_net_pnl_per_trade": -1.26,
+  "loss_count": 285,
+  "win_rate_pct": 39.7,
+  "avg_net_pnl_per_trade": -1.27,
   "avg_win": 6.98,
   "avg_loss": -6.71,
-  "total_gross_pnl": 28.88,
-  "total_cost": 623.72,
-  "total_net_pnl": -594.84,
-  "total_net_pnl_flat_cost_model": -836.06,
+  "total_gross_pnl": 22.95,
+  "total_cost": 624.22,
+  "total_net_pnl": -601.27,
+  "total_net_pnl_flat_cost_model": -842.99,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 124,
-    "stop": 238,
+    "stop": 239,
     "time_stop": 85
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 287,
-      "gross_pnl": 94.75,
-      "cost": 148.51,
-      "net_pnl": -53.76,
-      "avg_net_per_trade": -0.19
+      "trades": 288,
+      "gross_pnl": 88.82,
+      "cost": 149.01,
+      "net_pnl": -60.19,
+      "avg_net_per_trade": -0.21
     },
     "wide_gt_0.03pct": {
       "trades": 184,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 401,
-      "gross_pnl": 101.26,
-      "cost": 285.03,
-      "net_pnl": -183.77,
-      "avg_net_per_trade": -0.46
+      "trades": 402,
+      "gross_pnl": 95.33,
+      "cost": 285.53,
+      "net_pnl": -190.2,
+      "avg_net_per_trade": -0.47
     },
     "blocked": {
       "trades": 71,
@@ -71,11 +71,11 @@
       "avg_net_per_trade": -13.57
     },
     "UBER": {
-      "trades": 30,
-      "gross_pnl": -74.98,
-      "cost": 13.34,
-      "net_pnl": -88.32,
-      "avg_net_per_trade": -2.94
+      "trades": 31,
+      "gross_pnl": -80.91,
+      "cost": 13.84,
+      "net_pnl": -94.75,
+      "avg_net_per_trade": -3.06
     },
     "MU": {
       "trades": 23,

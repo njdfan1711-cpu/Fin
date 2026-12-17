@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-17T15:31:09.546941+00:00",
+  "generated_at": "2026-12-17T16:31:09.572338+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 464,
+  "total_trades": 465,
   "win_count": 208,
-  "loss_count": 256,
-  "win_rate_pct": 44.8,
-  "avg_net_pnl_per_trade": -1.97,
+  "loss_count": 257,
+  "win_rate_pct": 44.7,
+  "avg_net_pnl_per_trade": -1.98,
   "avg_win": 3.33,
   "avg_loss": -6.27,
-  "total_gross_pnl": -324.68,
-  "total_cost": 588.13,
-  "total_net_pnl": -912.81,
-  "total_net_pnl_flat_cost_model": -1121.68,
+  "total_gross_pnl": -330.61,
+  "total_cost": 588.63,
+  "total_net_pnl": -919.24,
+  "total_net_pnl_flat_cost_model": -1128.61,
   "max_drawdown": -971.32,
   "exit_reason_counts": {
-    "stop": 198,
+    "stop": 199,
     "trail_stop": 201,
     "time_stop": 49
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 284,
-      "gross_pnl": -93.41,
-      "cost": 146.65,
-      "net_pnl": -240.06,
-      "avg_net_per_trade": -0.85
+      "trades": 285,
+      "gross_pnl": -99.34,
+      "cost": 147.15,
+      "net_pnl": -246.49,
+      "avg_net_per_trade": -0.86
     },
     "wide_gt_0.03pct": {
       "trades": 179,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 398,
-      "gross_pnl": -192.18,
-      "cost": 283.1,
-      "net_pnl": -475.28,
-      "avg_net_per_trade": -1.19
+      "trades": 399,
+      "gross_pnl": -198.11,
+      "cost": 283.6,
+      "net_pnl": -481.71,
+      "avg_net_per_trade": -1.21
     },
     "blocked": {
       "trades": 66,
@@ -85,11 +85,11 @@
       "avg_net_per_trade": -7.17
     },
     "UBER": {
-      "trades": 30,
-      "gross_pnl": -63.98,
-      "cost": 13.34,
-      "net_pnl": -77.32,
-      "avg_net_per_trade": -2.58
+      "trades": 31,
+      "gross_pnl": -69.91,
+      "cost": 13.84,
+      "net_pnl": -83.75,
+      "avg_net_per_trade": -2.7
     },
     "MU": {
       "trades": 23,
