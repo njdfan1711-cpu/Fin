@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-17T16:31:09.565546+00:00",
+  "generated_at": "2026-12-17T17:31:06.511123+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 473,
-  "win_count": 188,
+  "total_trades": 474,
+  "win_count": 189,
   "loss_count": 285,
-  "win_rate_pct": 39.7,
-  "avg_net_pnl_per_trade": -1.27,
-  "avg_win": 6.98,
+  "win_rate_pct": 39.9,
+  "avg_net_pnl_per_trade": -1.25,
+  "avg_win": 6.99,
   "avg_loss": -6.71,
-  "total_gross_pnl": 22.95,
-  "total_cost": 624.22,
-  "total_net_pnl": -601.27,
-  "total_net_pnl_flat_cost_model": -842.99,
+  "total_gross_pnl": 33.25,
+  "total_cost": 624.56,
+  "total_net_pnl": -591.31,
+  "total_net_pnl_flat_cost_model": -832.87,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 124,
+    "target": 125,
     "stop": 239,
     "time_stop": 85
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 288,
-      "gross_pnl": 88.82,
-      "cost": 149.01,
-      "net_pnl": -60.19,
-      "avg_net_per_trade": -0.21
+      "trades": 289,
+      "gross_pnl": 99.12,
+      "cost": 149.35,
+      "net_pnl": -50.23,
+      "avg_net_per_trade": -0.17
     },
     "wide_gt_0.03pct": {
       "trades": 184,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 402,
-      "gross_pnl": 95.33,
-      "cost": 285.53,
-      "net_pnl": -190.2,
-      "avg_net_per_trade": -0.47
+      "trades": 403,
+      "gross_pnl": 105.63,
+      "cost": 285.87,
+      "net_pnl": -180.24,
+      "avg_net_per_trade": -0.45
     },
     "blocked": {
       "trades": 71,
@@ -210,13 +210,6 @@
       "net_pnl": -1.14,
       "avg_net_per_trade": -0.1
     },
-    "AAPL": {
-      "trades": 8,
-      "gross_pnl": 5.27,
-      "cost": 2.64,
-      "net_pnl": 2.63,
-      "avg_net_per_trade": 0.33
-    },
     "WBD": {
       "trades": 1,
       "gross_pnl": 5.82,
@@ -230,6 +223,13 @@
       "cost": 0.4,
       "net_pnl": 4.23,
       "avg_net_per_trade": 0.7
+    },
+    "AAPL": {
+      "trades": 9,
+      "gross_pnl": 15.57,
+      "cost": 2.98,
+      "net_pnl": 12.59,
+      "avg_net_per_trade": 1.4
     },
     "NVDA": {
       "trades": 23,
