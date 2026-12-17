@@ -1,3 +1,12 @@
+## 2026-12-16 (scalping research: opening-range breakout backtest on Alpaca history)
+- New `scalping/orb_research.py` (local, read-only, places no orders). Opening-range breakout on the
+  20 most unusually active stocks each day; 2021-2024 only, 2025-2026 held out.
+- Pass line set before any results: long only, 5 bps per side, average >= +0.05% per trade and at
+  least 3 of 4 years positive.
+- Needs local `alpaca_credentials.txt` (never upload it). Writes orb_results.txt, orb_trades.csv, orb_cache/.
+- Tested offline on synthetic data only; not yet run against live Alpaca data.
+- Live scalper and screener unchanged.
+
 ## 2026-12-11 (volume-confirmed 52-week high no longer adds points)
 Built on live `main` (commit f927e5c). Base hashes (sha256, first 12):
 config.py d1f7e0880e5a, technicals_scan.py 195fe5daa9e2,
