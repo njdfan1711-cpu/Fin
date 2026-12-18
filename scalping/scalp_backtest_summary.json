@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-17T20:31:03.539019+00:00",
+  "generated_at": "2026-12-18T14:31:18.158708+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 474,
+  "total_trades": 475,
   "win_count": 189,
-  "loss_count": 285,
-  "win_rate_pct": 39.9,
-  "avg_net_pnl_per_trade": -1.25,
+  "loss_count": 286,
+  "win_rate_pct": 39.8,
+  "avg_net_pnl_per_trade": -1.26,
   "avg_win": 6.99,
   "avg_loss": -6.71,
-  "total_gross_pnl": 33.25,
-  "total_cost": 624.56,
-  "total_net_pnl": -591.31,
-  "total_net_pnl_flat_cost_model": -832.87,
+  "total_gross_pnl": 27.97,
+  "total_cost": 625.08,
+  "total_net_pnl": -597.11,
+  "total_net_pnl_flat_cost_model": -838.29,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 125,
-    "stop": 239,
+    "stop": 240,
     "time_stop": 85
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 289,
-      "gross_pnl": 99.12,
-      "cost": 149.35,
-      "net_pnl": -50.23,
-      "avg_net_per_trade": -0.17
+      "trades": 290,
+      "gross_pnl": 93.84,
+      "cost": 149.87,
+      "net_pnl": -56.03,
+      "avg_net_per_trade": -0.19
     },
     "wide_gt_0.03pct": {
       "trades": 184,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 403,
-      "gross_pnl": 105.63,
-      "cost": 285.87,
-      "net_pnl": -180.24,
-      "avg_net_per_trade": -0.45
+      "trades": 404,
+      "gross_pnl": 100.35,
+      "cost": 286.39,
+      "net_pnl": -186.04,
+      "avg_net_per_trade": -0.46
     },
     "blocked": {
       "trades": 71,
@@ -239,11 +239,11 @@
       "avg_net_per_trade": 0.62
     },
     "TSLA": {
-      "trades": 29,
-      "gross_pnl": 38.45,
-      "cost": 15.84,
-      "net_pnl": 22.61,
-      "avg_net_per_trade": 0.78
+      "trades": 30,
+      "gross_pnl": 33.17,
+      "cost": 16.35,
+      "net_pnl": 16.82,
+      "avg_net_per_trade": 0.56
     },
     "T": {
       "trades": 17,
