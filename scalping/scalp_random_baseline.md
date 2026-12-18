@@ -1,16 +1,16 @@
 # Random-entry baseline
 
-Generated 2026-12-18T18:31:13+00:00. 36 real signals vs 1000 random draws (same symbols and days, same exits and sizing). Symbols: AAPL, AMD, AMZN, AVGO, BAC, GOOGL, HOOD, INTC, JPM, META, MSFT, MU, NFLX, NVDA, PLTR, QQQ, SMCI, SPY, T, TSLA, UBER, XOM.
+Generated 2026-12-18T19:31:32+00:00. 36 real signals vs 1000 random draws (same symbols and days, same exits and sizing). Symbols: AAPL, AMD, AMZN, AVGO, BAC, GOOGL, HOOD, INTC, JPM, META, MSFT, MU, NFLX, NVDA, PLTR, QQQ, SMCI, SPY, T, TSLA, UBER, XOM.
 
 | | Avg gross / trade | Avg net / trade | Win % | Target hit % |
 |---|---|---|---|---|
 | Real signals | $0.24 | $-0.508 | 44.4 | 27.8 |
-| Random: A_same_symbol_day | $-0.089 (5-95%: -1.749 to 1.693) | $-0.839 | 40.0 | 18.9 |
-| Random: B_within_15_min | $2.041 (5-95%: 0.245 to 3.823) | $1.293 | 52.1 | 39.6 |
+| Random: A_same_symbol_day | $-0.037 (5-95%: -1.693 to 1.639) | $-0.787 | 40.5 | 19.1 |
+| Random: B_within_15_min | $2.043 (5-95%: 0.236 to 3.839) | $1.295 | 52.1 | 39.6 |
 
 p-value = share of random draws whose average gross was at least as good as the real signals' (small = the signal beat random timing):
-- A_same_symbol_day: p = 0.369
-- B_within_15_min: p = 0.951
+- A_same_symbol_day: p = 0.382
+- B_within_15_min: p = 0.95
 
 ## Delay sweep (long, same exits): enter N minutes AFTER the signal
 
