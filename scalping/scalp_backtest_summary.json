@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-21T14:31:20.541304+00:00",
+  "generated_at": "2026-12-21T15:31:21.019963+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 477,
-  "win_count": 189,
+  "total_trades": 478,
+  "win_count": 190,
   "loss_count": 288,
-  "win_rate_pct": 39.6,
-  "avg_net_pnl_per_trade": -1.28,
-  "avg_win": 6.99,
+  "win_rate_pct": 39.7,
+  "avg_net_pnl_per_trade": -1.26,
+  "avg_win": 7.0,
   "avg_loss": -6.71,
-  "total_gross_pnl": 16.4,
-  "total_cost": 626.54,
-  "total_net_pnl": -610.14,
-  "total_net_pnl_flat_cost_model": -851.22,
+  "total_gross_pnl": 25.94,
+  "total_cost": 627.07,
+  "total_net_pnl": -601.13,
+  "total_net_pnl_flat_cost_model": -841.82,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 125,
+    "target": 126,
     "stop": 242,
     "time_stop": 85
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 292,
-      "gross_pnl": 82.27,
-      "cost": 151.33,
-      "net_pnl": -69.06,
-      "avg_net_per_trade": -0.24
+      "trades": 293,
+      "gross_pnl": 91.81,
+      "cost": 151.86,
+      "net_pnl": -60.05,
+      "avg_net_per_trade": -0.2
     },
     "wide_gt_0.03pct": {
       "trades": 184,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 406,
-      "gross_pnl": 88.78,
-      "cost": 287.84,
-      "net_pnl": -199.06,
-      "avg_net_per_trade": -0.49
+      "trades": 407,
+      "gross_pnl": 98.32,
+      "cost": 288.38,
+      "net_pnl": -190.06,
+      "avg_net_per_trade": -0.47
     },
     "blocked": {
       "trades": 71,
@@ -239,11 +239,11 @@
       "avg_net_per_trade": 0.62
     },
     "TSLA": {
-      "trades": 30,
-      "gross_pnl": 33.17,
-      "cost": 16.35,
-      "net_pnl": 16.82,
-      "avg_net_per_trade": 0.56
+      "trades": 31,
+      "gross_pnl": 42.71,
+      "cost": 16.89,
+      "net_pnl": 25.82,
+      "avg_net_per_trade": 0.83
     },
     "T": {
       "trades": 17,
