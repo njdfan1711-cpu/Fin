@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T14:31:22.253187+00:00",
+  "generated_at": "2026-12-22T15:31:23.080101+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 473,
-  "win_count": 212,
+  "total_trades": 474,
+  "win_count": 213,
   "loss_count": 261,
-  "win_rate_pct": 44.8,
-  "avg_net_pnl_per_trade": -1.89,
+  "win_rate_pct": 44.9,
+  "avg_net_pnl_per_trade": -1.88,
   "avg_win": 3.47,
   "avg_loss": -6.25,
-  "total_gross_pnl": -301.93,
-  "total_cost": 594.06,
-  "total_net_pnl": -895.99,
-  "total_net_pnl_flat_cost_model": -1102.13,
+  "total_gross_pnl": -297.99,
+  "total_cost": 594.13,
+  "total_net_pnl": -892.12,
+  "total_net_pnl_flat_cost_model": -1098.27,
   "max_drawdown": -971.32,
   "exit_reason_counts": {
     "stop": 202,
@@ -23,11 +23,11 @@
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 291,
-      "gross_pnl": -93.31,
-      "cost": 150.47,
-      "net_pnl": -243.78,
-      "avg_net_per_trade": -0.84
+      "trades": 292,
+      "gross_pnl": -89.37,
+      "cost": 150.54,
+      "net_pnl": -239.91,
+      "avg_net_per_trade": -0.82
     },
     "wide_gt_0.03pct": {
       "trades": 181,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 407,
-      "gross_pnl": -169.43,
-      "cost": 289.03,
-      "net_pnl": -458.46,
-      "avg_net_per_trade": -1.13
+      "trades": 408,
+      "gross_pnl": -165.49,
+      "cost": 289.1,
+      "net_pnl": -454.59,
+      "avg_net_per_trade": -1.11
     },
     "blocked": {
       "trades": 66,
@@ -267,11 +267,11 @@
       "avg_net_per_trade": 0.75
     },
     "QQQ": {
-      "trades": 15,
-      "gross_pnl": 43.97,
-      "cost": 1.08,
-      "net_pnl": 42.89,
-      "avg_net_per_trade": 2.86
+      "trades": 16,
+      "gross_pnl": 47.91,
+      "cost": 1.16,
+      "net_pnl": 46.75,
+      "avg_net_per_trade": 2.92
     }
   }
 }
