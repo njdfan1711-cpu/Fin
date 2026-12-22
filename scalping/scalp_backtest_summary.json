@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-22T18:31:22.409872+00:00",
+  "generated_at": "2026-12-22T19:31:14.975608+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 482,
-  "win_count": 193,
+  "total_trades": 483,
+  "win_count": 194,
   "loss_count": 289,
-  "win_rate_pct": 40.0,
-  "avg_net_pnl_per_trade": -1.21,
-  "avg_win": 6.99,
+  "win_rate_pct": 40.2,
+  "avg_net_pnl_per_trade": -1.19,
+  "avg_win": 7.01,
   "avg_loss": -6.69,
-  "total_gross_pnl": 46.99,
-  "total_cost": 629.73,
-  "total_net_pnl": -582.74,
-  "total_net_pnl_flat_cost_model": -821.23,
+  "total_gross_pnl": 57.38,
+  "total_cost": 630.28,
+  "total_net_pnl": -572.9,
+  "total_net_pnl_flat_cost_model": -811.9,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 128,
+    "target": 129,
     "stop": 242,
     "time_stop": 86
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 295,
-      "gross_pnl": 95.69,
-      "cost": 152.4,
-      "net_pnl": -56.71,
-      "avg_net_per_trade": -0.19
+      "trades": 296,
+      "gross_pnl": 106.08,
+      "cost": 152.95,
+      "net_pnl": -46.87,
+      "avg_net_per_trade": -0.16
     },
     "wide_gt_0.03pct": {
       "trades": 186,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 411,
-      "gross_pnl": 119.37,
-      "cost": 291.03,
-      "net_pnl": -171.66,
-      "avg_net_per_trade": -0.42
+      "trades": 412,
+      "gross_pnl": 129.76,
+      "cost": 291.59,
+      "net_pnl": -161.83,
+      "avg_net_per_trade": -0.39
     },
     "blocked": {
       "trades": 71,
@@ -252,19 +252,19 @@
       "net_pnl": 27.35,
       "avg_net_per_trade": 1.61
     },
-    "INTC": {
-      "trades": 29,
-      "gross_pnl": 58.9,
-      "cost": 16.19,
-      "net_pnl": 42.71,
-      "avg_net_per_trade": 1.47
-    },
     "NFLX": {
       "trades": 23,
       "gross_pnl": 58.83,
       "cost": 10.63,
       "net_pnl": 48.2,
       "avg_net_per_trade": 2.1
+    },
+    "INTC": {
+      "trades": 30,
+      "gross_pnl": 69.29,
+      "cost": 16.75,
+      "net_pnl": 52.54,
+      "avg_net_per_trade": 1.75
     },
     "QQQ": {
       "trades": 16,
