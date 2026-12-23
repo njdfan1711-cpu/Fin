@@ -1,109 +1,109 @@
 # Fin swing-track scorecard
-_Generated: 2026-12-16 UTC_  
-_Window: 2026-08-19 to 2026-12-09 (81 push days). 2958 ticker-days (586 distinct tickers), from 22120 raw push records._
+_Generated: 2026-12-23 UTC_  
+_Window: 2026-08-19 to 2026-12-16 (86 push days). 3164 ticker-days (606 distinct tickers), from 23660 raw push records._
 
 **How to read this.** One sample per ticker per day. Avg R is the headline (stop = -1R, full target = +2R, otherwise marked at the day-7 close). Win% is the share with R > 0, with a 95% Wilson interval. Anything under 30 samples is *insufficient data*. ▲/▼ means the win% interval excludes the baseline -- treat as a hypothesis, not a finding: with this many features tested, a few will look significant by chance, the sample is a few weeks of one market regime, and same-ticker repeats on consecutive days are correlated. Don't retune thresholds from this yet.
 
-**Baseline (all):** n=2958, stop 32%, target 5%, avg R -0.08, win 44% (42-46%)
+**Baseline (all):** n=3164, stop 32%, target 5%, avg R -0.06, win 45% (43-47%)
 
 ## Conviction
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `tier:STRONG` | 2930 | 583 | 32 | 5 | -0.08 | +0.00 | 44 (42-46) |  |
-| `cats:2` | 2420 | 426 | 33 | 5 | -0.08 | +0.00 | 44 (42-46) |  |
-| `cats:3` | 538 | 232 | 30 | 5 | -0.08 | -0.00 | 43 (39-47) |  |
-| `tier:EXTENDED` | 28 | 20 | 39 | 0 | -0.29 | -0.21 | 32 (18-51) | insufficient data |
+| `tier:STRONG` | 3136 | 603 | 31 | 5 | -0.06 | +0.00 | 45 (43-47) |  |
+| `cats:2` | 2625 | 447 | 32 | 5 | -0.05 | +0.00 | 45 (43-47) |  |
+| `cats:3` | 539 | 233 | 30 | 5 | -0.08 | -0.02 | 43 (39-47) |  |
+| `tier:EXTENDED` | 28 | 20 | 39 | 0 | -0.29 | -0.23 | 32 (18-51) | insufficient data |
 
 ## Signal categories
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `cat:news` | 538 | 232 | 30 | 5 | -0.08 | -0.00 | 43 (39-47) |  |
+| `cat:news` | 539 | 233 | 30 | 5 | -0.08 | -0.02 | 43 (39-47) |  |
 
 ## Technical findings
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `tech:outperform_sp500` | 2744 | 512 | 33 | 5 | -0.08 | -0.00 | 44 (42-46) |  |
-| `tech:above_rising_50_200ma` | 2163 | 346 | 32 | 4 | -0.07 | +0.01 | 45 (43-47) |  |
-| `tech:rsi_overbought` | 1048 | 272 | 41 | 6 | -0.14 | -0.06 | 40 (37-43) | ▼ |
-| `tech:rs_line_new_high` | 849 | 220 | 37 | 4 | -0.12 | -0.04 | 41 (37-44) |  |
-| `tech:all_time_high` | 511 | 122 | 36 | 3 | -0.15 | -0.07 | 41 (36-45) |  |
-| `tech:52wk_high_below_ath` | 476 | 154 | 37 | 6 | -0.10 | -0.02 | 42 (38-47) |  |
-| `tech:macd_bullish_cross` | 293 | 173 | 24 | 5 | -0.02 | +0.06 | 47 (42-53) |  |
-| `tech:ma_20_50_cross` | 250 | 166 | 31 | 10 | +0.03 | +0.11 | 46 (40-52) |  |
-| `tech:52wk_high_vol_confirmed` | 162 | 113 | 42 | 6 | -0.20 | -0.12 | 36 (29-43) | ▼ |
-| `tech:volume_spike` | 153 | 110 | 38 | 7 | -0.16 | -0.08 | 37 (29-44) |  |
-| `tech:rsi_oversold` | 138 | 96 | 26 | 6 | +0.03 | +0.11 | 49 (40-57) |  |
+| `tech:outperform_sp500` | 2935 | 532 | 32 | 5 | -0.06 | -0.00 | 45 (43-47) |  |
+| `tech:above_rising_50_200ma` | 2296 | 356 | 32 | 4 | -0.06 | -0.01 | 45 (43-47) |  |
+| `tech:rsi_overbought` | 1048 | 272 | 41 | 6 | -0.14 | -0.08 | 40 (37-43) | ▼ |
+| `tech:rs_line_new_high` | 864 | 223 | 37 | 4 | -0.12 | -0.06 | 41 (38-44) | ▼ |
+| `tech:all_time_high` | 517 | 124 | 36 | 3 | -0.15 | -0.09 | 41 (37-45) |  |
+| `tech:52wk_high_below_ath` | 485 | 155 | 36 | 6 | -0.10 | -0.04 | 42 (38-47) |  |
+| `tech:macd_bullish_cross` | 309 | 181 | 23 | 5 | -0.00 | +0.05 | 48 (43-54) |  |
+| `tech:ma_20_50_cross` | 263 | 172 | 30 | 10 | +0.04 | +0.10 | 46 (40-52) |  |
+| `tech:52wk_high_vol_confirmed` | 163 | 113 | 42 | 6 | -0.20 | -0.14 | 36 (29-44) | ▼ |
+| `tech:volume_spike` | 163 | 117 | 36 | 7 | -0.13 | -0.07 | 39 (32-47) |  |
+| `tech:rsi_oversold` | 141 | 99 | 26 | 6 | +0.02 | +0.08 | 48 (40-56) |  |
 
 ## Fundamental findings
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `fund:eps_growth` | 2540 | 452 | 32 | 5 | -0.06 | +0.02 | 45 (43-47) |  |
-| `fund:revenue_growth` | 2517 | 451 | 32 | 4 | -0.08 | -0.00 | 44 (42-46) |  |
-| `fund:quality_passed` | 2123 | 315 | 33 | 5 | -0.06 | +0.02 | 45 (43-47) |  |
-| `fund:analyst_improving` | 477 | 122 | 35 | 3 | -0.12 | -0.04 | 42 (38-46) |  |
-| `fund:earnings_beat` | 141 | 94 | 32 | 11 | +0.02 | +0.10 | 44 (36-52) |  |
+| `fund:eps_growth` | 2737 | 469 | 31 | 5 | -0.04 | +0.02 | 46 (44-48) |  |
+| `fund:revenue_growth` | 2712 | 468 | 32 | 4 | -0.06 | -0.00 | 45 (43-47) |  |
+| `fund:quality_passed` | 2278 | 327 | 32 | 5 | -0.04 | +0.02 | 46 (44-48) |  |
+| `fund:analyst_improving` | 523 | 128 | 33 | 3 | -0.09 | -0.03 | 43 (39-47) |  |
+| `fund:earnings_beat` | 141 | 94 | 32 | 11 | +0.02 | +0.08 | 44 (36-52) |  |
 
 ## Volatility (ATR % of price)
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `atr:mid(3-4.5%)` | 1231 | 287 | 35 | 4 | -0.08 | -0.00 | 44 (41-47) |  |
-| `atr:high(>=4.5%)` | 1042 | 257 | 27 | 5 | -0.06 | +0.02 | 45 (42-48) |  |
-| `atr:low(<3%)` | 685 | 201 | 36 | 5 | -0.10 | -0.02 | 42 (38-46) |  |
+| `atr:mid(3-4.5%)` | 1311 | 296 | 34 | 4 | -0.07 | -0.01 | 44 (42-47) |  |
+| `atr:high(>=4.5%)` | 1131 | 269 | 25 | 5 | -0.01 | +0.05 | 48 (45-51) |  |
+| `atr:low(<3%)` | 722 | 207 | 37 | 5 | -0.12 | -0.06 | 41 (38-45) | ▼ |
 
 ## Cautions
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `caut:high_on_light_volume` | 865 | 201 | 35 | 4 | -0.11 | -0.03 | 43 (39-46) |  |
-| `caut:chase` | 343 | 145 | 42 | 5 | -0.14 | -0.06 | 40 (35-46) |  |
-| `caut:news_caution` | 332 | 128 | 22 | 2 | +0.03 | +0.11 | 54 (49-59) | ▲ |
-| `caut:extended_above_ma` | 328 | 100 | 46 | 5 | -0.29 | -0.21 | 32 (27-37) | ▼ |
-| `caut:negative_net_margin` | 140 | 53 | 35 | 6 | -0.09 | -0.01 | 42 (34-50) |  |
-| `caut:earnings_soon` | 109 | 64 | 53 | 21 | -0.02 | +0.06 | 39 (30-48) |  |
-| `caut:analyst_deteriorating` | 107 | 46 | 34 | 1 | -0.20 | -0.12 | 36 (27-45) |  |
-| `caut:earnings_today` | 74 | 69 | 47 | 14 | -0.09 | -0.01 | 35 (25-46) |  |
-| `caut:rsi_overbought` | 9 | 6 | 44 | 0 | -0.48 | -0.40 | 22 (6-55) | insufficient data |
-| `caut:post_earnings` | 4 | 4 | 75 | 0 | -0.76 | -0.68 | 0 (0-49) | insufficient data |
-| `caut:recent_ipo` | 4 | 2 | 75 | 0 | -0.71 | -0.63 | 25 (5-70) | insufficient data |
+| `caut:high_on_light_volume` | 879 | 205 | 35 | 4 | -0.11 | -0.05 | 43 (40-46) |  |
+| `caut:news_caution` | 515 | 163 | 21 | 3 | +0.11 | +0.17 | 56 (52-60) | ▲ |
+| `caut:chase` | 343 | 145 | 42 | 5 | -0.14 | -0.08 | 40 (35-46) |  |
+| `caut:extended_above_ma` | 328 | 100 | 46 | 5 | -0.29 | -0.23 | 32 (27-37) | ▼ |
+| `caut:negative_net_margin` | 148 | 56 | 34 | 5 | -0.05 | +0.01 | 45 (37-53) |  |
+| `caut:analyst_deteriorating` | 116 | 51 | 34 | 1 | -0.22 | -0.16 | 35 (27-44) | ▼ |
+| `caut:earnings_soon` | 110 | 64 | 53 | 21 | -0.02 | +0.04 | 39 (30-48) |  |
+| `caut:earnings_today` | 74 | 69 | 47 | 14 | -0.09 | -0.03 | 35 (25-46) |  |
+| `caut:rsi_overbought` | 9 | 6 | 44 | 0 | -0.48 | -0.42 | 22 (6-55) | insufficient data |
+| `caut:post_earnings` | 4 | 4 | 75 | 0 | -0.76 | -0.70 | 0 (0-49) | insufficient data |
+| `caut:recent_ipo` | 4 | 2 | 75 | 0 | -0.71 | -0.65 | 25 (5-70) | insufficient data |
 
 ## Volume at 52-wk high (time-adjusted)
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `volhi:low_adj(<0.8x)` | 211 | 111 | 37 | 5 | -0.22 | -0.14 | 35 (29-41) | ▼ |
-| `volhi:normal_adj(0.8-1.5x)` | 139 | 87 | 29 | 5 | -0.07 | +0.01 | 43 (35-51) |  |
-| `volhi:high_adj(>=1.5x)` | 100 | 76 | 42 | 10 | -0.18 | -0.10 | 37 (28-47) |  |
+| `volhi:low_adj(<0.8x)` | 217 | 116 | 37 | 5 | -0.20 | -0.15 | 36 (30-43) | ▼ |
+| `volhi:normal_adj(0.8-1.5x)` | 141 | 89 | 30 | 5 | -0.07 | -0.01 | 43 (35-52) |  |
+| `volhi:high_adj(>=1.5x)` | 100 | 76 | 42 | 10 | -0.18 | -0.12 | 37 (28-47) |  |
 
 ## Push timing (ET)
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `time:pre_open` | 1159 | 324 | 32 | 4 | -0.05 | +0.02 | 46 (43-49) |  |
-| `time:midday` | 799 | 369 | 32 | 5 | -0.14 | -0.06 | 40 (37-44) | ▼ |
-| `time:open_hour` | 736 | 338 | 32 | 6 | -0.03 | +0.05 | 45 (42-49) |  |
-| `time:after_close` | 128 | 105 | 35 | 5 | -0.17 | -0.09 | 39 (31-48) |  |
-| `time:late_session` | 99 | 80 | 33 | 4 | -0.10 | -0.02 | 45 (36-55) |  |
+| `time:pre_open` | 1239 | 342 | 32 | 4 | -0.03 | +0.02 | 47 (44-50) |  |
+| `time:midday` | 859 | 392 | 31 | 5 | -0.12 | -0.06 | 41 (38-45) | ▼ |
+| `time:open_hour` | 789 | 352 | 31 | 6 | -0.02 | +0.04 | 46 (42-49) |  |
+| `time:after_close` | 135 | 111 | 33 | 5 | -0.13 | -0.07 | 41 (34-50) |  |
+| `time:late_session` | 105 | 86 | 31 | 4 | -0.07 | -0.01 | 48 (38-57) |  |
 
 ## Signal age / run-up since first push
 | Feature | n | tickers | stop% | target% | avg R | R vs base | win% (95% CI) | |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| `age:recurring(2-4d)` | 811 | 221 | 28 | 4 | -0.05 | +0.03 | 45 (42-49) |  |
-| `age:new(1d)` | 704 | 341 | 32 | 5 | -0.07 | +0.01 | 44 (41-48) |  |
-| `runup:<2%` | 653 | 206 | 32 | 4 | -0.09 | -0.01 | 44 (40-48) |  |
-| `runup:2-5%` | 254 | 100 | 28 | 5 | -0.04 | +0.04 | 48 (42-54) |  |
-| `age:stale(5d+)` | 215 | 46 | 53 | 1 | -0.40 | -0.32 | 34 (28-41) | ▼ |
-| `runup:>=5%` | 115 | 43 | 57 | 0 | -0.48 | -0.40 | 29 (21-38) | ▼ |
+| `age:recurring(2-4d)` | 924 | 242 | 28 | 4 | -0.02 | +0.04 | 47 (44-50) |  |
+| `age:new(1d)` | 797 | 370 | 30 | 5 | -0.03 | +0.03 | 47 (43-50) |  |
+| `runup:<2%` | 747 | 226 | 31 | 4 | -0.06 | -0.00 | 45 (42-49) |  |
+| `runup:2-5%` | 273 | 105 | 27 | 5 | -0.01 | +0.05 | 49 (43-55) |  |
+| `age:stale(5d+)` | 215 | 46 | 53 | 1 | -0.40 | -0.34 | 34 (28-41) | ▼ |
+| `runup:>=5%` | 115 | 43 | 57 | 0 | -0.48 | -0.42 | 29 (21-38) | ▼ |
 
 ## Take-profit check (entries with path data)
-- Take-profit touched before the stop: 1249/2000 (62%, 95% CI 60-65%); stop first: 517 (26%)
-- Median best price in window: +3.3% vs entry
+- Take-profit touched before the stop: 1396/2206 (63%, 95% CI 61-65%); stop first: 553 (25%)
+- Median best price in window: +3.4% vs entry
 
 ## Shadow score check (raw strength vs extension-adjusted)
 | Group | n | tickers | stop% | target% | avg R | win% (95% CI) |
 |---|--:|--:|--:|--:|--:|---|
-| All logged picks | 994 | 252 | 26 | 2 | -0.09 | 44 (41-47) |
-| Top third by RAW strength | 331 | 107 | 25 | 3 | -0.01 | 45 (40-51) |
-| Top third by ADJUSTED strength | 331 | 110 | 25 | 3 | -0.00 | 46 (40-51) |
-| Picks with 0 extension flags | 966 | 247 | 25 | 2 | -0.08 | 44 (41-47) |
+| All logged picks | 1200 | 285 | 25 | 3 | -0.03 | 47 (44-49) |
+| Top third by RAW strength | 400 | 124 | 24 | 4 | +0.03 | 48 (43-53) |
+| Top third by ADJUSTED strength | 400 | 123 | 24 | 4 | +0.03 | 48 (43-53) |
+| Picks with 0 extension flags | 1172 | 280 | 24 | 3 | -0.03 | 47 (44-50) |
 | Picks with 1+ extension flags | 28 | 20 | 39 | 0 | -0.29 | 32 (18-51) |
-| Tier STRONG (new) | 966 | 247 | 25 | 2 | -0.08 | 44 (41-47) |
+| Tier STRONG (new) | 1172 | 280 | 24 | 3 | -0.03 | 47 (44-50) |
 | Tier EXTENDED (new) | 28 | 20 | 39 | 0 | -0.29 | 32 (18-51) |
 
 
