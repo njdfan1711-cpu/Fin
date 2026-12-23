@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-23T15:31:02.288607+00:00",
+  "generated_at": "2026-12-23T16:31:00.238307+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 488,
+  "total_trades": 489,
   "win_count": 197,
-  "loss_count": 291,
-  "win_rate_pct": 40.4,
+  "loss_count": 292,
+  "win_rate_pct": 40.3,
   "avg_net_pnl_per_trade": -1.18,
   "avg_win": 6.96,
-  "avg_loss": -6.69,
-  "total_gross_pnl": 60.53,
-  "total_cost": 634.78,
-  "total_net_pnl": -574.25,
-  "total_net_pnl_flat_cost_model": -812.51,
+  "avg_loss": -6.67,
+  "total_gross_pnl": 58.32,
+  "total_cost": 635.27,
+  "total_net_pnl": -576.95,
+  "total_net_pnl_flat_cost_model": -815.7,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 130,
     "stop": 244,
-    "time_stop": 87
+    "time_stop": 88
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 299,
-      "gross_pnl": 95.57,
-      "cost": 154.69,
-      "net_pnl": -59.12,
-      "avg_net_per_trade": -0.2
+      "trades": 300,
+      "gross_pnl": 93.36,
+      "cost": 155.18,
+      "net_pnl": -61.82,
+      "avg_net_per_trade": -0.21
     },
     "wide_gt_0.03pct": {
       "trades": 188,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 417,
-      "gross_pnl": 132.91,
-      "cost": 296.09,
-      "net_pnl": -163.18,
-      "avg_net_per_trade": -0.39
+      "trades": 418,
+      "gross_pnl": 130.7,
+      "cost": 296.58,
+      "net_pnl": -165.88,
+      "avg_net_per_trade": -0.4
     },
     "blocked": {
       "trades": 71,
@@ -71,11 +71,11 @@
       "avg_net_per_trade": -13.57
     },
     "UBER": {
-      "trades": 31,
-      "gross_pnl": -80.91,
-      "cost": 13.84,
-      "net_pnl": -94.75,
-      "avg_net_per_trade": -3.06
+      "trades": 32,
+      "gross_pnl": -83.12,
+      "cost": 14.33,
+      "net_pnl": -97.45,
+      "avg_net_per_trade": -3.05
     },
     "PLTR": {
       "trades": 27,

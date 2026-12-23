@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-23T15:31:02.294091+00:00",
+  "generated_at": "2026-12-23T16:31:00.251505+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 480,
-  "win_count": 217,
+  "total_trades": 481,
+  "win_count": 218,
   "loss_count": 263,
-  "win_rate_pct": 45.2,
-  "avg_net_pnl_per_trade": -1.84,
-  "avg_win": 3.52,
+  "win_rate_pct": 45.3,
+  "avg_net_pnl_per_trade": -1.83,
+  "avg_win": 3.5,
   "avg_loss": -6.25,
-  "total_gross_pnl": -282.57,
-  "total_cost": 599.18,
-  "total_net_pnl": -881.75,
-  "total_net_pnl_flat_cost_model": -1087.67,
+  "total_gross_pnl": -280.94,
+  "total_cost": 599.67,
+  "total_net_pnl": -880.61,
+  "total_net_pnl_flat_cost_model": -1087.02,
   "max_drawdown": -971.32,
   "exit_reason_counts": {
     "stop": 204,
-    "trail_stop": 206,
+    "trail_stop": 207,
     "time_stop": 52
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 296,
-      "gross_pnl": -99.04,
-      "cost": 152.83,
-      "net_pnl": -251.87,
-      "avg_net_per_trade": -0.85
+      "trades": 297,
+      "gross_pnl": -97.41,
+      "cost": 153.32,
+      "net_pnl": -250.73,
+      "avg_net_per_trade": -0.84
     },
     "wide_gt_0.03pct": {
       "trades": 183,
@@ -48,10 +48,10 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 414,
-      "gross_pnl": -150.07,
-      "cost": 294.16,
-      "net_pnl": -444.23,
+      "trades": 415,
+      "gross_pnl": -148.44,
+      "cost": 294.65,
+      "net_pnl": -443.09,
       "avg_net_per_trade": -1.07
     },
     "blocked": {
@@ -85,11 +85,11 @@
       "avg_net_per_trade": -7.17
     },
     "UBER": {
-      "trades": 31,
-      "gross_pnl": -69.91,
-      "cost": 13.84,
-      "net_pnl": -83.75,
-      "avg_net_per_trade": -2.7
+      "trades": 32,
+      "gross_pnl": -68.28,
+      "cost": 14.33,
+      "net_pnl": -82.61,
+      "avg_net_per_trade": -2.58
     },
     "META": {
       "trades": 18,
