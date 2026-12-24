@@ -1,5 +1,5 @@
 # Latest Alerts (1023 qualifying tickers)
-_Run: 2026-12-24_1408 ET_
+_Run: 2026-12-24_1437 ET_
 _Scoring: flag-free names first, then signal count, then strength (minus 0.50 per extension flag); relative tiers_
 _Points: each finding's contribution to its category score -- the strongest counts in full, the next x0.6, then x0.36, and so on. A ticker's strength is the sum of its categories. Context news, cautions and sharp-drop labels are not scored; only extension flags change the ranking (see Score breakdown)._
 
@@ -98,7 +98,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 256.3% YoY; EPS growth 878.8% YoY; Quality checklist passed (D/E 0.04, Current ratio 3.31, ROE 91.8%, Net margin 63.8%)
 - **Technical**: Outperforming S&P 500 by 22.8pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 256.3% YoY {+1.00} ;; EPS growth 878.8% YoY {+0.60} ;; Quality checklist passed (D/E 0.04, Current ratio 3.31, ROE 91.8%, Net margin 63.8%) {+0.36} || Technical +1.00 = Outperforming S&P 500 by 22.8pts (20d) {+1.00}
-- **Trade plan**: entry $746.29-$774.09, take-profit $787.99 (+3.7%), stop $676.80, full target $926.97 (~6 sh, ~$500 at risk)
+- **Trade plan**: entry $746.29-$774.09, take-profit $787.98 (+3.7%), stop $676.81, full target $926.95 (~6 sh, ~$500 at risk)
 
 ## 17. Semtech Corporation (SMTC) -- [STRONG] 2 signals, strength 2.95 · 📅 Day 4 (-7.2% since 1st alert)
 - **Fundamentals**: Revenue growth 29.6% YoY; EPS growth 611.4% YoY; Quality checklist passed (D/E 0.89, Current ratio 2.37, ROE 37.5%, Net margin 19.2%)
@@ -1151,8 +1151,8 @@ _Points: each finding's contribution to its category score -- the strongest coun
 
 ## 207. ReTo Eco-Solutions, Inc. - Class A Shares (RETO) -- [MODERATE] 2 signals, strength 2.24
 - **Fundamentals**: Revenue growth 35.2% YoY
-- **Technical**: RSI oversold (10.8); Volume spike (46.8x average)
-- **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.2% YoY {+1.00} || Technical +1.24 = Volume spike (46.8x average) {+1.00} ;; RSI oversold (10.8) {+0.24}
+- **Technical**: RSI oversold (10.8); Volume spike (46.7x average)
+- **Score breakdown**: Fundamentals +1.00 = Revenue growth 35.2% YoY {+1.00} || Technical +1.24 = Volume spike (46.7x average) {+1.00} ;; RSI oversold (10.8) {+0.24}
 - ⚠️ **EARNINGS QUALITY**: Net margin -446.6% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 
 ## 208. Tempus AI, Inc. (TEM) -- [MODERATE] 2 signals, strength 2.24
