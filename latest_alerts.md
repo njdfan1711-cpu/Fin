@@ -1,5 +1,5 @@
 # Latest Alerts (1023 qualifying tickers)
-_Run: 2026-12-24_1608 ET_
+_Run: 2026-12-24_1637 ET_
 _Scoring: flag-free names first, then signal count, then strength (minus 0.50 per extension flag); relative tiers_
 _Points: each finding's contribution to its category score -- the strongest counts in full, the next x0.6, then x0.36, and so on. A ticker's strength is the sum of its categories. Context news, cautions and sharp-drop labels are not scored; only extension flags change the ranking (see Score breakdown)._
 
@@ -31,13 +31,13 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 33.1% YoY; EPS growth 78.5% YoY; Quality checklist passed (D/E 0.36, Current ratio 2.06, ROE 23.2%, Net margin 21.1%)
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 11.3pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 33.1% YoY {+1.00} ;; EPS growth 78.5% YoY {+0.60} ;; Quality checklist passed (D/E 0.36, Current ratio 2.06, ROE 23.2%, Net margin 21.1%) {+0.36} || Technical +1.25 = 20/50-day MA bullish crossover {+0.80} ;; Outperforming S&P 500 by 11.3pts (20d) {+0.45}
-- **Trade plan**: entry $304.77-$310.49, take-profit $313.35 (+1.9%), stop $290.47, full target $341.96 (~16 sh, ~$275 at risk)
+- **Trade plan**: entry $304.77-$310.49, take-profit $313.35 (+1.9%), stop $290.47, full target $341.95 (~16 sh, ~$275 at risk)
 
 ## 6. Carpenter Technology Corporation (CRS) -- [STRONG] 2 signals, strength 3.20
 - **Fundamentals**: Revenue growth 10.2% YoY; EPS growth 38.7% YoY; Quality checklist passed (D/E 0.31, Current ratio 3.81, ROE 26.9%, Net margin 17.9%)
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 23.6pts (20d)
 - **Score breakdown**: Fundamentals +1.72 = EPS growth 38.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.31, Current ratio 3.81, ROE 26.9%, Net margin 17.9%) {+0.60} ;; Revenue growth 10.2% YoY {+0.12} || Technical +1.48 = Outperforming S&P 500 by 23.6pts (20d) {+1.00} ;; 20/50-day MA bullish crossover {+0.48}
-- **Trade plan**: entry $325.97-$332.61, take-profit $335.94 (+2.0%), stop $309.34, full target $369.19 (~15 sh, ~$299 at risk)
+- **Trade plan**: entry $325.97-$332.61, take-profit $335.93 (+2.0%), stop $309.38, full target $369.10 (~15 sh, ~$299 at risk)
 
 ## 7. TORM plc (TRMD) -- [STRONG] 2 signals, strength 3.10
 - **Fundamentals**: Revenue growth 48.3% YoY; EPS growth 167.5% YoY; Quality checklist passed (D/E 0.46, ROE 31.3%, Net margin 39.0%)
@@ -49,7 +49,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 139.9% YoY; Quality checklist passed (D/E 0.42, Current ratio 1.53, ROE 20.0%, Net margin 17.2%)
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 34.8pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 139.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.42, Current ratio 1.53, ROE 20.0%, Net margin 17.2%) {+0.60} || Technical +1.48 = Outperforming S&P 500 by 34.8pts (20d) {+1.00} ;; 20/50-day MA bullish crossover {+0.48}
-- **Trade plan**: entry $8.39-$8.61, take-profit $8.73 (+2.7%), stop $7.82, full target $9.87 (~588 sh, ~$402 at risk)
+- **Trade plan**: entry $8.39-$8.61, take-profit $8.73 (+2.7%), stop $7.82, full target $9.87 (~588 sh, ~$401 at risk)
 
 ## 9. PACS Group, Inc. (PACS) -- [STRONG] 2 signals, strength 3.04 · ↩ Back (was Day 4)
 - **Fundamentals**: Revenue growth 45.1% YoY; EPS growth 115.9% YoY
@@ -216,7 +216,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 13.3% YoY; EPS growth 31.5% YoY; Quality checklist passed (D/E 0.00, Current ratio 4.26, Net margin 17.8%); Analyst sentiment improving: 16 buy/strongBuy vs. 15 last month
 - **Technical**: 20/50-day MA bullish crossover; Outperforming S&P 500 by 7.5pts (20d)
 - **Score breakdown**: Fundamentals +1.65 = EPS growth 31.5% YoY {+1.00} ;; Quality checklist passed (D/E 0.00, Current ratio 4.26, Net margin 17.8%) {+0.45} ;; Revenue growth 13.3% YoY {+0.16} ;; Analyst sentiment improving: 16 buy/strongBuy vs. 15 last month {+0.04} || Technical +1.10 = 20/50-day MA bullish crossover {+0.80} ;; Outperforming S&P 500 by 7.5pts (20d) {+0.30}
-- **Trade plan**: entry $79.67-$80.69, take-profit $81.19 (+1.3%), stop $77.15, full target $86.24 (~62 sh, ~$188 at risk)
+- **Trade plan**: entry $79.69-$80.67, take-profit $81.17 (+1.2%), stop $77.23, full target $86.09 (~62 sh, ~$183 at risk)
 
 ## 36. Centerra Gold Inc. (CGAU) -- [STRONG] 2 signals, strength 2.75
 - **Fundamentals**: Revenue growth 42.3% YoY; EPS growth 31.4% YoY; Quality checklist passed (D/E 0.01, Current ratio 2.39, ROE 20.3%, Net margin 23.7%)
@@ -234,7 +234,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 48.0% YoY; EPS growth 14.0% YoY; Quality checklist passed (D/E 0.42, Current ratio 1.63, ROE 17.4%, Net margin 12.8%); Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month
 - **Technical**: Outperforming S&P 500 by 13.6pts (20d)
 - **Score breakdown**: Fundamentals +1.83 = Revenue growth 48.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.42, Current ratio 1.63, ROE 17.4%, Net margin 12.8%) {+0.60} ;; EPS growth 14.0% YoY {+0.17} ;; Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month {+0.06} || Technical +0.91 = Outperforming S&P 500 by 13.6pts (20d) {+0.91}
-- **Trade plan**: entry $120.31-$122.81, take-profit $124.06 (+2.1%), stop $114.06, full target $136.56 (~41 sh, ~$307 at risk)
+- **Trade plan**: entry $120.31-$122.81, take-profit $124.05 (+2.1%), stop $114.08, full target $136.51 (~41 sh, ~$307 at risk)
 
 ## 39. Slide Insurance Holdings, Inc. (SLDE) -- [STRONG] 2 signals, strength 2.74 · ↩ Back (was Day 3)
 - **Fundamentals**: Revenue growth 41.8% YoY; EPS growth 63.6% YoY; Quality checklist passed (D/E 0.03, ROE 49.4%, Net margin 39.3%)
@@ -365,7 +365,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **EARNINGS QUALITY**: Net margin -14.5% -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - ⚠️ **CAUTION**: up +1.1% today (0.2 ATR), +19.3% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($141.25).
 - **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $140.74-$144.90, take-profit $146.99 (+2.9%), stop $130.32, full target $167.81 (~35 sh, ~$437 at risk)
+- **Trade plan**: entry $140.74-$144.90, take-profit $146.98 (+2.9%), stop $130.33, full target $167.80 (~35 sh, ~$437 at risk)
 
 ## 58. Tutor Perini Corporation (TPC) -- [EXTENDED] 2 signals, strength 2.24 (raw 2.74, 1 extension flag) · 📅 Day 4 (+0.1% since 1st alert)
 - **Fundamentals**: Revenue growth 22.6% YoY; EPS growth 472.1% YoY
@@ -382,13 +382,13 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.67 = EPS growth 135.9% YoY {+1.00} ;; Quality checklist passed (D/E 0.28, ROE 21.7%, Net margin 14.8%) {+0.45} ;; Revenue growth 18.7% YoY {+0.22} || Technical +1.06 = MACD bullish crossover {+0.70} ;; Price above rising 50/200-day MAs {+0.36}
 - ⚠️ **CAUTION**: up +2.2% today (0.7 ATR), +8.1% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($25.83).
 - **Extension flags**: chase risk (big move today)
-- **Trade plan**: entry $26.20-$26.62, take-profit $26.82 (+1.6%), stop $25.16, full target $28.90 (~189 sh, ~$235 at risk)
+- **Trade plan**: entry $26.20-$26.62, take-profit $26.82 (+1.6%), stop $25.17, full target $28.90 (~189 sh, ~$235 at risk)
 
 ## 60. Ralliant Corporation (RAL) -- [EXTENDED] 2 signals, strength 2.14 (raw 2.64, 1 extension flag)
 - **Fundamentals**: EPS growth 117.5% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 21.2pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 117.5% YoY {+1.00} || Technical +1.64 = Outperforming S&P 500 by 21.2pts (20d) {+1.00} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Price above rising 50/200-day MAs {+0.22}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.2x average) -- unconfirmed breakout
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.5x average) -- unconfirmed breakout
 - ⚠️ **EARNINGS QUALITY**: Net margin -52.1% despite 117.5% adjusted EPS growth -- Finnhub's growth figures are non-GAAP and can exclude one-time charges (impairments, write-downs); verify against the actual filing
 - ⚠️ **CAUTION**: up +0.1% today (0.0 ATR), +8.1% over ~5 days. The entry zone is built off today's price, so it has moved up with the run -- consider waiting for a pullback toward the prior close ($80.55).
 - **Extension flags**: chase risk (big move today)
@@ -1176,7 +1176,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: EPS growth 43.0% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 7.2pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.00 = EPS growth 43.0% YoY {+1.00} || Technical +1.23 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 7.2pts (20d) {+0.17}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.3x average) -- unconfirmed breakout
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.4x average) -- unconfirmed breakout
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
 ## 212. BrightSpring Health Services, Inc. (BTSG) -- [MODERATE] 2 signals, strength 2.22
@@ -2285,7 +2285,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Quality checklist passed (D/E 0.74, Current ratio 1.89, Net margin 14.9%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 2.7pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.75 = Quality checklist passed (D/E 0.74, Current ratio 1.89, Net margin 14.9%) {+0.75} || Technical +1.12 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 2.7pts (20d) {+0.06}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.2x average) -- unconfirmed breakout
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.3x average) -- unconfirmed breakout
 
 ## 421. Kearny Financial (KRNY) -- [WATCH] 2 signals, strength 1.87
 - **Fundamentals**: Revenue growth 33.0% YoY; EPS growth 23.7% YoY
@@ -3523,7 +3523,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 11.4% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.8pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +0.38 = Revenue growth 11.4% YoY {+0.38} || Technical +1.10 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 1.8pts (20d) {+0.04}
-- ⚠️ **CAUTION**: New 52-week high but on light volume (0.2x average) -- unconfirmed breakout
+- ⚠️ **CAUTION**: New 52-week high but on light volume (0.3x average) -- unconfirmed breakout
 
 ## 657. Commercial Metals Company (CMC) -- [WATCH] 2 signals, strength 1.48
 - **Fundamentals**: Revenue growth 20.5% YoY; EPS growth 712.4% YoY
@@ -4995,7 +4995,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Fundamentals**: Revenue growth 21.5% YoY; EPS growth 246.2% YoY; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.5pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.50 = EPS growth 246.2% YoY {+1.00} ;; Revenue growth 21.5% YoY {+0.43} ;; Analyst sentiment improving: 19 buy/strongBuy vs. 18 last month {+0.07} || Technical +1.21 = New ALL-TIME high -- no overhead resistance from prior sellers {+0.70} ;; Price above rising 50/200-day MAs {+0.36} ;; Outperforming S&P 500 by 6.5pts (20d) {+0.15}
-- ⚠️ **CAUTION**: RSI overbought (77.0) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.3x average) -- unconfirmed breakout
+- ⚠️ **CAUTION**: RSI overbought (77.0) -- pullback risk, not a buy signal; New 52-week high but on light volume (0.4x average) -- unconfirmed breakout
 - **Extension flags**: RSI overbought
 
 ## 929. Harmony Biosciences Holdings, Inc. (HRMY) -- [EXTENDED] 2 signals, strength 2.15 (raw 2.65, 1 extension flag)
