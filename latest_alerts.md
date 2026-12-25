@@ -1,5 +1,5 @@
 # Latest Alerts (1018 qualifying tickers)
-_Run: 2026-12-25_0907 ET_
+_Run: 2026-12-25_0937 ET_
 _Scoring: flag-free names first, then signal count, then strength (minus 0.50 per extension flag); relative tiers_
 _Points: each finding's contribution to its category score -- the strongest counts in full, the next x0.6, then x0.36, and so on. A ticker's strength is the sum of its categories. Context news, cautions and sharp-drop labels are not scored; only extension flags change the ranking (see Score breakdown)._
 
@@ -223,7 +223,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.83 = Revenue growth 48.0% YoY {+1.00} ;; Quality checklist passed (D/E 0.42, Current ratio 1.63, ROE 17.4%, Net margin 12.8%) {+0.60} ;; EPS growth 14.0% YoY {+0.17} ;; Analyst sentiment improving: 23 buy/strongBuy vs. 21 last month {+0.06} || Technical +0.91 = Outperforming S&P 500 by 13.6pts (20d) {+0.91}
 - **Trade plan**: entry $120.31-$122.81, take-profit $124.06 (+2.1%), stop $114.06, full target $136.56 (~41 sh, ~$307 at risk)
 
-## 37. Slide Insurance Holdings, Inc. (SLDE) -- [STRONG] 2 signals, strength 2.74 · ↩ Back (was Day 3)
+## 37. Slide Insurance Holdings, Inc. (SLDE) -- [STRONG] 2 signals, strength 2.74
 - **Fundamentals**: Revenue growth 41.8% YoY; EPS growth 63.6% YoY; Quality checklist passed (D/E 0.03, ROE 49.4%, Net margin 39.3%)
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 6.7pts (20d)
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 41.8% YoY {+1.00} ;; EPS growth 63.6% YoY {+0.60} ;; Quality checklist passed (D/E 0.03, ROE 49.4%, Net margin 39.3%) {+0.27} || Technical +0.87 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 6.7pts (20d) {+0.27}
@@ -303,7 +303,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.84 = EPS growth 40.7% YoY {+1.00} ;; Quality checklist passed (D/E 0.86, Current ratio 4.35, ROE 40.5%, Net margin 34.2%) {+0.60} ;; Revenue growth 20.3% YoY {+0.24} || Technical +0.80 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 5.1pts (20d) {+0.20}
 - **Trade plan**: entry $290.79-$296.59, take-profit $299.48 (+2.0%), stop $276.31, full target $328.44 (~17 sh, ~$295 at risk)
 
-## 50. CMB.TECH NV (CMBT) -- [EXTENDED] 2 signals, strength 2.81 (raw 3.31, 1 extension flag) · ↩ Back (was Day 4)
+## 50. CMB.TECH NV (CMBT) -- [EXTENDED] 2 signals, strength 2.81 (raw 3.31, 1 extension flag) · ↩ Back (was Day 3)
 - **Fundamentals**: Revenue growth 82.4% YoY; EPS growth 252.3% YoY; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 16.3pts (20d); New ALL-TIME high -- no overhead resistance from prior sellers
 - **Score breakdown**: Fundamentals +1.67 = Revenue growth 82.4% YoY {+1.00} ;; EPS growth 252.3% YoY {+0.60} ;; Analyst sentiment improving: 9 buy/strongBuy vs. 8 last month {+0.07} || Technical +1.64 = Outperforming S&P 500 by 16.3pts (20d) {+1.00} ;; New ALL-TIME high -- no overhead resistance from prior sellers {+0.42} ;; Price above rising 50/200-day MAs {+0.22}
@@ -692,7 +692,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 87.2% YoY {+1.00} ;; EPS growth 81.6% YoY {+0.60} ;; Quality checklist passed (D/E 0.45, ROE 57.9%, Net margin 72.8%) {+0.27} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 
-## 118. Appian Corporation (APPN) -- [MODERATE] 2 signals, strength 2.46 · ↩ Back (was Day 4)
+## 118. Appian Corporation (APPN) -- [MODERATE] 2 signals, strength 2.46 · ↩ Back (was Day 3)
 - **Fundamentals**: Revenue growth 22.0% YoY; EPS growth 61.8% YoY; Analyst sentiment improving: 7 buy/strongBuy vs. 1 last month
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.86 = EPS growth 61.8% YoY {+1.00} ;; Analyst sentiment improving: 7 buy/strongBuy vs. 1 last month {+0.60} ;; Revenue growth 22.0% YoY {+0.26} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
