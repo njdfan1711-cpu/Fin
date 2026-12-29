@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-29T14:31:23.443968+00:00",
+  "generated_at": "2026-12-29T15:31:13.939264+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 496,
-  "win_count": 199,
+  "total_trades": 497,
+  "win_count": 200,
   "loss_count": 297,
-  "win_rate_pct": 40.1,
-  "avg_net_pnl_per_trade": -1.21,
-  "avg_win": 6.9,
+  "win_rate_pct": 40.2,
+  "avg_net_pnl_per_trade": -1.2,
+  "avg_win": 6.89,
   "avg_loss": -6.65,
-  "total_gross_pnl": 39.68,
-  "total_cost": 640.75,
-  "total_net_pnl": -601.07,
-  "total_net_pnl_flat_cost_model": -839.8,
+  "total_gross_pnl": 44.09,
+  "total_cost": 641.02,
+  "total_net_pnl": -596.93,
+  "total_net_pnl_flat_cost_model": -835.81,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 130,
     "stop": 247,
-    "time_stop": 91
+    "time_stop": 92
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 304,
-      "gross_pnl": 85.88,
-      "cost": 157.41,
-      "net_pnl": -71.53,
-      "avg_net_per_trade": -0.24
+      "trades": 305,
+      "gross_pnl": 90.29,
+      "cost": 157.68,
+      "net_pnl": -67.39,
+      "avg_net_per_trade": -0.22
     },
     "wide_gt_0.03pct": {
       "trades": 191,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 425,
-      "gross_pnl": 112.06,
-      "cost": 302.06,
-      "net_pnl": -190.0,
-      "avg_net_per_trade": -0.45
+      "trades": 426,
+      "gross_pnl": 116.47,
+      "cost": 302.33,
+      "net_pnl": -185.86,
+      "avg_net_per_trade": -0.44
     },
     "blocked": {
       "trades": 71,
@@ -232,11 +232,11 @@
       "avg_net_per_trade": 1.4
     },
     "NVDA": {
-      "trades": 23,
-      "gross_pnl": 20.21,
-      "cost": 5.97,
-      "net_pnl": 14.24,
-      "avg_net_per_trade": 0.62
+      "trades": 24,
+      "gross_pnl": 24.62,
+      "cost": 6.24,
+      "net_pnl": 18.38,
+      "avg_net_per_trade": 0.77
     },
     "TSLA": {
       "trades": 31,
