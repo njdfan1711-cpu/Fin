@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-30T19:31:18.684825+00:00",
+  "generated_at": "2026-12-30T20:31:23.151232+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 499,
+  "total_trades": 500,
   "win_count": 200,
-  "loss_count": 299,
-  "win_rate_pct": 40.1,
-  "avg_net_pnl_per_trade": -1.21,
+  "loss_count": 300,
+  "win_rate_pct": 40.0,
+  "avg_net_pnl_per_trade": -1.22,
   "avg_win": 6.89,
   "avg_loss": -6.63,
-  "total_gross_pnl": 36.8,
-  "total_cost": 641.99,
-  "total_net_pnl": -605.19,
-  "total_net_pnl_flat_cost_model": -845.04,
+  "total_gross_pnl": 30.9,
+  "total_cost": 642.46,
+  "total_net_pnl": -611.56,
+  "total_net_pnl_flat_cost_model": -851.88,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 130,
-    "stop": 248,
+    "stop": 249,
     "time_stop": 93
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 307,
-      "gross_pnl": 83.0,
-      "cost": 158.65,
-      "net_pnl": -75.65,
-      "avg_net_per_trade": -0.25
+      "trades": 308,
+      "gross_pnl": 77.1,
+      "cost": 159.12,
+      "net_pnl": -82.02,
+      "avg_net_per_trade": -0.27
     },
     "wide_gt_0.03pct": {
       "trades": 191,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 428,
-      "gross_pnl": 109.18,
-      "cost": 303.3,
-      "net_pnl": -194.12,
-      "avg_net_per_trade": -0.45
+      "trades": 429,
+      "gross_pnl": 103.28,
+      "cost": 303.77,
+      "net_pnl": -200.49,
+      "avg_net_per_trade": -0.47
     },
     "blocked": {
       "trades": 71,
@@ -253,11 +253,11 @@
       "avg_net_per_trade": 1.47
     },
     "NFLX": {
-      "trades": 25,
-      "gross_pnl": 51.46,
-      "cost": 11.57,
-      "net_pnl": 39.89,
-      "avg_net_per_trade": 1.6
+      "trades": 26,
+      "gross_pnl": 45.56,
+      "cost": 12.04,
+      "net_pnl": 33.52,
+      "avg_net_per_trade": 1.29
     },
     "INTC": {
       "trades": 30,
