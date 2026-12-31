@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T20:31:23.151232+00:00",
+  "generated_at": "2026-12-31T14:31:00.151879+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 500,
-  "win_count": 200,
+  "total_trades": 501,
+  "win_count": 201,
   "loss_count": 300,
-  "win_rate_pct": 40.0,
-  "avg_net_pnl_per_trade": -1.22,
-  "avg_win": 6.89,
+  "win_rate_pct": 40.1,
+  "avg_net_pnl_per_trade": -1.2,
+  "avg_win": 6.9,
   "avg_loss": -6.63,
-  "total_gross_pnl": 30.9,
-  "total_cost": 642.46,
-  "total_net_pnl": -611.56,
-  "total_net_pnl_flat_cost_model": -851.88,
+  "total_gross_pnl": 41.32,
+  "total_cost": 643.66,
+  "total_net_pnl": -602.34,
+  "total_net_pnl_flat_cost_model": -841.74,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 130,
+    "target": 131,
     "stop": 249,
     "time_stop": 93
   },
@@ -30,11 +30,11 @@
       "avg_net_per_trade": -0.27
     },
     "wide_gt_0.03pct": {
-      "trades": 191,
-      "gross_pnl": -52.02,
-      "cost": 481.4,
-      "net_pnl": -533.42,
-      "avg_net_per_trade": -2.79
+      "trades": 192,
+      "gross_pnl": -41.6,
+      "cost": 482.61,
+      "net_pnl": -524.21,
+      "avg_net_per_trade": -2.73
     },
     "no_spread_data": {
       "trades": 1,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 429,
-      "gross_pnl": 103.28,
-      "cost": 303.77,
-      "net_pnl": -200.49,
-      "avg_net_per_trade": -0.47
+      "trades": 430,
+      "gross_pnl": 113.7,
+      "cost": 304.97,
+      "net_pnl": -191.27,
+      "avg_net_per_trade": -0.44
     },
     "blocked": {
       "trades": 71,
@@ -84,13 +84,6 @@
       "net_pnl": -66.14,
       "avg_net_per_trade": -2.65
     },
-    "PLTR": {
-      "trades": 27,
-      "gross_pnl": -29.58,
-      "cost": 31.71,
-      "net_pnl": -61.29,
-      "avg_net_per_trade": -2.27
-    },
     "BAC": {
       "trades": 17,
       "gross_pnl": -48.34,
@@ -104,6 +97,13 @@
       "cost": 14.96,
       "net_pnl": -54.44,
       "avg_net_per_trade": -2.87
+    },
+    "PLTR": {
+      "trades": 28,
+      "gross_pnl": -19.16,
+      "cost": 32.92,
+      "net_pnl": -52.08,
+      "avg_net_per_trade": -1.86
     },
     "SNAP": {
       "trades": 13,
