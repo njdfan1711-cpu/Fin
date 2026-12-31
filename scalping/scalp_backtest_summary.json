@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-31T14:31:00.151879+00:00",
+  "generated_at": "2026-12-31T15:31:16.404159+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 501,
+  "total_trades": 503,
   "win_count": 201,
-  "loss_count": 300,
-  "win_rate_pct": 40.1,
-  "avg_net_pnl_per_trade": -1.2,
+  "loss_count": 302,
+  "win_rate_pct": 40.0,
+  "avg_net_pnl_per_trade": -1.22,
   "avg_win": 6.9,
   "avg_loss": -6.63,
-  "total_gross_pnl": 41.32,
-  "total_cost": 643.66,
-  "total_net_pnl": -602.34,
-  "total_net_pnl_flat_cost_model": -841.74,
+  "total_gross_pnl": 29.84,
+  "total_cost": 644.64,
+  "total_net_pnl": -614.8,
+  "total_net_pnl_flat_cost_model": -854.4,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 131,
-    "stop": 249,
+    "stop": 251,
     "time_stop": 93
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 308,
-      "gross_pnl": 77.1,
-      "cost": 159.12,
-      "net_pnl": -82.02,
-      "avg_net_per_trade": -0.27
+      "trades": 310,
+      "gross_pnl": 65.62,
+      "cost": 160.09,
+      "net_pnl": -94.47,
+      "avg_net_per_trade": -0.3
     },
     "wide_gt_0.03pct": {
       "trades": 192,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 430,
-      "gross_pnl": 113.7,
-      "cost": 304.97,
-      "net_pnl": -191.27,
-      "avg_net_per_trade": -0.44
+      "trades": 432,
+      "gross_pnl": 102.22,
+      "cost": 305.95,
+      "net_pnl": -203.73,
+      "avg_net_per_trade": -0.47
     },
     "blocked": {
       "trades": 71,
@@ -120,11 +120,11 @@
       "avg_net_per_trade": -5.65
     },
     "MSFT": {
-      "trades": 12,
-      "gross_pnl": -19.77,
-      "cost": 4.86,
-      "net_pnl": -24.63,
-      "avg_net_per_trade": -2.05
+      "trades": 13,
+      "gross_pnl": -25.29,
+      "cost": 5.27,
+      "net_pnl": -30.56,
+      "avg_net_per_trade": -2.35
     },
     "GOOGL": {
       "trades": 14,
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 1.29
     },
     "INTC": {
-      "trades": 30,
-      "gross_pnl": 69.29,
-      "cost": 16.75,
-      "net_pnl": 52.54,
-      "avg_net_per_trade": 1.75
+      "trades": 31,
+      "gross_pnl": 63.33,
+      "cost": 17.31,
+      "net_pnl": 46.02,
+      "avg_net_per_trade": 1.48
     },
     "QQQ": {
       "trades": 16,
