@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-31T19:31:13.077215+00:00",
+  "generated_at": "2026-12-31T20:30:52.885761+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 507,
-  "win_count": 201,
+  "total_trades": 508,
+  "win_count": 202,
   "loss_count": 306,
-  "win_rate_pct": 39.6,
-  "avg_net_pnl_per_trade": -1.26,
-  "avg_win": 6.9,
+  "win_rate_pct": 39.8,
+  "avg_net_pnl_per_trade": -1.25,
+  "avg_win": 6.88,
   "avg_loss": -6.61,
-  "total_gross_pnl": 9.82,
-  "total_cost": 646.26,
-  "total_net_pnl": -636.44,
-  "total_net_pnl_flat_cost_model": -876.16,
+  "total_gross_pnl": 14.16,
+  "total_cost": 647.72,
+  "total_net_pnl": -633.56,
+  "total_net_pnl_flat_cost_model": -871.94,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
     "target": 131,
     "stop": 254,
-    "time_stop": 93
+    "time_stop": 94
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
@@ -30,11 +30,11 @@
       "avg_net_per_trade": -0.37
     },
     "wide_gt_0.03pct": {
-      "trades": 192,
-      "gross_pnl": -41.6,
-      "cost": 482.61,
-      "net_pnl": -524.21,
-      "avg_net_per_trade": -2.73
+      "trades": 193,
+      "gross_pnl": -37.26,
+      "cost": 484.07,
+      "net_pnl": -521.33,
+      "avg_net_per_trade": -2.7
     },
     "no_spread_data": {
       "trades": 1,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 436,
-      "gross_pnl": 82.2,
-      "cost": 307.56,
-      "net_pnl": -225.36,
-      "avg_net_per_trade": -0.52
+      "trades": 437,
+      "gross_pnl": 86.54,
+      "cost": 309.02,
+      "net_pnl": -222.48,
+      "avg_net_per_trade": -0.51
     },
     "blocked": {
       "trades": 71,
@@ -203,13 +203,6 @@
       "net_pnl": -1.14,
       "avg_net_per_trade": -0.1
     },
-    "AMD": {
-      "trades": 25,
-      "gross_pnl": 38.3,
-      "cost": 35.59,
-      "net_pnl": 2.71,
-      "avg_net_per_trade": 0.11
-    },
     "WBD": {
       "trades": 1,
       "gross_pnl": 5.82,
@@ -223,6 +216,13 @@
       "cost": 0.4,
       "net_pnl": 4.23,
       "avg_net_per_trade": 0.7
+    },
+    "AMD": {
+      "trades": 26,
+      "gross_pnl": 42.64,
+      "cost": 37.05,
+      "net_pnl": 5.59,
+      "avg_net_per_trade": 0.22
     },
     "AAPL": {
       "trades": 10,
