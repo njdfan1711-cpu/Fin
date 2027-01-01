@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-31T20:30:52.885761+00:00",
+  "generated_at": "2027-01-01T14:31:10.092679+00:00",
   "cost_model": "measured median spread per symbol x1.0 (flat 2.0c fallback)",
   "symbols_without_spread_data": [
     "WBD"
   ],
-  "total_trades": 508,
-  "win_count": 202,
-  "loss_count": 306,
-  "win_rate_pct": 39.8,
-  "avg_net_pnl_per_trade": -1.25,
-  "avg_win": 6.88,
-  "avg_loss": -6.61,
-  "total_gross_pnl": 14.16,
-  "total_cost": 647.72,
-  "total_net_pnl": -633.56,
-  "total_net_pnl_flat_cost_model": -871.94,
+  "total_trades": 514,
+  "win_count": 206,
+  "loss_count": 308,
+  "win_rate_pct": 40.1,
+  "avg_net_pnl_per_trade": -1.2,
+  "avg_win": 6.86,
+  "avg_loss": -6.6,
+  "total_gross_pnl": 34.52,
+  "total_cost": 653.57,
+  "total_net_pnl": -619.05,
+  "total_net_pnl_flat_cost_model": -856.68,
   "max_drawdown": -698.88,
   "exit_reason_counts": {
-    "target": 131,
-    "stop": 254,
-    "time_stop": 94
+    "target": 133,
+    "stop": 255,
+    "time_stop": 96
   },
   "by_spread_tier": {
     "tight_le_0.03pct": {
-      "trades": 314,
-      "gross_pnl": 45.6,
-      "cost": 161.71,
-      "net_pnl": -116.11,
-      "avg_net_per_trade": -0.37
+      "trades": 317,
+      "gross_pnl": 65.67,
+      "cost": 163.71,
+      "net_pnl": -98.04,
+      "avg_net_per_trade": -0.31
     },
     "wide_gt_0.03pct": {
-      "trades": 193,
-      "gross_pnl": -37.26,
-      "cost": 484.07,
-      "net_pnl": -521.33,
-      "avg_net_per_trade": -2.7
+      "trades": 196,
+      "gross_pnl": -36.97,
+      "cost": 487.91,
+      "net_pnl": -524.88,
+      "avg_net_per_trade": -2.68
     },
     "no_spread_data": {
       "trades": 1,
@@ -48,11 +48,11 @@
     "enabled": true,
     "max_spread_pct": 0.0525,
     "passing": {
-      "trades": 437,
-      "gross_pnl": 86.54,
-      "cost": 309.02,
-      "net_pnl": -222.48,
-      "avg_net_per_trade": -0.51
+      "trades": 443,
+      "gross_pnl": 106.9,
+      "cost": 314.87,
+      "net_pnl": -207.97,
+      "avg_net_per_trade": -0.47
     },
     "blocked": {
       "trades": 71,
@@ -99,11 +99,11 @@
       "avg_net_per_trade": -2.87
     },
     "PLTR": {
-      "trades": 28,
-      "gross_pnl": -19.16,
-      "cost": 32.92,
-      "net_pnl": -52.08,
-      "avg_net_per_trade": -1.86
+      "trades": 29,
+      "gross_pnl": -15.38,
+      "cost": 34.11,
+      "net_pnl": -49.49,
+      "avg_net_per_trade": -1.71
     },
     "SNAP": {
       "trades": 13,
@@ -134,11 +134,11 @@
       "avg_net_per_trade": -1.56
     },
     "HOOD": {
-      "trades": 25,
-      "gross_pnl": 8.05,
-      "cost": 29.71,
-      "net_pnl": -21.66,
-      "avg_net_per_trade": -0.87
+      "trades": 26,
+      "gross_pnl": 10.15,
+      "cost": 30.9,
+      "net_pnl": -20.75,
+      "avg_net_per_trade": -0.8
     },
     "F": {
       "trades": 5,
@@ -146,13 +146,6 @@
       "cost": 12.32,
       "net_pnl": -20.66,
       "avg_net_per_trade": -4.13
-    },
-    "SMCI": {
-      "trades": 17,
-      "gross_pnl": 1.73,
-      "cost": 17.24,
-      "net_pnl": -15.51,
-      "avg_net_per_trade": -0.91
     },
     "AMZN": {
       "trades": 14,
@@ -182,6 +175,13 @@
       "net_pnl": -6.46,
       "avg_net_per_trade": -0.72
     },
+    "SMCI": {
+      "trades": 18,
+      "gross_pnl": 12.23,
+      "cost": 18.41,
+      "net_pnl": -6.18,
+      "avg_net_per_trade": -0.34
+    },
     "XOM": {
       "trades": 10,
       "gross_pnl": 4.7,
@@ -195,6 +195,13 @@
       "cost": 11.47,
       "net_pnl": -3.31,
       "avg_net_per_trade": -0.19
+    },
+    "AMD": {
+      "trades": 27,
+      "gross_pnl": 37.05,
+      "cost": 38.51,
+      "net_pnl": -1.46,
+      "avg_net_per_trade": -0.05
     },
     "JPM": {
       "trades": 11,
@@ -217,13 +224,6 @@
       "net_pnl": 4.23,
       "avg_net_per_trade": 0.7
     },
-    "AMD": {
-      "trades": 26,
-      "gross_pnl": 42.64,
-      "cost": 37.05,
-      "net_pnl": 5.59,
-      "avg_net_per_trade": 0.22
-    },
     "AAPL": {
       "trades": 10,
       "gross_pnl": 12.69,
@@ -231,19 +231,19 @@
       "net_pnl": 9.4,
       "avg_net_per_trade": 0.94
     },
-    "NVDA": {
-      "trades": 25,
-      "gross_pnl": 18.87,
-      "cost": 6.5,
-      "net_pnl": 12.37,
-      "avg_net_per_trade": 0.49
-    },
     "TSLA": {
       "trades": 32,
       "gross_pnl": 37.28,
       "cost": 17.42,
       "net_pnl": 19.86,
       "avg_net_per_trade": 0.62
+    },
+    "NVDA": {
+      "trades": 26,
+      "gross_pnl": 29.25,
+      "cost": 6.77,
+      "net_pnl": 22.48,
+      "avg_net_per_trade": 0.86
     },
     "T": {
       "trades": 19,
@@ -260,11 +260,11 @@
       "avg_net_per_trade": 1.29
     },
     "INTC": {
-      "trades": 31,
-      "gross_pnl": 63.33,
-      "cost": 17.31,
-      "net_pnl": 46.02,
-      "avg_net_per_trade": 1.48
+      "trades": 32,
+      "gross_pnl": 62.52,
+      "cost": 17.87,
+      "net_pnl": 44.65,
+      "avg_net_per_trade": 1.4
     },
     "QQQ": {
       "trades": 16,
