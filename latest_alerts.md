@@ -1,5 +1,5 @@
 # Latest Alerts (749 qualifying tickers)
-_Run: 2027-01-01_1137 ET_
+_Run: 2027-01-01_1208 ET_
 _Scoring: flag-free names first, then signal count, then strength (minus 0.50 per extension flag); relative tiers_
 _Points: each finding's contribution to its category score -- the strongest counts in full, the next x0.6, then x0.36, and so on. A ticker's strength is the sum of its categories. Context news, cautions and sharp-drop labels are not scored; only extension flags change the ranking (see Score breakdown)._
 
@@ -636,6 +636,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 ## 93. Popular, Inc. (BPOP) -- [MODERATE] 2 signals, strength 2.27
 - **Fundamentals**: Revenue growth 34.9% YoY; EPS growth 37.2% YoY; Quality checklist passed (D/E 0.21, ROE 15.9%, Net margin 25.2%)
 - **Technical**: RSI oversold (25.6)
+- **News (context, not scored)**: [MarketWatch Top Stories] The year’s most popular Moneyist letter came from a Walmart worker in his 70s
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 34.9% YoY {+1.00} ;; EPS growth 37.2% YoY {+0.60} ;; Quality checklist passed (D/E 0.21, ROE 15.9%, Net margin 25.2%) {+0.27} || Technical +0.40 = RSI oversold (25.6) {+0.40}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
