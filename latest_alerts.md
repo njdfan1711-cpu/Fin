@@ -1,5 +1,5 @@
 # Latest Alerts (749 qualifying tickers)
-_Run: 2027-01-01_0909 ET_
+_Run: 2027-01-01_0938 ET_
 _Scoring: flag-free names first, then signal count, then strength (minus 0.50 per extension flag); relative tiers_
 _Points: each finding's contribution to its category score -- the strongest counts in full, the next x0.6, then x0.36, and so on. A ticker's strength is the sum of its categories. Context news, cautions and sharp-drop labels are not scored; only extension flags change the ranking (see Score breakdown)._
 
@@ -524,7 +524,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.74 = EPS growth 113.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.23, Current ratio 1.72, ROE 35.4%, Net margin 15.7%) {+0.60} ;; Revenue growth 11.3% YoY {+0.14} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 0.1pts (20d) {+0.00}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 75. QuinStreet, Inc. (QNST) -- [MODERATE] 2 signals, strength 2.34 · ↩ Back (was Day 3)
+## 75. QuinStreet, Inc. (QNST) -- [MODERATE] 2 signals, strength 2.34
 - **Fundamentals**: Revenue growth 29.5% YoY; EPS growth 795.7% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.7pts (20d)
 - **Score breakdown**: Fundamentals +1.59 = EPS growth 795.7% YoY {+1.00} ;; Revenue growth 29.5% YoY {+0.59} || Technical +0.75 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.7pts (20d) {+0.15}
@@ -536,7 +536,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.73 = EPS growth 46.3% YoY {+1.00} ;; Revenue growth 22.9% YoY {+0.46} ;; Quality checklist passed (D/E 0.00, ROE 100.2%, Net margin 16.2%) {+0.27} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 77. LandBridge Corporation (LB) -- [MODERATE] 2 signals, strength 2.32 · ↩ Back (was Day 3)
+## 77. LandBridge Corporation (LB) -- [MODERATE] 2 signals, strength 2.32
 - **Fundamentals**: Revenue growth 37.3% YoY; EPS growth 155.3% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 3.1pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 37.3% YoY {+1.00} ;; EPS growth 155.3% YoY {+0.60} || Technical +0.72 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 3.1pts (20d) {+0.12}
@@ -657,7 +657,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.87 = Revenue growth 44.4% YoY {+1.00} ;; EPS growth 144.0% YoY {+0.60} ;; Quality checklist passed (Current ratio 1.67, ROE 245.1%, Net margin 31.9%) {+0.27} || Technical +0.39 = Outperforming S&P 500 by 5.8pts (20d) {+0.39}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 97. Brinker International, Inc. (EAT) -- [MODERATE] 2 signals, strength 2.26 · ↩ Back (was Day 3)
+## 97. Brinker International, Inc. (EAT) -- [MODERATE] 2 signals, strength 2.26
 - **Fundamentals**: Revenue growth 39.7% YoY; EPS growth 60.1% YoY
 - **Technical**: Price above rising 50/200-day MAs; Outperforming S&P 500 by 1.4pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 39.7% YoY {+1.00} ;; EPS growth 60.1% YoY {+0.60} || Technical +0.66 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 1.4pts (20d) {+0.06}
@@ -755,7 +755,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.27 = Revenue growth 50.3% YoY {+1.00} ;; EPS growth 13.3% YoY {+0.27} || Technical +0.93 = Price above rising 50/200-day MAs {+0.60} ;; Outperforming S&P 500 by 8.3pts (20d) {+0.33}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 113. Mitek Systems, Inc. (MITK) -- [MODERATE] 2 signals, strength 2.19 · ↩ Back (was Day 3)
+## 113. Mitek Systems, Inc. (MITK) -- [MODERATE] 2 signals, strength 2.19
 - **Fundamentals**: Revenue growth 11.7% YoY; EPS growth 172.8% YoY; Quality checklist passed (D/E 0.19, Current ratio 2.73, Net margin 12.3%)
 - **Technical**: Price above rising 50/200-day MAs
 - **Score breakdown**: Fundamentals +1.59 = EPS growth 172.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.19, Current ratio 2.73, Net margin 12.3%) {+0.45} ;; Revenue growth 11.7% YoY {+0.14} || Technical +0.60 = Price above rising 50/200-day MAs {+0.60}
@@ -994,7 +994,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - **Score breakdown**: Fundamentals +1.95 = EPS growth 611.4% YoY {+1.00} ;; Quality checklist passed (D/E 0.89, Current ratio 2.37, ROE 37.5%, Net margin 19.2%) {+0.60} ;; Revenue growth 29.6% YoY {+0.35} || Technical +0.07 = Outperforming S&P 500 by 1.0pts (20d) {+0.07}
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 
-## 152. Gold Fields Limited American Depositary Shares (GFI) -- [MODERATE] 2 signals, strength 2.02 · ↩ Back (was Day 3)
+## 152. Gold Fields Limited American Depositary Shares (GFI) -- [MODERATE] 2 signals, strength 2.02
 - **Fundamentals**: Revenue growth 75.3% YoY; EPS growth 133.3% YoY; Quality checklist passed (D/E 0.38, Current ratio 1.75, ROE 49.1%, Net margin 39.2%)
 - **Technical**: Outperforming S&P 500 by 0.9pts (20d)
 - **Score breakdown**: Fundamentals +1.96 = Revenue growth 75.3% YoY {+1.00} ;; EPS growth 133.3% YoY {+0.60} ;; Quality checklist passed (D/E 0.38, Current ratio 1.75, ROE 49.1%, Net margin 39.2%) {+0.36} || Technical +0.06 = Outperforming S&P 500 by 0.9pts (20d) {+0.06}
@@ -1708,7 +1708,7 @@ _Points: each finding's contribution to its category score -- the strongest coun
 - ⚠️ **CAUTION**: Broader market (S&P 500) below its 200-day MA -- breakouts less reliable in this regime
 - ⚠️ **EARNINGS QUALITY**: Analyst sentiment deteriorating: 0 sell/strongSell vs. 0 last month
 
-## 268. Santacruz Silver Mining Ltd. (SCZM) -- [WATCH] 2 signals, strength 1.79 · ↩ Back (was Day 3)
+## 268. Santacruz Silver Mining Ltd. (SCZM) -- [WATCH] 2 signals, strength 1.79
 - **Fundamentals**: Revenue growth 62.8% YoY; EPS growth 12.2% YoY; Quality checklist passed (D/E 0.34, ROE 29.8%, Net margin 12.8%)
 - **Technical**: Outperforming S&P 500 by 3.0pts (20d)
 - **Score breakdown**: Fundamentals +1.60 = Revenue growth 62.8% YoY {+1.00} ;; Quality checklist passed (D/E 0.34, ROE 29.8%, Net margin 12.8%) {+0.45} ;; EPS growth 12.2% YoY {+0.15} || Technical +0.20 = Outperforming S&P 500 by 3.0pts (20d) {+0.20}
